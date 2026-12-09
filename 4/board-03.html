@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 반응 속도에 영향을 주는 요인 (물질과 에너지 Ⅳ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 34px; font-weight: 900; text-align: center; margin: 16px 0 8px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 30px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 26px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 20px; text-align: center; }
+  .calc th { background: var(--soft); }
+  .calc td.l { text-align: left; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="낮은 온도와 높은 온도의 분자 운동 에너지 분포 곡선과 활성화 에너지 선">
+      <line x1="460" y1="440" x2="1160" y2="440" stroke="#868e96" stroke-width="4"/>
+      <path d="M460 440 C 540 440, 560 120, 640 120 C 740 120, 820 400, 1160 434" fill="none" stroke="#74c0fc" stroke-width="7"/>
+      <path d="M460 440 C 560 440, 640 230, 740 230 C 850 230, 930 380, 1160 420" fill="none" stroke="#ff8787" stroke-width="7"/>
+      <line x1="930" y1="100" x2="930" y2="440" stroke="#ffd43b" stroke-width="5" stroke-dasharray="14 10"/>
+      <g font-size="28" font-weight="900"><text x="945" y="130" fill="#ffd43b">Ea</text><text x="570" y="105" fill="#74c0fc">낮은 온도</text><text x="990" y="350" fill="#ff8787">높은 온도</text></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅳ 반응 속도 · 03</p>
+    <h1>반응 속도에 영향을 주는 요인</h1>
+    <p class="sub" data-step="1">충돌을 늘리거나, 언덕을 넘는 분자를 늘리거나, 언덕을 낮추거나</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 반응 속도는 유효 충돌 수에 달려 있다고 했습니다. 오늘은 농도, 표면적, 온도, 촉매가 유효 충돌을 어떻게 바꾸는지 봅니다. 이 과목의 마지막 시간입니다.</p>
+    <p data-at="1">부제의 세 가지 방법이 오늘의 뼈대입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="감자 조각과 과산화 수소" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>감자 조각을 넣었더니 거품이 마구 난다</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>과산화 수소수(H₂O₂)는 그냥 두면 아주 천천히 물과 산소로 분해됩니다.</p>
+      <p class="mt">여기에 생감자 조각을 넣으면 산소 거품이 마구 생깁니다. 반응이 끝난 뒤 <b>감자 조각 속 물질</b>은 어떻게 되었을까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 반응물처럼 써서 없어졌다</div>
+        <div class="opt">㉡ 반응에 참여했지만 그대로 남았다</div>
+        <div class="opt">㉢ 반응에 전혀 참여하지 않고 옆에만 있었다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>시험관에 과산화 수소수와 감자 조각을 넣어 보여 주면 좋습니다. 같은 감자 조각을 새 과산화 수소수에 다시 넣어도 거품이 납니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">‘촉매는 옆에서 돕기만 한다’는 ㉢의 까닭을 칠판에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>농도 · 표면적</b><span>충돌 횟수를 늘린다</span></div>
+    <div class="card"><b>온도</b><span>언덕을 넘는 분자를 늘린다</span></div>
+    <div class="card"><b>촉매</b><span>언덕이 다른 새 경로를 연다</span></div>
+    <div class="card"><b>효소</b><span>생물 몸속의 촉매</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 농도 -->
+<section class="slide" id="s-conc" data-title="농도" data-part="① 농도와 표면적">
+  <p class="kicker">① 농도와 표면적 · 농도</p>
+  <h2>입자가 많을수록 더 자주 부딪친다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 240" aria-label="같은 부피에 입자가 적은 상자와 많은 상자를 비교한 그림">
+      <rect x="230" y="20" width="360" height="180" rx="10" fill="#fff" stroke="#495057" stroke-width="4"/>
+      <rect x="810" y="20" width="360" height="180" rx="10" fill="#fff" stroke="#495057" stroke-width="4"/>
+      <g fill="#e03131"><circle cx="300" cy="70" r="14"/><circle cx="470" cy="150" r="14"/><circle cx="540" cy="60" r="14"/></g>
+      <g fill="#1971c2"><circle cx="380" cy="120" r="14"/><circle cx="290" cy="160" r="14"/><circle cx="510" cy="110" r="14"/></g>
+      <g fill="#e03131"><circle cx="860" cy="60" r="14"/><circle cx="930" cy="150" r="14"/><circle cx="990" cy="70" r="14"/><circle cx="1060" cy="160" r="14"/><circle cx="1120" cy="60" r="14"/><circle cx="880" cy="110" r="14"/></g>
+      <g fill="#1971c2"><circle cx="900" cy="170" r="14"/><circle cx="960" cy="100" r="14"/><circle cx="1030" cy="110" r="14"/><circle cx="1090" cy="100" r="14"/><circle cx="1140" cy="160" r="14"/><circle cx="1010" cy="50" r="14"/></g>
+      <g font-size="24" font-weight="800" fill="#343a40" text-anchor="middle"><text x="410" y="232">농도가 작다</text><text x="990" y="232">농도가 크다</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">반응물의 농도가 클수록 단위 부피당 <b class="blank" data-n="1" data-step="1">충돌 횟수</b>가 많아져 반응 속도가 빨라진다</p>
+  <p class="center" data-step="2">예: 숯은 공기보다 산소 속에서 훨씬 세게 탄다 · 진한 염산에 넣은 마그네슘 리본이 더 빨리 녹는다</p>
+  <aside class="script">
+    <p>지난 시간 속도식 v = k[A]ᵐ[B]ⁿ에서 농도가 클수록 속도가 커졌습니다. 그 까닭을 충돌로 설명합니다.</p>
+    <p data-at="1">빈칸 1번, 충돌 횟수. 충돌 수가 늘면 유효 충돌 수도 같은 비율로 늡니다. 활성화 에너지나 유효 충돌의 비율은 그대로입니다.</p>
+    <p data-at="2">공기의 산소는 약 21%이므로 순수한 산소 속에서는 산소 농도가 약 5배입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 표면적 -->
+<section class="slide soft" id="s-surf" data-title="표면적" data-part="① 농도와 표면적">
+  <p class="kicker">① 농도와 표면적 · 표면적</p>
+  <h2>덩어리 탄산 칼슘과 가루 탄산 칼슘</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 250" aria-label="같은 질량의 덩어리 탄산 칼슘과 가루 탄산 칼슘을 같은 염산에 넣으면 가루 쪽에서 거품이 더 많이 생긴다">
+      <g fill="#e7f5ff" stroke="#495057" stroke-width="4"><path d="M300 30 L300 210 Q300 225 315 225 L505 225 Q520 225 520 210 L520 30"/><path d="M880 30 L880 210 Q880 225 895 225 L1085 225 Q1100 225 1100 210 L1100 30"/></g>
+      <rect x="370" y="160" width="80" height="60" rx="8" fill="#adb5bd"/>
+      <g fill="#adb5bd"><circle cx="910" cy="215" r="7"/><circle cx="930" cy="212" r="7"/><circle cx="950" cy="216" r="7"/><circle cx="970" cy="211" r="7"/><circle cx="990" cy="215" r="7"/><circle cx="1010" cy="212" r="7"/><circle cx="1030" cy="216" r="7"/><circle cx="1050" cy="211" r="7"/><circle cx="1070" cy="215" r="7"/><circle cx="940" cy="202" r="7"/><circle cx="980" cy="201" r="7"/><circle cx="1020" cy="202" r="7"/><circle cx="1060" cy="201" r="7"/></g>
+      <g fill="none" stroke="#1971c2" stroke-width="3"><circle cx="390" cy="135" r="8"/><circle cx="430" cy="110" r="7"/></g>
+      <g fill="none" stroke="#1971c2" stroke-width="3"><circle cx="920" cy="170" r="8"/><circle cx="960" cy="140" r="8"/><circle cx="1000" cy="170" r="8"/><circle cx="1040" cy="130" r="8"/><circle cx="1070" cy="165" r="8"/><circle cx="940" cy="100" r="7"/><circle cx="990" cy="90" r="7"/><circle cx="1030" cy="80" r="7"/><circle cx="1060" cy="105" r="7"/><circle cx="1010" cy="120" r="7"/></g>
+      <g font-size="24" font-weight="800" fill="#343a40" text-anchor="middle"><text x="410" y="22">덩어리</text><text x="990" y="22">가루 (같은 질량)</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">고체를 잘게 부수면 반응물과 닿는 <b class="blank" data-n="2" data-step="1">표면적</b>이 넓어져 충돌 횟수가 늘고 반응이 빨라진다</p>
+  <p class="big center" data-step="2">단, 탄산 칼슘의 질량이 같으면 최종적으로 생기는 CO₂의 양은 <b class="blank" data-n="3" data-step="2">같다</b></p>
+  <aside class="script">
+    <p>CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. 고체는 겉면의 입자만 염산과 부딪칠 수 있습니다.</p>
+    <p data-at="1">빈칸 2번, 표면적. 예: 장작보다 잔가지가 잘 탄다, 가루약이 알약보다 빨리 녹는다, 밀가루 공장의 분진 폭발.</p>
+    <p data-at="2">빈칸 3번, 같다. 빠르기만 바뀔 뿐, 반응할 수 있는 양은 그대로입니다. 시간–CO₂ 양 그래프를 그리면 가루 쪽이 더 가파르게 올라가 같은 높이에서 평평해집니다.</p>
+  </aside>
+</section>
+
+<!-- 6 온도 분포 -->
+<section class="slide" id="s-temp" data-title="온도와 에너지 분포" data-part="② 온도">
+  <p class="kicker">② 온도 · 분자 운동 에너지 분포</p>
+  <h2>온도가 높으면 언덕을 넘을 수 있는 분자가 늘어난다</h2>
+  <div class="cols">
+    <div class="art">
+      <svg viewBox="0 0 700 320" aria-label="낮은 온도 T1 곡선은 높고 왼쪽에, 높은 온도 T2 곡선은 낮고 오른쪽으로 퍼져 있으며, Ea 오른쪽 넓이가 T2에서 더 크다">
+        <defs><clipPath id="tp-c"><rect x="500" y="0" width="200" height="300"/></clipPath></defs>
+        <g clip-path="url(#tp-c)">
+          <path d="M80 270 C 160 270, 220 140, 300 140 C 390 140, 460 210, 680 250 L680 270 Z" fill="#ffc9c9"/>
+          <path d="M80 270 C 140 270, 160 80, 220 80 C 300 80, 360 230, 680 265 L680 270 Z" fill="#a5d8ff"/>
+        </g>
+        <line x1="80" y1="20" x2="80" y2="270" stroke="#343a40" stroke-width="3"/><line x1="80" y1="270" x2="690" y2="270" stroke="#343a40" stroke-width="3"/>
+        <path d="M80 270 C 140 270, 160 80, 220 80 C 300 80, 360 230, 680 265" fill="none" stroke="#1971c2" stroke-width="5"/>
+        <path d="M80 270 C 160 270, 220 140, 300 140 C 390 140, 460 210, 680 250" fill="none" stroke="#e03131" stroke-width="5"/>
+        <line x1="500" y1="40" x2="500" y2="270" stroke="#343a40" stroke-width="3" stroke-dasharray="8 6"/>
+        <g font-size="22" font-weight="800"><text x="10" y="36" fill="#343a40">분자 수</text><text x="560" y="300" fill="#343a40">운동 에너지</text><text x="510" y="62" fill="#343a40">Ea</text>
+          <text x="180" y="68" fill="#1864ab">T₁ (낮은 온도)</text><text x="540" y="180" fill="#c92a2a">T₂ (높은 온도)</text></g>
+      </svg>
+    </div>
+    <div>
+      <p class="big" data-step="1">Ea 오른쪽 색칠한 부분의 <b class="blank" data-n="4" data-step="1">넓이</b> = Ea 이상의 에너지를 가진 분자의 비율</p>
+      <p class="mt" data-step="2">온도가 높아지면(T₂) 곡선이 오른쪽으로 퍼져 이 넓이가 크게 늘어난다 → 유효 충돌의 비율이 커져 반응이 빨라진다</p>
+      <p class="small mt" data-step="2">대략 10 ℃ 오를 때마다 속도가 2배 안팎으로 빨라지는 반응이 많다</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>같은 온도에서도 분자마다 에너지가 다릅니다. 곡선 아래 전체 넓이는 분자 수 전체라 두 곡선이 같습니다.</p>
+    <p data-at="1">빈칸 4번, 넓이. T₂의 넓이(빨강 + 파랑)가 T₁의 넓이(파랑)보다 훨씬 큽니다.</p>
+    <p data-at="2">온도가 오르면 충돌 횟수도 조금 늘지만, 주된 까닭은 Ea 이상의 에너지를 가진 분자 비율이 크게 느는 것입니다. 지난 시간 언덕 비유로 말하면, 언덕은 그대로이고 공을 세게 굴리는 것입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 확인: 온도와 Ea -->
+<section class="slide soft" id="s-check1" data-title="온도와 활성화 에너지" data-part="② 온도">
+  <p class="kicker">② 온도 · 확인</p>
+  <h2>“온도를 높이면 활성화 에너지가 작아진다.” 옳을까?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 옳다. 언덕이 낮아져서 반응이 빨라진다</div>
+    <div class="opt right" data-step="1">② 옳지 않다. 언덕은 그대로이고 넘을 수 있는 분자가 늘어난다</div>
+    <div class="opt wrong" data-step="1">③ 옳지 않다. 온도를 높이면 활성화 에너지가 커진다</div>
+  </div>
+  <p class="big center mt" data-step="2">온도가 바뀌어도 활성화 에너지는 <b class="blank" data-n="5" data-step="2">변하지 않는다</b></p>
+  <p class="center" data-step="2">일상: 음식을 냉장고에 넣으면 부패 반응이 느려지고, 압력솥은 물의 끓는점을 높여 음식을 빨리 익힌다</p>
+  <aside class="script">
+    <p>30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘온도가 높아지면 활성화 에너지가 작아진다’는 흔한 오개념입니다. 분포 그림에서 Ea 선은 움직이지 않았습니다.</p>
+    <p data-at="2">빈칸 5번, 변하지 않는다. 언덕 자체를 낮추는 것은 다음에 볼 촉매입니다.</p>
+  </aside>
+</section>
+
+<!-- 8 촉매 에너지 도표 -->
+<section class="slide" id="s-cat" data-title="촉매와 에너지 도표" data-part="③ 촉매">
+  <p class="kicker">③ 촉매 · 에너지 도표</p>
+  <h2>촉매는 언덕이 낮은 새 길을 연다</h2>
+  <div class="cols">
+    <div class="art">
+      <svg viewBox="0 0 700 300" aria-label="촉매가 없을 때의 높은 언덕과 촉매가 있을 때의 낮은 언덕, 반응물과 생성물의 높이는 같아 ΔH는 같다">
+        <defs><marker id="ct-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#343a40"/></marker>
+          <marker id="ct-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker>
+          <marker id="ct-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1971c2"/></marker></defs>
+        <line x1="60" y1="20" x2="60" y2="280" stroke="#343a40" stroke-width="3"/>
+        <path d="M70 180 L180 180 C 250 180, 270 40, 330 40 C 390 40, 410 230, 480 230 L600 230" fill="none" stroke="#343a40" stroke-width="5"/>
+        <path d="M180 180 C 250 180, 270 120, 330 120 C 390 120, 410 230, 480 230" fill="none" stroke="#2b8a3e" stroke-width="5" stroke-dasharray="12 8"/>
+        <line x1="120" y1="40" x2="330" y2="40" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/><line x1="250" y1="120" x2="330" y2="120" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/>
+        <line x1="480" y1="180" x2="660" y2="180" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/>
+        <line x1="120" y1="176" x2="120" y2="50" stroke="#343a40" stroke-width="4" marker-end="url(#ct-r)"/>
+        <line x1="180" y1="180" x2="330" y2="180" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/><line x1="330" y1="176" x2="330" y2="130" stroke="#2b8a3e" stroke-width="4" marker-end="url(#ct-g)"/>
+        <line x1="640" y1="184" x2="640" y2="222" stroke="#1971c2" stroke-width="4" marker-end="url(#ct-b)"/>
+        <g font-size="20" font-weight="800"><text x="76" y="110" fill="#343a40">Ea</text><text x="340" y="164" fill="#2b8a3e">Ea′</text><text x="600" y="210" fill="#1864ab" text-anchor="end">ΔH</text>
+          <text x="470" y="40" fill="#343a40">━ 촉매 없음</text><text x="470" y="70" fill="#2b8a3e">┅ 촉매 있음</text><text x="70" y="210" fill="#495057">반응물</text><text x="490" y="262" fill="#495057">생성물</text></g>
+      </svg>
+    </div>
+    <div>
+      <p class="big" data-step="1">반응 속도를 바꾸고 자신은 반응 뒤 그대로 남는 물질 → <b class="blank" data-n="6" data-step="1">촉매</b></p>
+      <p class="mt" data-step="2">촉매는 <b class="blank" data-n="7" data-step="2">활성화 에너지</b>가 다른 새로운 반응 경로를 제공한다</p>
+      <p class="mt" data-step="3">반응물과 생성물은 그대로이므로 <b class="blank" data-n="8" data-step="3">ΔH</b>는 바꾸지 않는다 (평형 위치도 그대로)</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>검은 실선이 촉매가 없을 때, 초록 점선이 촉매가 있을 때입니다.</p>
+    <p data-at="1">빈칸 6번, 촉매.</p>
+    <p data-at="2">빈칸 7번, 활성화 에너지. 원래 언덕을 깎는 것이 아니라 낮은 고개로 돌아가는 새 길을 냅니다. 정반응과 역반응의 Ea가 똑같이 줄어 양쪽이 모두 빨라집니다.</p>
+    <p data-at="3">빈칸 8번, ΔH. 출발점과 도착점의 높이는 그대로입니다. 그래서 생성물의 양도 늘리지 못하고, 빨리 얻게 할 뿐입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 촉매도 반응에 참여 -->
+<section class="slide soft" id="s-cat2" data-title="촉매도 반응에 참여한다" data-part="③ 촉매">
+  <p class="kicker">③ 촉매 · 촉매가 하는 일</p>
+  <h2>촉매는 반응에 들어갔다가 다시 나온다</h2>
+  <table class="calc">
+    <tr><th></th><th>2H₂O₂ → 2H₂O + O₂ (촉매 I⁻)</th></tr>
+    <tr><td>1단계</td><td class="l">H₂O₂ + <b style="color:#2b8a3e">I⁻</b> → H₂O + IO⁻</td></tr>
+    <tr><td>2단계</td><td class="l">H₂O₂ + IO⁻ → H₂O + O₂ + <b style="color:#2b8a3e">I⁻</b></td></tr>
+    <tr><td>전체</td><td class="l">2H₂O₂ → 2H₂O + O₂ &nbsp; (I⁻은 양쪽에서 지워진다)</td></tr>
+  </table>
+  <p class="big center" style="margin-top:30px" data-step="1">촉매는 반응에 직접 참여하지만, 반응이 끝나면 <b class="blank" data-n="9" data-step="1">다시 생성</b>되어 양이 변하지 않는다</p>
+  <p class="center" data-step="2">그래서 반응식에는 쓰지 않고 화살표 위에 적는다 → 적은 양으로 여러 번 쓸 수 있다</p>
+  <aside class="script">
+    <p>아이오딘화 칼륨 수용액을 과산화 수소수에 넣으면 거품이 크게 납니다(코끼리 치약 실험).</p>
+    <p data-at="1">빈칸 9번, 다시 생성. I⁻이 1단계에서 쓰였다가 2단계에서 돌아옵니다. ‘촉매는 반응에 참여하지 않는다’는 오개념을 바로잡습니다. 첫 추리의 답은 ㉡입니다. 감자 속 효소도 촉매라 같은 조각을 다시 써도 거품이 납니다.</p>
+    <p data-at="2">헤스 법칙 시간에 중간 물질을 지웠던 것과 같은 방법입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 정촉매·부촉매·효소 -->
+<section class="slide" id="s-enz" data-title="정촉매·부촉매와 효소" data-part="③ 촉매">
+  <p class="kicker">③ 촉매 · 종류와 효소</p>
+  <h2>빠르게 하는 촉매, 느리게 하는 촉매, 몸속의 촉매</h2>
+  <div class="cols">
+    <div class="card" data-step="1"><h3>속도를 빠르게</h3><p class="big" style="margin:0"><b class="blank" data-n="10" data-step="1">정촉매</b> — 활성화 에너지가 더 낮은 경로</p><p class="small">예: 하버 공정의 철 촉매, 자동차 배기가스 정화 장치</p></div>
+    <div class="card" data-step="1"><h3>속도를 느리게</h3><p class="big" style="margin:0">부촉매(반응 억제제)</p><p class="small">예: 식품의 산화 방지제, 과산화 수소수의 분해 억제제</p></div>
+  </div>
+  <div class="card yel mt2" data-step="2"><p class="big" style="margin:0">생물체 안에서 촉매 작용을 하는 단백질 → <b class="blank" data-n="11" data-step="2">효소</b> (생체 촉매): 체온(약 37 ℃)에서도 물질대사가 빠르게 일어나게 한다</p>
+    <p class="small">특정한 반응물(기질)에만 작용하고, 온도가 너무 높으면 단백질이 변해 작용을 잃는다</p></div>
+  <aside class="script">
+    <p>‘촉매’라고 하면 보통 정촉매를 말합니다.</p>
+    <p data-at="1">빈칸 10번, 정촉매. 부촉매는 대개 반응에 필요한 물질을 붙잡아 속도를 늦춥니다.</p>
+    <p data-at="2">빈칸 11번, 효소. 감자의 카탈레이스가 과산화 수소를 분해한 것이 첫 추리의 장면입니다. 침 속 아밀레이스, 세제 속 효소도 예입니다. 감자를 삶으면 효소가 변해 거품이 거의 나지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 일상의 예 -->
+<section class="slide soft" id="s-life" data-title="일상 속 반응 속도 조절" data-part="③ 촉매">
+  <p class="kicker">③ 촉매 · 생활 속 적용</p>
+  <h2>우리는 이미 반응 속도를 조절하며 산다</h2>
+  <table class="calc">
+    <tr><th>요인</th><th>생활 속 예</th><th>바뀌는 것</th></tr>
+    <tr><td>농도</td><td class="l">산소 호흡기, 산소 용접</td><td>충돌 횟수</td></tr>
+    <tr><td>표면적</td><td class="l">잘게 썬 장작, 가루약, 고기를 다져 굽기</td><td>충돌 횟수</td></tr>
+    <tr data-step="1"><td><b class="blank" data-n="12" data-step="1">온도</b></td><td class="l">음식 냉장 보관, 압력솥</td><td>Ea 이상 분자의 비율</td></tr>
+    <tr><td>촉매</td><td class="l">소화 효소, 배기가스 정화 장치, 산화 방지제</td><td>활성화 에너지(경로)</td></tr>
+  </table>
+  <aside class="script">
+    <p>표의 세 번째 열이 오늘의 핵심입니다. 무엇이 바뀌는지를 구별하게 합니다.</p>
+    <p data-at="1">빈칸 12번, 온도. 냉장고는 부패를 일으키는 미생물의 효소 반응을 느리게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>충돌 늘리기 · 넘는 분자 늘리기 · 언덕 낮추기</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">농도가 클수록, 고체의 표면적이 넓을수록 충돌 횟수가 많아져 반응이 빨라진다.</li>
+    <li data-k="2" data-step="2">온도가 높아지면 활성화 에너지 이상의 에너지를 가진 분자의 비율이 커져 반응이 빨라진다.</li>
+    <li data-k="3" data-step="3">온도가 바뀌어도 활성화 에너지는 변하지 않는다.</li>
+    <li data-k="4" data-step="4">촉매는 활성화 에너지가 다른 새 경로를 제공하며, 반응에 참여하지만 다시 생성되고 ΔH는 바꾸지 않는다.</li>
+    <li data-k="5" data-step="5">효소는 생체 촉매로 체온에서도 물질대사가 빠르게 일어나게 한다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">농도·표면적.</p>
+    <p data-at="2">온도.</p>
+    <p data-at="3">두 번째 오개념.</p>
+    <p data-at="4">촉매, 첫 번째 오개념, 첫 추리의 답.</p>
+    <p data-at="5">효소.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 반응에 정촉매를 넣었을 때 변하지 않는 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 활성화 에너지</div>
+        <div class="opt wrong" data-step="1">㉡ 반응 속도</div>
+        <div class="opt right" data-step="1">㉢ 반응 엔탈피(ΔH)</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 온도를 높이면 반응 속도가 빨라지는 주된 까닭은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ Ea 이상의 에너지를 가진 분자의 비율이 커져서</div>
+        <div class="opt wrong" data-step="2">㉡ 활성화 에너지가 작아져서</div>
+        <div class="opt wrong" data-step="2">㉢ 반응물의 농도가 커져서</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢. 촉매는 경로만 바꾸고 출발점과 도착점은 그대로입니다.</p>
+    <p data-at="2">2번은 ㉠. ㉡은 오늘의 두 번째 오개념입니다. 온도가 올라도 농도는 거의 그대로입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·마무리 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 마무리" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 감자와 과산화 수소수 실험 설계하기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>생감자, 삶은 감자, 잘게 간 생감자를 각각 과산화 수소수에 넣으면 거품이 나는 빠르기가 어떻게 다를지 예상하고, 그 까닭을 표면적·온도·효소로 설명해 봅시다. 바꿀 변인과 같게 할 변인도 정해 봅니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>단원 마무리 · Ⅳ 반응 속도</h3><p>속도를 재고(01), 왜 반응하는지 알고(02), 어떻게 조절하는지(03) 배웠습니다. Ⅲ 단원의 ‘일어나는가(ΔG)’와 Ⅳ 단원의 ‘얼마나 빨리(Ea)’를 한 장의 에너지 도표에 함께 그려 보며 과목을 정리합니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>간 생감자가 가장 빠르고(표면적), 삶은 감자는 거의 반응하지 않습니다(효소가 열로 변함). 생감자 조각은 그 중간입니다. 과산화 수소수의 농도·양·온도와 감자의 질량을 같게 해야 한다는 것까지 이끌어 냅니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

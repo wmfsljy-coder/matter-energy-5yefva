@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 용액의 끓는점과 어는점 (물질과 에너지 Ⅱ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .big-eq { font-size: 54px; font-weight: 900; text-align: center; letter-spacing: 1px; margin: 6px 0 14px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="물 분자 사이에 용질 입자가 섞여 있는 비커">
+      <path d="M600 140 L600 440 Q600 460 620 460 L980 460 Q1000 460 1000 440 L1000 140" fill="none" stroke="#a5d8ff" stroke-width="6"/><rect x="606" y="260" width="388" height="194" fill="#1c3a5e" opacity=".55"/><circle cx="788" cy="342" r="16" fill="#f08c00"/><circle cx="684" cy="411" r="16" fill="#f08c00"/><circle cx="642" cy="360" r="16" fill="#f08c00"/><circle cx="927" cy="301" r="16" fill="#f08c00"/><circle cx="865" cy="353" r="16" fill="#f08c00"/><circle cx="716" cy="306" r="16" fill="#f08c00"/><circle cx="802" cy="428" r="11" fill="#74b6ff"/><circle cx="832" cy="404" r="11" fill="#74b6ff"/><circle cx="759" cy="399" r="11" fill="#74b6ff"/><circle cx="661" cy="327" r="11" fill="#74b6ff"/><circle cx="861" cy="396" r="11" fill="#74b6ff"/><circle cx="773" cy="294" r="11" fill="#74b6ff"/><circle cx="723" cy="410" r="11" fill="#74b6ff"/><circle cx="758" cy="359" r="11" fill="#74b6ff"/><circle cx="834" cy="299" r="11" fill="#74b6ff"/><circle cx="696" cy="281" r="11" fill="#74b6ff"/><circle cx="631" cy="294" r="11" fill="#74b6ff"/><circle cx="838" cy="433" r="11" fill="#74b6ff"/><circle cx="719" cy="439" r="11" fill="#74b6ff"/><circle cx="974" cy="299" r="11" fill="#74b6ff"/><circle cx="872" cy="432" r="11" fill="#74b6ff"/><circle cx="708" cy="378" r="11" fill="#74b6ff"/><circle cx="896" cy="294" r="11" fill="#74b6ff"/><circle cx="829" cy="352" r="11" fill="#74b6ff"/><circle cx="766" cy="438" r="11" fill="#74b6ff"/><circle cx="905" cy="333" r="11" fill="#74b6ff"/><circle cx="634" cy="405" r="11" fill="#74b6ff"/><circle cx="908" cy="360" r="11" fill="#74b6ff"/><circle cx="873" cy="320" r="11" fill="#74b6ff"/><circle cx="643" cy="436" r="11" fill="#74b6ff"/><circle cx="970" cy="377" r="11" fill="#74b6ff"/><circle cx="698" cy="342" r="11" fill="#74b6ff"/><circle cx="869" cy="290" r="11" fill="#74b6ff"/><circle cx="660" cy="288" r="11" fill="#74b6ff"/><circle cx="785" cy="369" r="11" fill="#74b6ff"/><circle cx="936" cy="367" r="11" fill="#74b6ff"/><circle cx="700" cy="200" r="11" fill="#74b6ff" opacity=".7"/><circle cx="880" cy="170" r="11" fill="#74b6ff" opacity=".7"/><circle cx="790" cy="110" r="11" fill="#74b6ff" opacity=".7"/>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 입자 크기와 개수는 실제 비율이 아닙니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅱ 용액의 성질 · 02</p>
+    <h1>용액의 끓는점과 어는점</h1>
+    <p class="sub" data-step="1">물에 무언가 녹으면 왜 더 높은 온도에서 끓고, 더 낮은 온도에서 얼까</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간 순수한 물의 성질을 보았습니다. 오늘은 물에 무언가를 녹였을 때 증기 압력, 끓는점, 어는점이 어떻게 달라지는지, 그리고 얼마나 달라지는지 계산까지 해 봅니다. 빈칸은 1~13번입니다.</p>
+    <p data-at="1">부제 질문을 칠판에 적어 두고 끝에 다시 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="눈길의 염화 칼슘" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>물에 무언가 녹으면 무엇이 달라질까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td>㉠ 겨울철 눈 쌓인 도로에 뿌리는 염화 칼슘</td><td class="v">눈이 녹는다</td></tr>
+        <tr><td>㉡ 바닷물</td><td class="v">0 ℃에서 얼지 않는다</td></tr>
+        <tr><td>㉢ 라면 수프를 넣은 국물</td><td class="v">맹물보다 높은 온도에서 끓는다</td></tr>
+      </table>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>용질을 많이 녹일수록 용액의 증기 압력은? <b>높아진다 / 낮아진다</b></p>
+      <p class="mt">세 현상의 공통점을 한 줄로 적어 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>세 가지 모두 물에 다른 물질이 녹아 있습니다.</p>
+    <p>증기 압력 질문에 ‘녹은 것이 많으니 높아진다’는 답이 나오면 칠판에 적어 둡니다. 오늘 고칩니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>증기 압력 내림</b><span>용액의 증기 압력이 낮아짐</span></div>
+    <div class="card"><b>끓는점 오름</b><span>더 높은 온도에서 끓음</span></div>
+    <div class="card"><b>어는점 내림</b><span>더 낮은 온도에서 얼음</span></div>
+    <div class="card"><b>몰랄 농도</b><span>용매 1 kg에 녹은 용질의 몰수</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 표면 모형 -->
+<section class="slide" id="s-surf" data-title="증기 압력 내림" data-part="① 증기 압력 내림">
+  <p class="kicker">① 표면에서 무슨 일이</p>
+  <h2>용질 입자가 표면 자리를 차지한다</h2>
+  <svg viewBox="0 0 1400 340" width="1400" height="340" aria-label="순수한 물은 표면의 물 분자가 많이 증발해 위에 증기가 많고, 설탕물은 표면 일부를 설탕 입자가 차지해 증발하는 물 분자와 증기가 적다">
+    <rect x="150" y="20" width="440" height="250" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><rect x="156" y="140" width="428" height="124" fill="#d0ebff"/><circle cx="180" cy="156" r="11" fill="#1462d8"/><circle cx="218" cy="156" r="11" fill="#1462d8"/><circle cx="256" cy="156" r="11" fill="#1462d8"/><circle cx="294" cy="156" r="11" fill="#1462d8"/><circle cx="332" cy="156" r="11" fill="#1462d8"/><circle cx="370" cy="156" r="11" fill="#1462d8"/><circle cx="408" cy="156" r="11" fill="#1462d8"/><circle cx="446" cy="156" r="11" fill="#1462d8"/><circle cx="484" cy="156" r="11" fill="#1462d8"/><circle cx="522" cy="156" r="11" fill="#1462d8"/><circle cx="560" cy="156" r="11" fill="#1462d8"/><circle cx="379" cy="221" r="11" fill="#1462d8"/><circle cx="530" cy="187" r="11" fill="#1462d8"/><circle cx="426" cy="222" r="11" fill="#1462d8"/><circle cx="292" cy="235" r="11" fill="#1462d8"/><circle cx="456" cy="190" r="11" fill="#1462d8"/><circle cx="196" cy="226" r="11" fill="#1462d8"/><circle cx="321" cy="246" r="11" fill="#1462d8"/><circle cx="265" cy="242" r="11" fill="#1462d8"/><circle cx="460" cy="228" r="11" fill="#1462d8"/><circle cx="202" cy="196" r="11" fill="#1462d8"/><circle cx="412" cy="195" r="11" fill="#1462d8"/><circle cx="178" cy="252" r="11" fill="#1462d8"/><circle cx="405" cy="253" r="11" fill="#1462d8"/><circle cx="560" cy="243" r="11" fill="#1462d8"/><circle cx="250" cy="198" r="11" fill="#1462d8"/><circle cx="346" cy="251" r="11" fill="#1462d8"/><circle cx="487" cy="186" r="11" fill="#1462d8"/><circle cx="527" cy="250" r="11" fill="#1462d8"/><circle cx="299" cy="200" r="11" fill="#1462d8"/><circle cx="331" cy="197" r="11" fill="#1462d8"/><circle cx="376" cy="189" r="11" fill="#1462d8"/><circle cx="496" cy="255" r="11" fill="#1462d8"/><circle cx="424" cy="68" r="11" fill="#1462d8" opacity=".75"/><circle cx="510" cy="75" r="11" fill="#1462d8" opacity=".75"/><circle cx="239" cy="88" r="11" fill="#1462d8" opacity=".75"/><circle cx="319" cy="59" r="11" fill="#1462d8" opacity=".75"/><circle cx="386" cy="103" r="11" fill="#1462d8" opacity=".75"/><circle cx="369" cy="44" r="11" fill="#1462d8" opacity=".75"/><circle cx="195" cy="54" r="11" fill="#1462d8" opacity=".75"/><circle cx="264" cy="41" r="11" fill="#1462d8" opacity=".75"/><line x1="180" y1="140" x2="180" y2="114" stroke="#d9302c" stroke-width="3"/><path d="M180 106 L173 118 L187 118 Z" fill="#d9302c"/><line x1="256" y1="140" x2="256" y2="114" stroke="#d9302c" stroke-width="3"/><path d="M256 106 L249 118 L263 118 Z" fill="#d9302c"/><line x1="332" y1="140" x2="332" y2="114" stroke="#d9302c" stroke-width="3"/><path d="M332 106 L325 118 L339 118 Z" fill="#d9302c"/><line x1="408" y1="140" x2="408" y2="114" stroke="#d9302c" stroke-width="3"/><path d="M408 106 L401 118 L415 118 Z" fill="#d9302c"/><line x1="484" y1="140" x2="484" y2="114" stroke="#d9302c" stroke-width="3"/><path d="M484 106 L477 118 L491 118 Z" fill="#d9302c"/><line x1="560" y1="140" x2="560" y2="114" stroke="#d9302c" stroke-width="3"/><path d="M560 106 L553 118 L567 118 Z" fill="#d9302c"/><text x="370" y="300" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">순수한 물</text><rect x="800" y="20" width="440" height="250" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><rect x="806" y="140" width="428" height="124" fill="#d0ebff"/><circle cx="830" cy="156" r="11" fill="#1462d8"/><circle cx="868" cy="156" r="15" fill="#f08c00"/><circle cx="906" cy="156" r="11" fill="#1462d8"/><circle cx="944" cy="156" r="11" fill="#1462d8"/><circle cx="982" cy="156" r="15" fill="#f08c00"/><circle cx="1020" cy="156" r="11" fill="#1462d8"/><circle cx="1058" cy="156" r="15" fill="#f08c00"/><circle cx="1096" cy="156" r="11" fill="#1462d8"/><circle cx="1134" cy="156" r="11" fill="#1462d8"/><circle cx="1172" cy="156" r="15" fill="#f08c00"/><circle cx="1210" cy="156" r="11" fill="#1462d8"/><circle cx="1007" cy="202" r="15" fill="#f08c00"/><circle cx="948" cy="207" r="15" fill="#f08c00"/><circle cx="894" cy="228" r="11" fill="#1462d8"/><circle cx="1190" cy="209" r="11" fill="#1462d8"/><circle cx="1074" cy="206" r="11" fill="#1462d8"/><circle cx="836" cy="236" r="11" fill="#1462d8"/><circle cx="907" cy="185" r="11" fill="#1462d8"/><circle cx="1102" cy="208" r="11" fill="#1462d8"/><circle cx="1042" cy="233" r="11" fill="#1462d8"/><circle cx="1101" cy="251" r="11" fill="#1462d8"/><circle cx="967" cy="230" r="11" fill="#1462d8"/><circle cx="937" cy="240" r="11" fill="#1462d8"/><circle cx="865" cy="246" r="11" fill="#1462d8"/><circle cx="1145" cy="232" r="11" fill="#1462d8"/><circle cx="1205" cy="252" r="11" fill="#1462d8"/><circle cx="837" cy="203" r="11" fill="#1462d8"/><circle cx="1009" cy="230" r="11" fill="#1462d8"/><circle cx="1163" cy="203" r="11" fill="#1462d8"/><circle cx="878" cy="207" r="11" fill="#1462d8"/><circle cx="1174" cy="250" r="11" fill="#1462d8"/><circle cx="995" cy="254" r="11" fill="#1462d8"/><circle cx="1039" cy="202" r="11" fill="#1462d8"/><circle cx="1075" cy="243" r="11" fill="#1462d8"/><circle cx="1105" cy="182" r="11" fill="#1462d8"/><circle cx="860" cy="57" r="11" fill="#1462d8" opacity=".75"/><circle cx="1003" cy="93" r="11" fill="#1462d8" opacity=".75"/><circle cx="1142" cy="62" r="11" fill="#1462d8" opacity=".75"/><circle cx="1106" cy="102" r="11" fill="#1462d8" opacity=".75"/><line x1="830" y1="140" x2="830" y2="114" stroke="#d9302c" stroke-width="3"/><path d="M830 106 L823 118 L837 118 Z" fill="#d9302c"/><line x1="1134" y1="140" x2="1134" y2="114" stroke="#d9302c" stroke-width="3"/><path d="M1134 106 L1127 118 L1141 118 Z" fill="#d9302c"/><text x="1020" y="300" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">설탕물 (비휘발성 용질)</text><text x="1395" y="335" font-size="17" fill="#8a94a6" text-anchor="end">● 파랑 = 물 분자 · ● 주황 = 용질 입자 · 빨간 화살표 = 증발</text>
+  </svg>
+  <p data-step="1">잘 증발하지 않는 <b class="blank" data-n="1" data-step="1">비휘발성</b> 용질을 녹이면 용매의 증발이 방해받아 용액의 증기 압력이 순수한 용매보다 <b class="blank" data-n="2" data-step="2">낮아진다</b>.</p>
+  <aside class="script">
+    <p>표면에서 증발할 수 있는 것은 물 분자뿐입니다. 설탕 입자는 증발하지 않아요.</p>
+    <p data-at="1">빈칸 1번, 비휘발성. 설탕, 소금, 포도당 같은 용질입니다.</p>
+    <p data-at="2">빈칸 2번, 낮아진다. 이것이 증기 압력 내림입니다. 첫 추리의 답: 용질이 많을수록 증기 압력은 더 낮아집니다.</p>
+  </aside>
+</section>
+
+<!-- 5 라울 법칙 -->
+<section class="slide soft" id="s-raoult" data-title="라울 법칙" data-part="① 증기 압력 내림">
+  <p class="kicker">① 얼마나 낮아질까</p>
+  <h2>증기 압력은 용매의 몰 분율에 비례한다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="용매의 몰 분율이 1일 때 순수한 용매의 증기 압력이고, 몰 분율이 작아질수록 용액의 증기 압력이 직선으로 줄어든다. 몰 분율 0.8이면 증기 압력도 0.8배">
+    <line x1="260" y1="260" x2="995" y2="260" stroke="#161b28" stroke-width="3"/><line x1="260" y1="260" x2="260" y2="20" stroke="#161b28" stroke-width="3"/><text x="995" y="292" font-size="20" font-weight="800" text-anchor="end" fill="#5f6b80">용매의 몰 분율 X용매</text><text x="270" y="22" font-size="20" font-weight="800" fill="#5f6b80">용액의 증기 압력</text><text x="260" y="286" font-size="19" text-anchor="middle" fill="#5f6b80">0</text><text x="610" y="286" font-size="19" text-anchor="middle" fill="#5f6b80">0.5</text><text x="960" y="286" font-size="19" text-anchor="middle" fill="#5f6b80">1</text><text x="248" y="47" font-size="20" font-weight="800" text-anchor="end" fill="#1462d8">P°용매</text><line x1="260" y1="40" x2="960" y2="40" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/><line x1="260" y1="260" x2="960" y2="40" stroke="#1462d8" stroke-width="6"/><circle cx="960" cy="40" r="9" fill="#1462d8"/><text x="974" y="30" font-size="20" font-weight="800" fill="#1462d8">순수한 용매</text><g data-step="2"><circle cx="820" cy="84" r="9" fill="#d9302c"/><line x1="820" y1="84" x2="820" y2="260" stroke="#d9302c" stroke-width="2" stroke-dasharray="5 5"/><text x="836" y="118" font-size="20" font-weight="800" fill="#d9302c">용질을 녹여 X용매 = 0.8 → 증기 압력 0.8배</text></g>
+  </svg>
+  <p data-step="1"><b class="blank" data-n="3" data-step="1">라울</b> 법칙: P용액 = P°용매 × X용매 (X용매 = 용매의 <b class="blank" data-n="4" data-step="1">몰 분율</b>)</p>
+  <p class="c-mute" data-step="2">예) 물 1 kg(약 55.5 mol)에 설탕 1 mol → X물 = 55.5 ÷ 56.5 ≈ 0.98 → 증기 압력이 약 2 % 낮아진다.</p>
+  <aside class="script">
+    <p>묽은 용액에서 성립하는 관계입니다.</p>
+    <p data-at="1">빈칸 3번, 라울. 빈칸 4번, 몰 분율. 기체 단원에서 부분 압력 계산에 쓴 그 몰 분율입니다.</p>
+    <p data-at="2">녹인 양이 같아도 용매가 적으면 효과가 커집니다. 용질의 종류가 아니라 입자의 수가 중요해요.</p>
+  </aside>
+</section>
+
+<!-- 6 끓는점 오름 -->
+<section class="slide" id="s-bp" data-title="끓는점 오름" data-part="② 끓는점 오름과 어는점 내림">
+  <p class="kicker">② 증기 압력 곡선으로 보기</p>
+  <h2>증기 압력이 낮으니 더 데워야 끓는다</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="용액의 증기 압력 곡선은 순수한 물보다 아래에 있어 1기압에 이르는 온도가 100도보다 높다. 그 차이가 끓는점 오름">
+    <line x1="200" y1="280" x2="1120" y2="280" stroke="#161b28" stroke-width="3"/><line x1="200" y1="280" x2="200" y2="10" stroke="#161b28" stroke-width="3"/><text x="1120" y="308" font-size="20" font-weight="800" text-anchor="end" fill="#5f6b80">온도</text><text x="210" y="20" font-size="20" font-weight="800" fill="#5f6b80">증기 압력</text><line x1="200" y1="52" x2="1120" y2="52" stroke="#161b28" stroke-width="3" stroke-dasharray="12 8"/><text x="1130" y="59" font-size="20" font-weight="900" fill="#161b28">1기압</text><g><polyline points="232,228 240,227 248,226 256,225 264,224 272,223 280,221 288,220 296,219 304,217 312,216 320,215 328,213 336,212 344,211 352,209 360,208 368,206 376,205 384,203 392,201 400,200 408,198 416,196 424,195 432,193 440,191 448,189 456,187 464,186 472,184 480,182 488,180 496,178 504,176 512,174 520,172 528,169 536,167 544,165 552,163 560,160 568,158 576,156 584,153 592,151 600,148 608,146 616,143 624,141 632,138 640,135 648,133 656,130 664,127 672,124 680,121 688,118 696,115 704,112 712,109 720,106 728,103 736,99 744,96 752,93 760,89 768,86 776,82 784,79 792,75 800,71 808,68 816,64 824,60 832,56 840,52 848,48 856,44 864,40 872,35 880,31 888,27 896,22" fill="none" stroke="#1462d8" stroke-width="6"/><circle cx="840" cy="52" r="9" fill="#1462d8"/><line x1="840" y1="52" x2="840" y2="280" stroke="#1462d8" stroke-width="2" stroke-dasharray="5 5"/><text x="634" y="127" font-size="21" font-weight="900" text-anchor="end" fill="#1462d8">순수한 물</text></g><g data-step="1"><polyline points="232,238 240,237 248,236 256,235 264,234 272,233 280,232 288,231 296,230 304,229 312,228 320,227 328,226 336,225 344,224 352,222 360,221 368,220 376,219 384,217 392,216 400,215 408,213 416,212 424,211 432,209 440,208 448,206 456,205 464,203 472,202 480,200 488,199 496,197 504,195 512,194 520,192 528,190 536,188 544,187 552,185 560,183 568,181 576,179 584,177 592,175 600,173 608,171 616,169 624,167 632,165 640,162 648,160 656,158 664,156 672,153 680,151 688,148 696,146 704,144 712,141 720,138 728,136 736,133 744,130 752,128 760,125 768,122 776,119 784,116 792,113 800,110 808,107 816,104 824,101 832,98 840,95 848,91 856,88 864,85 872,81 880,78 888,74 896,71 904,67 912,63 920,60 928,56 936,52 944,48 952,44 960,40 968,36 976,32 984,28 992,23" fill="none" stroke="#f08c00" stroke-width="6" stroke-dasharray="14 8"/><circle cx="936" cy="52" r="9" fill="#f08c00"/><line x1="936" y1="52" x2="936" y2="280" stroke="#f08c00" stroke-width="2" stroke-dasharray="5 5"/><text x="792" y="149" font-size="21" font-weight="900" fill="#f08c00">용액</text></g><g data-step="2"><line x1="840" y1="262" x2="936" y2="262" stroke="#d9302c" stroke-width="4"/><text x="888" y="252" font-size="22" font-weight="900" text-anchor="middle" fill="#d9302c">ΔTb</text><text x="840" y="306" font-size="19" text-anchor="middle" fill="#1462d8">100 ℃</text><text x="936" y="306" font-size="19" text-anchor="middle" fill="#f08c00">용액의 끓는점</text></g><g data-step="1"><line x1="584" y1="163" x2="584" y2="161" stroke="#d9302c" stroke-width="3"/><path d="M584 169 L591 157 L577 157 Z" fill="#d9302c"/><text x="596" y="177" font-size="19" font-weight="800" fill="#d9302c">증기 압력 내림</text></g><text x="1395" y="20" font-size="17" fill="#8a94a6" text-anchor="end">두 곡선의 차이는 크게 과장해 그림</text>
+  </svg>
+  <p data-step="2">용액의 끓는점은 순수한 용매보다 높다 → <b class="blank" data-n="5" data-step="2">끓는점 오름</b> (ΔTb)</p>
+  <aside class="script">
+    <p>지난 단원에서 배운 것: 증기 압력이 외부 압력과 같아지면 끓습니다.</p>
+    <p data-at="1">용액의 곡선은 같은 온도에서 늘 아래에 있습니다. 그래서 1기압에 닿으려면 더 높은 온도가 필요해요.</p>
+    <p data-at="2">빈칸 5번, 끓는점 오름. 첫 추리 ㉢ 라면 국물이 여기에 해당합니다. 그림은 차이를 크게 과장했습니다.</p>
+  </aside>
+</section>
+
+<!-- 7 상평형 -->
+<section class="slide soft" id="s-fp" data-title="어는점 내림" data-part="② 끓는점 오름과 어는점 내림">
+  <p class="kicker">② 상평형 그림으로 보기</p>
+  <h2>용액은 더 낮은 온도에서 언다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="물의 상평형 그림. 용액의 점선은 액체-기체 경계가 오른쪽으로, 고체-액체 경계가 왼쪽으로 옮겨져 1기압에서 끓는점은 높아지고 어는점은 낮아진다">
+    <line x1="200" y1="290" x2="1150" y2="290" stroke="#161b28" stroke-width="3"/><line x1="200" y1="290" x2="200" y2="10" stroke="#161b28" stroke-width="3"/><text x="1150" y="318" font-size="20" font-weight="800" text-anchor="end" fill="#5f6b80">온도</text><text x="210" y="20" font-size="20" font-weight="800" fill="#5f6b80">압력</text><path d="M260 285 Q380 260 470 220" fill="none" stroke="#1462d8" stroke-width="5"/><path d="M470 220 L440 20" fill="none" stroke="#1462d8" stroke-width="5"/><path d="M470 220 Q760 150 1080 30" fill="none" stroke="#1462d8" stroke-width="5"/><text x="290" y="190" font-size="26" font-weight="900" fill="#5f6b80">고체</text><text x="620" y="60" font-size="26" font-weight="900" fill="#5f6b80">액체</text><text x="880" y="250" font-size="26" font-weight="900" fill="#5f6b80">기체</text><g data-step="1"><path d="M423 239 L388 20" fill="none" stroke="#f08c00" stroke-width="5" stroke-dasharray="12 8"/><path d="M423 239 Q780 175 1130 60" fill="none" stroke="#f08c00" stroke-width="5" stroke-dasharray="12 8"/></g><line x1="200" y1="100" x2="1150" y2="100" stroke="#161b28" stroke-width="2" stroke-dasharray="6 6"/><text x="190" y="107" font-size="19" font-weight="800" text-anchor="end" fill="#161b28">1기압</text><g data-step="2"><line x1="400" y1="100" x2="452" y2="100" stroke="#d9302c" stroke-width="6"/><text x="426" y="86" font-size="22" font-weight="900" text-anchor="middle" fill="#d9302c">ΔTf</text><line x1="883" y1="100" x2="1003" y2="100" stroke="#d9302c" stroke-width="6"/><text x="943" y="86" font-size="22" font-weight="900" text-anchor="middle" fill="#d9302c">ΔTb</text></g><line x1="1180" y1="40" x2="1230" y2="40" stroke="#1462d8" stroke-width="5"/><text x="1240" y="48" font-size="20" font-weight="800" fill="#1462d8">순수한 물</text><line x1="1180" y1="76" x2="1230" y2="76" stroke="#f08c00" stroke-width="5" stroke-dasharray="12 8"/><text x="1240" y="84" font-size="20" font-weight="800" fill="#f08c00">용액</text><text x="1395" y="318" font-size="17" fill="#8a94a6" text-anchor="end">개념도 · 축척 아님</text>
+  </svg>
+  <p data-step="2">용액의 어는점은 순수한 용매보다 낮다 → <b class="blank" data-n="6" data-step="2">어는점 내림</b> (ΔTf)</p>
+  <aside class="script">
+    <p>파란 실선이 순수한 물입니다. 1기압 선과 만나는 두 점이 0 ℃와 100 ℃예요.</p>
+    <p data-at="1">용액을 점선으로 겹칩니다. 얼음은 순수한 물로만 생기므로 고체 쪽 경계는 그대로이고, 액체의 증기 압력이 낮아진 만큼 경계가 옮겨갑니다.</p>
+    <p data-at="2">빈칸 6번, 어는점 내림. 용질 입자가 물 분자들이 얼음 결정으로 줄 서는 것을 방해한다고 생각해도 좋습니다. 첫 추리 ㉠, ㉡이 여기에 해당합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 몰랄 농도 -->
+<section class="slide" id="s-molal" data-title="몰랄 농도" data-part="③ 몰랄 농도와 계산">
+  <p class="kicker">③ 흔한 실수 · 몰 농도와 같은가</p>
+  <h2>용액의 부피가 아니라 용매의 질량으로 센다</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>몰 농도 (M)</h3>
+      <p>용액 1 L에 녹아 있는 용질의 몰수 · 단위 mol/L</p>
+      <p class="mt c-mute">온도가 오르면 용액이 팽창해 부피가 변하므로 값이 조금 변한다.</p>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>몰랄 농도 (m)</h3>
+      <p>용매 1 kg에 녹아 있는 용질의 몰수 = <b class="blank" data-n="7" data-step="1">몰랄 농도</b> · 단위 mol/kg</p>
+      <p class="mt" data-step="2">부피 대신 <b class="blank" data-n="8" data-step="2">질량</b>을 쓰므로 온도가 변해도 값이 변하지 않는다.</p>
+    </div>
+  </div>
+  <div class="card blue mt2" data-step="3"><p style="margin:0">예) 포도당 0.1 mol을 물 500 g에 녹이면 m = 0.1 mol ÷ 0.5 kg = 0.2 mol/kg</p></div>
+  <aside class="script">
+    <p>몰 농도는 분모가 ‘용액의 부피’, 몰랄 농도는 분모가 ‘용매의 질량’입니다. 이름이 비슷해 자주 헷갈립니다.</p>
+    <p data-at="1">빈칸 7번, 몰랄 농도.</p>
+    <p data-at="2">빈칸 8번, 질량. 끓는점, 어는점처럼 온도를 바꿔 가며 재는 성질에는 몰랄 농도를 씁니다.</p>
+    <p data-at="3">분모가 kg이라는 점, 500 g을 0.5 kg으로 바꾸는 점을 확인합니다.</p>
+  </aside>
+</section>
+
+<!-- 9 ΔT = K m -->
+<section class="slide soft" id="s-dt" data-title="ΔT = K × m" data-part="③ 몰랄 농도와 계산">
+  <p class="kicker">③ 얼마나 오르고 얼마나 내릴까</p>
+  <h2>변화량은 몰랄 농도에 비례한다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="몰랄 농도에 따른 끓는점 오름과 어는점 내림 그래프. 둘 다 원점을 지나는 직선이고 어는점 내림 쪽의 기울기 1.86이 끓는점 오름 쪽 0.52보다 크다">
+    <line x1="260" y1="270" x2="986" y2="270" stroke="#161b28" stroke-width="3"/><line x1="260" y1="270" x2="260" y2="20" stroke="#161b28" stroke-width="3"/><text x="425" y="296" font-size="19" text-anchor="middle" fill="#5f6b80">0.5</text><text x="590" y="296" font-size="19" text-anchor="middle" fill="#5f6b80">1</text><text x="755" y="296" font-size="19" text-anchor="middle" fill="#5f6b80">1.5</text><text x="920" y="296" font-size="19" text-anchor="middle" fill="#5f6b80">2</text><line x1="260" y1="210" x2="986" y2="210" stroke="#e9ecef" stroke-width="2"/><text x="248" y="217" font-size="19" text-anchor="end" fill="#5f6b80">1</text><line x1="260" y1="150" x2="986" y2="150" stroke="#e9ecef" stroke-width="2"/><text x="248" y="157" font-size="19" text-anchor="end" fill="#5f6b80">2</text><line x1="260" y1="90" x2="986" y2="90" stroke="#e9ecef" stroke-width="2"/><text x="248" y="97" font-size="19" text-anchor="end" fill="#5f6b80">3</text><text x="986" y="320" font-size="20" font-weight="800" text-anchor="end" fill="#5f6b80">몰랄 농도 m (mol/kg)</text><text x="270" y="22" font-size="20" font-weight="800" fill="#5f6b80">ΔT (℃)</text><line x1="260" y1="270" x2="920" y2="47" stroke="#1462d8" stroke-width="6"/><text x="932" y="55" font-size="21" font-weight="900" fill="#1462d8">어는점 내림 ΔTf = 1.86 m</text><line x1="260" y1="270" x2="920" y2="208" stroke="#d9302c" stroke-width="6"/><text x="932" y="216" font-size="21" font-weight="900" fill="#d9302c">끓는점 오름 ΔTb = 0.52 m</text><g data-step="3"><circle cx="590" cy="158" r="9" fill="#1462d8"/><circle cx="590" cy="239" r="9" fill="#d9302c"/><line x1="590" y1="158" x2="590" y2="270" stroke="#868e96" stroke-width="2" stroke-dasharray="5 5"/></g><text x="1395" y="20" font-size="17" fill="#8a94a6" text-anchor="end">용매가 물일 때 · 묽은 용액</text>
+  </svg>
+  <p data-step="1">ΔTb = Kb × m, ΔTf = Kf × m → 묽은 용액에서 몰랄 농도에 <b class="blank" data-n="9" data-step="1">비례</b>한다.</p>
+  <p data-step="2">물: Kb = 0.52 ℃·kg/mol, Kf = <b class="blank" data-n="10" data-step="2">1.86</b> ℃·kg/mol &nbsp;<span class="c-mute" data-step="3">→ 설탕 1 m 수용액: 끓는점 약 100.52 ℃, 어는점 약 −1.86 ℃</span></p>
+  <aside class="script">
+    <p>K는 용매마다 정해진 상수입니다. 용질의 종류와는 관계없어요.</p>
+    <p data-at="1">빈칸 9번, 비례.</p>
+    <p data-at="2">빈칸 10번, 1.86. 물에서는 어는점 내림이 끓는점 오름보다 3배 넘게 큽니다.</p>
+    <p data-at="3">설탕 1 mol(342 g)을 물 1 kg에 녹여도 끓는점은 0.52 ℃밖에 안 오릅니다. 라면 국물의 차이도 아주 작아요.</p>
+  </aside>
+</section>
+
+<!-- 10 계산과 입자 수 -->
+<section class="slide" id="s-calc" data-title="계산해 보기" data-part="③ 몰랄 농도와 계산">
+  <p class="kicker">③ 계산해 보기</p>
+  <h2>먼저 몰랄 농도, 그다음 K를 곱한다</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>포도당 18 g(0.1 mol) + 물 500 g</h3>
+      <p>m = 0.1 ÷ 0.5 = 0.2 mol/kg</p>
+      <p class="mt">ΔTb = 0.52 × 0.2 ≈ 0.10 ℃ → 끓는점 약 100.10 ℃</p>
+      <p class="mt">ΔTf = 1.86 × 0.2 ≈ 0.37 ℃ → 어는점 약 −0.37 ℃</p>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>이온으로 나뉘는 용질</h3>
+      <p>변화량은 용질의 종류가 아니라 녹아 있는 용질 <b class="blank" data-n="11" data-step="1">입자</b>의 수로 정해진다.</p>
+      <p class="mt">NaCl 1 mol → Na⁺ + Cl⁻ 입자 약 2 mol</p>
+      <p class="mt">CaCl₂ 1 mol → Ca²⁺ + 2Cl⁻ 입자 약 3 mol</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>계산 순서를 칠판에 적어 줍니다. 몰랄 농도 → K 곱하기 → 100에 더하거나 0에서 빼기.</p>
+    <p data-at="1">빈칸 11번, 입자. 같은 몰수라면 이온으로 나뉘는 염화 칼슘이 설탕보다 어는점을 약 3배 더 많이 낮춥니다. 제설제로 염화 칼슘을 쓰는 까닭이에요. 이 단원 문제에서는 주로 설탕, 포도당 같은 비전해질을 다룹니다.</p>
+  </aside>
+</section>
+
+<!-- 11 생활 속 -->
+<section class="slide soft" id="s-life" data-title="생활 속 예" data-part="③ 몰랄 농도와 계산">
+  <p class="kicker">③ 생활 속 끓는점 오름·어는점 내림</p>
+  <h2>얼지 않게, 더 뜨겁게</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>어는점 내림</h3>
+      <p data-step="1">• 겨울철 눈길에 뿌리는 <b class="blank" data-n="12" data-step="1">염화 칼슘</b></p>
+      <p class="mt" data-step="2">• 자동차 냉각수에 섞는 <b class="blank" data-n="13" data-step="2">부동액</b>(에틸렌 글라이콜)</p>
+      <p class="mt">• 바닷물은 약 −2 ℃까지 얼지 않는다</p>
+    </div>
+    <div class="card yel">
+      <h3>끓는점 오름</h3>
+      <p>• 라면 수프를 넣은 국물은 맹물보다 조금 더 높은 온도에서 끓는다</p>
+      <p class="mt">• 장을 졸이면 농도가 커져 끓는 온도가 점점 오른다</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>어는점 쪽 예가 훨씬 많습니다. Kf가 Kb보다 크기 때문이기도 해요.</p>
+    <p data-at="1">빈칸 12번, 염화 칼슘. 눈이 녹은 물에 다시 녹아 어는점을 낮춰 다시 얼지 않게 합니다.</p>
+    <p data-at="2">빈칸 13번, 부동액. 한겨울에도 냉각수가 얼어 엔진이 상하지 않게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 흔한 실수" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>옳은 것은 무엇일까?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 설탕을 많이 녹일수록 용액의 증기 압력이 높아진다</div>
+      <div class="opt wrong" data-step="1">㉡ 몰 농도와 몰랄 농도는 이름만 다를 뿐 같은 값이다</div>
+      <div class="opt right" data-step="1">㉢ 같은 질량의 물에 녹인 설탕의 몰수가 2배면 어는점 내림도 약 2배이다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉢입니다. ㉠ 증기 압력은 낮아지고, ㉡ 분모가 용액의 부피(몰 농도)인지 용매의 질량(몰랄 농도)인지가 다릅니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">비휘발성 용질을 녹이면 증기 압력이 낮아진다(증기 압력 내림). 라울 법칙: P용액 = P°용매 × X용매.</li>
+    <li data-k="2" data-step="1">그 결과 끓는점은 높아지고(끓는점 오름) 어는점은 낮아진다(어는점 내림).</li>
+    <li data-k="3" data-step="2">몰랄 농도 m = 용질 몰수 ÷ 용매 kg. ΔTb = 0.52 m, ΔTf = 1.86 m (물).</li>
+    <li data-k="4" data-step="3">변화량은 용질 입자 수로 정해진다 → 염화 칼슘 제설, 부동액.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">첫 추리 답: 증기 압력은 낮아진다. 공통점은 물에 용질이 녹아 끓는점이 오르고 어는점이 내린다는 것.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 설탕 0.5 mol을 물 1 kg에 녹인 용액의 어는점은? (Kf = 1.86)</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">−1.86 ℃</div>
+        <div class="opt right" data-step="1">−0.93 ℃</div>
+        <div class="opt wrong" data-step="1">+0.93 ℃</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 물 1 kg에 각각 0.1 mol씩 녹였을 때 끓는점이 가장 높은 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">설탕</div>
+        <div class="opt wrong" data-step="2">포도당</div>
+        <div class="opt right" data-step="2">염화 칼슘</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: ΔTf = 1.86 × 0.5 = 0.93 → 0 − 0.93 = −0.93 ℃. 어는점은 ‘내림’이라 빼야 합니다.</p>
+    <p data-at="2">2번: 염화 칼슘은 이온 세 개로 나뉘어 입자 수가 가장 많습니다.</p>
+  </aside>
+</section>
+
+<!-- 15 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>탐구 활동 (모둠)</h3><p>얼음과 소금을 섞은 컵에 물을 담은 작은 시험관을 꽂고 온도를 재어 보세요. 얼음만 있을 때보다 온도가 얼마나 내려가는지 비교하고, 아이스크림을 만드는 원리와 연결해 설명해 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 삼투 현상</h3><p>배추를 소금에 절이면 숨이 죽고, 바닷물을 마시면 오히려 목이 마릅니다. 농도가 다른 두 용액 사이에서 물은 어느 쪽으로 움직일까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>온도계가 −10 ℃ 아래로 내려가는 것을 보면 학생들이 놀랍니다. 결과는 다음 시간 시작 5분 동안 확인합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>
