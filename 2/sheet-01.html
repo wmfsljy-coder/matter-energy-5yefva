@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 물의 성질 (물질과 에너지 Ⅱ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">물질과 에너지 · Ⅱ 용액의 성질 · 01 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 물의 성질</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 수소 결합과 얼음</h2>
+  <ul>
+    <li>물 분자 사이의 <b class="blank" data-n="1">수소 결합</b> 때문에 물은 분자량에 비해 녹는점과 끓는점이 <b class="blank" data-n="2">높다</b>. (H₂O 끓는점 100 ℃, H₂S 약 −60 ℃)</li>
+    <li>얼음은 물 분자가 수소 결합으로 연결된 <b class="blank" data-n="3">육각</b> 구조이며, 그 사이에 <b class="blank" data-n="4">빈 공간</b>이 많다.</li>
+    <li>얼음은 액체 물보다 밀도가 <b class="blank" data-n="5">작아서</b> 물에 뜬다. (얼음 약 0.92 g/cm³, 물이 얼면 부피 약 9 % 증가)</li>
+  </ul>
+
+  <h2>② 밀도와 호수</h2>
+  <ul>
+    <li>액체 물의 밀도는 약 <b class="blank" data-n="6">4</b> ℃에서 가장 크다. (0 ℃가 아님)</li>
+    <li>밀도가 작은 차가운 물과 얼음이 위에 머물러 호수는 <b class="blank" data-n="7">표면</b>부터 언다. 바닥에는 약 4 ℃의 물이 남는다.</li>
+  </ul>
+
+  <h2>③ 비열</h2>
+  <ul>
+    <li>물질 1 g의 온도를 1 ℃ 높이는 데 필요한 열량 = <b class="blank" data-n="8">비열</b>, 물의 비열은 약 <b class="blank" data-n="9">4.18</b> J/(g·℃)</li>
+    <li>물은 비열이 커서 바닷가 지역은 내륙보다 일교차가 <b class="blank" data-n="10">작다</b>. 체온 유지에도 도움이 된다.</li>
+  </ul>
+
+  <h2>④ 표면 장력과 모세관 현상</h2>
+  <ul>
+    <li>액체가 표면적을 가장 작게 하려는 힘 = <b class="blank" data-n="11">표면 장력</b> → 물방울은 <b class="blank" data-n="12">둥근</b> 모양이 된다. (소금쟁이)</li>
+    <li>가는 관 속 액체가 관을 따라 올라가는 현상 = <b class="blank" data-n="13">모세관 현상</b> (식물의 물관, 휴지)</li>
+  </ul>
+
+  <h2>⑤ 스스로 확인</h2>
+  <div class="q"><p>1. 물을 가득 채운 유리병을 냉동실에 넣으면 깨질 수 있는 까닭을 분자 배열로 설명하시오. <span class="ans">→ 물이 얼면 수소 결합으로 빈 공간이 많은 육각 구조가 되어 부피가 늘어나기(밀도가 작아지기) 때문이다.</span></p><div class="write"></div></div>
+
+<div class="foot"><span>칠판 강의 화면: board-01.html · 물질과 에너지 Ⅱ 01 물의 성질</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

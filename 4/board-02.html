@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 유효 충돌과 활성화 에너지 (물질과 에너지 Ⅳ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 38px; font-weight: 900; text-align: center; margin: 22px 0 10px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 30px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 26px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 20px; text-align: center; }
+  .calc th { background: var(--soft); }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="반응물에서 높은 에너지 언덕을 넘어 생성물로 내려가는 반응 경로 그림">
+      <defs><marker id="cv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <path d="M420 330 L600 330 C 700 330, 720 90, 800 90 C 880 90, 900 400, 1000 400 L1180 400" fill="none" stroke="#74c0fc" stroke-width="8"/>
+      <line x1="560" y1="330" x2="560" y2="105" stroke="#ffd43b" stroke-width="5" marker-end="url(#cv-ar)"/>
+      <line x1="560" y1="90" x2="800" y2="90" stroke="#868e96" stroke-width="3" stroke-dasharray="10 8"/>
+      <circle cx="800" cy="62" r="24" fill="#ff8787"/>
+      <g font-size="28" font-weight="900"><text x="480" y="220" fill="#ffd43b">Ea</text><text x="440" y="370" fill="#ced4da">반응물</text><text x="1040" y="440" fill="#ced4da">생성물</text></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅳ 반응 속도 · 02</p>
+    <h1>유효 충돌과 활성화 에너지</h1>
+    <p class="sub" data-step="1">부딪친다고 다 반응하지 않는다. 언덕을 넘을 힘과 맞는 방향이 필요하다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에는 반응 속도를 재고 속도식으로 나타냈습니다. 오늘은 반응이 분자 수준에서 어떻게 일어나는지, 왜 반응마다 빠르기가 다른지를 봅니다.</p>
+    <p data-at="1">부제의 두 조건, 에너지와 방향이 오늘의 핵심입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="불이 붙지 않는 성냥" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>성냥은 왜 저절로 불이 붙지 않을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>성냥 머리는 늘 공기 속 산소 분자와 부딪치고 있습니다. 성냥이 타는 반응은 열을 많이 내놓는 발열 반응입니다.</p>
+      <p class="mt">그런데 성냥갑 속 성냥은 저절로 타지 않습니다. 왜일까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 성냥과 산소 분자가 부딪치지 않아서</div>
+        <div class="opt">㉡ 부딪치기는 하지만 에너지가 부족해서</div>
+        <div class="opt">㉢ 성냥이 타는 반응은 흡열 반응이라서</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>성냥을 실제로 그어 보여 주면 좋습니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">‘발열 반응이면 저절로 일어나야 한다’는 생각이 나오면 칠판에 적어 둡니다. 오늘 바로잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>충돌 이론</b><span>입자가 충돌해야 반응이 일어난다</span></div>
+    <div class="card"><b>유효 충돌</b><span>반응으로 이어지는 충돌</span></div>
+    <div class="card"><b>활성화 에너지</b><span>반응에 필요한 최소 에너지 Ea</span></div>
+    <div class="card"><b>활성화 상태</b><span>에너지 언덕 꼭대기의 불안정한 상태</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 충돌 이론 -->
+<section class="slide" id="s-col" data-title="충돌 이론" data-part="① 유효 충돌">
+  <p class="kicker">① 유효 충돌 · 충돌 이론</p>
+  <h2>반응하려면 먼저 부딪쳐야 한다</h2>
+  <p class="big center" data-step="1">반응이 일어나려면 반응물 입자가 서로 <b class="blank" data-n="1" data-step="1">충돌</b>해야 한다 (충돌 이론)</p>
+  <div class="cols mt">
+    <div class="card" data-step="2"><h3>그런데</h3><p class="big" style="margin:0">상온의 기체 분자 하나는 1초에 수십억 번 다른 분자와 충돌한다. 충돌할 때마다 반응한다면 모든 반응은 순식간에 끝난다.</p></div>
+    <div class="card yel" data-step="3"><h3>실제로는</h3><p class="big" style="margin:0">수많은 충돌 가운데 <b class="blank" data-n="2" data-step="3">일부</b>만 반응으로 이어진다</p></div>
+  </div>
+  <aside class="script">
+    <p>당구공처럼 분자가 부딪쳐야 원자가 다시 짝을 바꿀 수 있습니다.</p>
+    <p data-at="1">빈칸 1번, 충돌.</p>
+    <p data-at="2">상온, 1기압의 공기 분자는 1초에 약 10⁹번 이상 충돌합니다. 그런데 공기 중 질소와 산소는 거의 반응하지 않습니다.</p>
+    <p data-at="3">빈칸 2번, 일부. 어떤 충돌이 반응하는지 두 가지 조건을 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 5 충돌 방향 -->
+<section class="slide soft" id="s-dir" data-title="충돌 방향" data-part="① 유효 충돌">
+  <p class="kicker">① 유효 충돌 · 충돌 방향</p>
+  <h2>NO + O₃ → NO₂ + O₂ : 어느 쪽으로 부딪치느냐</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 280" aria-label="NO의 N 쪽이 O₃의 산소 원자와 부딪치면 반응하고, O 쪽으로 부딪치면 튕겨 나간다">
+      <defs><marker id="dr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#343a40"/></marker></defs>
+      <rect x="20" y="10" width="660" height="250" rx="20" fill="#ebfbee" stroke="#2b8a3e" stroke-width="3"/>
+      <rect x="720" y="10" width="660" height="250" rx="20" fill="#fff5f5" stroke="#c92a2a" stroke-width="3"/>
+      <g>
+        <circle cx="80" cy="130" r="26" fill="#e03131"/><circle cx="128" cy="130" r="28" fill="#1971c2"/>
+        <path d="M170 130 L215 130" stroke="#343a40" stroke-width="4" marker-end="url(#dr-a)"/>
+        <circle cx="250" cy="130" r="26" fill="#e03131"/><circle cx="292" cy="100" r="26" fill="#e03131"/><circle cx="334" cy="130" r="26" fill="#e03131"/>
+        <path d="M380 130 L440 130" stroke="#2b8a3e" stroke-width="6" marker-end="url(#dr-a)"/>
+        <circle cx="490" cy="110" r="26" fill="#e03131"/><circle cx="536" cy="110" r="28" fill="#1971c2"/><circle cx="560" cy="150" r="26" fill="#e03131"/>
+        <circle cx="600" cy="200" r="26" fill="#e03131"/><circle cx="645" cy="200" r="26" fill="#e03131"/>
+      </g>
+      <g>
+        <circle cx="780" cy="130" r="28" fill="#1971c2"/><circle cx="828" cy="130" r="26" fill="#e03131"/>
+        <path d="M870 130 L915 130" stroke="#343a40" stroke-width="4" marker-end="url(#dr-a)"/>
+        <circle cx="950" cy="130" r="26" fill="#e03131"/><circle cx="992" cy="100" r="26" fill="#e03131"/><circle cx="1034" cy="130" r="26" fill="#e03131"/>
+        <path d="M1090 110 L1170 60" stroke="#c92a2a" stroke-width="6" marker-end="url(#dr-a)"/><path d="M1090 160 L1170 210" stroke="#c92a2a" stroke-width="6" marker-end="url(#dr-a)"/>
+        <text x="1190" y="140" font-size="26" font-weight="900" fill="#c92a2a">튕겨 나감</text>
+      </g>
+      <g font-size="24" font-weight="900"><text x="40" y="44" fill="#2b8a3e">N 쪽으로 충돌 → 반응</text><text x="740" y="44" fill="#c92a2a">O 쪽으로 충돌 → 반응 안 함</text></g>
+      <g font-size="20" font-weight="800" fill="#495057"><text x="50" y="245">● N &nbsp;● O</text><text x="480" y="245">NO₂ + O₂</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">에너지가 충분해도 충돌 <b class="blank" data-n="3" data-step="1">방향</b>이 알맞아야 새 결합이 생긴다</p>
+  <aside class="script">
+    <p>파란 공이 질소, 빨간 공이 산소입니다. NO의 질소 원자가 O₃의 산소 원자 하나를 가져가야 NO₂가 됩니다.</p>
+    <p data-at="1">빈칸 3번, 방향. 왼쪽처럼 N 쪽이 산소에 닿아야 합니다. 오른쪽처럼 O 쪽으로 부딪치면 에너지가 커도 그냥 튕겨 나갑니다. 분자가 클수록 알맞은 방향의 비율은 더 작아집니다.</p>
+  </aside>
+</section>
+
+<!-- 6 유효 충돌 -->
+<section class="slide" id="s-eff" data-title="유효 충돌의 두 조건" data-part="① 유효 충돌">
+  <p class="kicker">① 유효 충돌 · 정의</p>
+  <h2>두 조건을 모두 갖춘 충돌만 반응한다</h2>
+  <div class="cols">
+    <div class="card"><h3>조건 ① 에너지</h3><p class="big" style="margin:0">반응에 필요한 최소 에너지 이상으로 세게 부딪친다</p></div>
+    <div class="card"><h3>조건 ② 방향</h3><p class="big" style="margin:0">반응할 원자끼리 닿는 알맞은 방향으로 부딪친다</p></div>
+  </div>
+  <p class="big center mt2" data-step="1">두 조건을 갖춰 반응으로 이어지는 충돌 → <b class="blank" data-n="4" data-step="1">유효 충돌</b></p>
+  <p class="center" data-step="2">반응 속도는 단위 시간당 유효 충돌 수에 비례한다</p>
+  <aside class="script">
+    <p>공을 던져 깡통을 쓰러뜨리려면 세게, 그리고 정확히 맞혀야 하는 것과 같습니다.</p>
+    <p data-at="1">빈칸 4번, 유효 충돌.</p>
+    <p data-at="2">결국 반응을 빠르게 하려면 유효 충돌을 늘리면 됩니다. 다음 시간 농도, 온도, 촉매가 모두 이 이야기입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 확인 -->
+<section class="slide soft" id="s-check1" data-title="충돌만 하면 반응?" data-part="① 유효 충돌">
+  <p class="kicker">① 유효 충돌 · 확인</p>
+  <h2>“반응물 분자끼리 충돌만 하면 반응한다.” 옳을까?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 옳다. 충돌하면 원자가 짝을 바꾼다</div>
+    <div class="opt right" data-step="1">② 옳지 않다. 에너지와 방향을 갖춘 유효 충돌만 반응한다</div>
+    <div class="opt wrong" data-step="1">③ 옳지 않다. 충돌하지 않아도 반응할 수 있다</div>
+  </div>
+  <p class="why mt" data-step="2">충돌은 반응의 필요조건이지만 충분조건은 아닙니다. 대부분의 충돌은 그냥 튕겨 나갑니다.</p>
+  <aside class="script">
+    <p>30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘충돌만 하면 반응한다’는 흔한 오개념입니다. ③은 충돌 이론에 어긋납니다.</p>
+    <p data-at="2">그렇다면 ‘충분한 에너지’는 얼마일까요? 에너지 도표로 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 8 반응 경로-에너지 도표 -->
+<section class="slide" id="s-prof" data-title="활성화 에너지" data-part="② 활성화 에너지">
+  <p class="kicker">② 활성화 에너지 · 에너지 도표</p>
+  <h2>반응물과 생성물 사이에는 에너지 언덕이 있다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 300" aria-label="반응 경로를 따라 에너지가 올라가 꼭대기의 활성화 상태를 지나 생성물로 내려가며, 반응물에서 꼭대기까지가 활성화 에너지이다">
+      <defs><marker id="pf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+      <line x1="300" y1="20" x2="300" y2="260" stroke="#343a40" stroke-width="3"/><line x1="300" y1="260" x2="1120" y2="260" stroke="#343a40" stroke-width="3"/>
+      <path d="M320 180 L470 180 C 560 180, 580 50, 660 50 C 740 50, 760 220, 850 220 L1000 220" fill="none" stroke="#1971c2" stroke-width="6"/>
+      <line x1="440" y1="50" x2="660" y2="50" stroke="#adb5bd" stroke-width="2" stroke-dasharray="8 6"/>
+      <line x1="440" y1="176" x2="440" y2="60" stroke="#e03131" stroke-width="5" marker-end="url(#pf-a)"/>
+      <circle cx="660" cy="50" r="10" fill="#343a40"/>
+      <g font-size="24" font-weight="800" fill="#343a40"><text x="240" y="36">에너지</text><text x="1010" y="290">반응 경로</text><text x="340" y="215">반응물</text><text x="880" y="250">생성물</text>
+        <text x="360" y="125" fill="#c92a2a">Ea</text><text x="690" y="44">활성화 상태</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">반응이 일어나기 위해 넘어야 하는 최소 에너지 → <b class="blank" data-n="5" data-step="1">활성화 에너지</b> (Ea)</p>
+  <p class="big center" data-step="2">언덕 꼭대기, 옛 결합이 끊어지며 새 결합이 생기는 불안정한 상태 → <b class="blank" data-n="6" data-step="2">활성화 상태</b></p>
+  <aside class="script">
+    <p>가로축은 반응이 진행되는 정도, 세로축은 에너지입니다.</p>
+    <p data-at="1">빈칸 5번, 활성화 에너지. 충돌 에너지가 이 언덕 높이보다 커야 유효 충돌이 될 수 있습니다.</p>
+    <p data-at="2">빈칸 6번, 활성화 상태. 이 상태의 물질을 활성화물이라고도 합니다. 아주 잠깐만 존재해 따로 꺼낼 수 없습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 Ea와 ΔH -->
+<section class="slide soft" id="s-eah" data-title="Ea와 ΔH 읽기" data-part="② 활성화 에너지">
+  <p class="kicker">② 활성화 에너지 · 도표 읽기</p>
+  <h2>같은 도표에서 Ea와 ΔH를 따로 읽는다</h2>
+  <div class="cols">
+    <div class="art">
+      <svg viewBox="0 0 700 300" aria-label="반응물 0 kJ, 활성화 상태 150 kJ, 생성물 −50 kJ인 에너지 도표">
+        <defs><marker id="eh-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker>
+          <marker id="eh-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1971c2"/></marker>
+          <marker id="eh-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker></defs>
+        <line x1="60" y1="20" x2="60" y2="280" stroke="#343a40" stroke-width="3"/>
+        <path d="M70 170 L180 170 C 250 170, 260 50, 320 50 C 380 50, 400 210, 470 210 L560 210" fill="none" stroke="#343a40" stroke-width="5"/>
+        <line x1="120" y1="50" x2="640" y2="50" stroke="#adb5bd" stroke-width="2" stroke-dasharray="8 6"/>
+        <line x1="180" y1="170" x2="640" y2="170" stroke="#adb5bd" stroke-width="2" stroke-dasharray="8 6"/>
+        <line x1="560" y1="210" x2="640" y2="210" stroke="#adb5bd" stroke-width="2" stroke-dasharray="8 6"/>
+        <line x1="130" y1="166" x2="130" y2="60" stroke="#e03131" stroke-width="4" marker-end="url(#eh-r)"/>
+        <line x1="530" y1="174" x2="530" y2="202" stroke="#1971c2" stroke-width="4" marker-end="url(#eh-b)"/>
+        <line x1="620" y1="206" x2="620" y2="60" stroke="#2b8a3e" stroke-width="4" marker-end="url(#eh-g)"/>
+        <g font-size="20" font-weight="800"><text x="8" y="56" fill="#343a40">150</text><text x="24" y="176" fill="#343a40">0</text><text x="4" y="216" fill="#343a40">−50</text>
+          <text x="140" y="120" fill="#c92a2a">Ea</text><text x="488" y="196" fill="#1864ab">ΔH</text><text x="630" y="140" fill="#2b8a3e">역</text><text x="630" y="164" fill="#2b8a3e">Ea</text>
+          <text x="80" y="200" fill="#495057">반응물</text><text x="470" y="240" fill="#495057">생성물</text></g>
+      </svg>
+    </div>
+    <div>
+      <p class="big" data-step="1">정반응의 Ea = 150 − 0 = <b class="blank" data-n="7" data-step="1">150</b> kJ</p>
+      <p class="big mt" data-step="2">ΔH = −50 − 0 = <b class="blank" data-n="8" data-step="2">−50</b> kJ (발열)</p>
+      <p class="big mt" data-step="3">역반응의 Ea = 150 − (−50) = <b class="blank" data-n="9" data-step="3">200</b> kJ</p>
+      <p class="small mt" data-step="3">역반응의 Ea = 정반응의 Ea − ΔH</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>단위는 kJ/mol로 생각합니다. 기준선이 서로 다르다는 것을 짚어 줍니다.</p>
+    <p data-at="1">빈칸 7번, 150. 반응물에서 꼭대기까지의 높이입니다.</p>
+    <p data-at="2">빈칸 8번, −50. 반응물에서 생성물까지의 높이로, 지난 단원의 ΔH입니다. 언덕 높이와는 관계없습니다.</p>
+    <p data-at="3">빈칸 9번, 200. 거꾸로 갈 때는 생성물에서 꼭대기까지 올라가야 합니다. 발열 반응의 역반응은 언덕이 더 높습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 언덕 넘기 비유 -->
+<section class="slide" id="s-hill" data-title="언덕이 낮으면 빠르다" data-part="② 활성화 에너지">
+  <p class="kicker">② 활성화 에너지 · 언덕 넘기 비유</p>
+  <h2>언덕이 낮을수록 넘어가는 공이 많다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 260" aria-label="낮은 언덕은 많은 공이 넘어가고, 높은 언덕은 적은 공만 넘어간다">
+      <defs><marker id="hl-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker></defs>
+      <path d="M60 220 L200 220 C 270 220, 290 130, 340 130 C 390 130, 410 230, 480 230 L620 230" fill="none" stroke="#343a40" stroke-width="6"/>
+      <path d="M780 220 L920 220 C 990 220, 1010 30, 1060 30 C 1110 30, 1130 230, 1200 230 L1340 230" fill="none" stroke="#343a40" stroke-width="6"/>
+      <g fill="#fab005"><circle cx="90" cy="204" r="14"/><circle cx="125" cy="204" r="14"/><circle cx="160" cy="204" r="14"/><circle cx="500" cy="214" r="14"/><circle cx="535" cy="214" r="14"/><circle cx="570" cy="214" r="14"/><circle cx="605" cy="214" r="14"/></g>
+      <g fill="#fab005"><circle cx="810" cy="204" r="14"/><circle cx="845" cy="204" r="14"/><circle cx="880" cy="204" r="14"/><circle cx="915" cy="204" r="14"/><circle cx="950" cy="204" r="14"/><circle cx="1240" cy="214" r="14"/></g>
+      <path d="M250 150 Q 340 70 430 150" fill="none" stroke="#2b8a3e" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#hl-a)"/>
+      <g font-size="26" font-weight="900"><text x="220" y="60" fill="#2b8a3e">Ea 작다 → 많이 넘는다</text><text x="965" y="90" fill="#c92a2a" text-anchor="end">Ea 크다 → 조금 넘는다</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">Ea가 <b class="blank" data-n="10" data-step="1">작을수록</b> 언덕을 넘을 에너지를 가진 입자의 비율이 커진다</p>
+  <p class="big center" data-step="2">→ 유효 충돌이 많아져 반응 속도가 <b class="blank" data-n="11" data-step="2">빠르다</b></p>
+  <aside class="script">
+    <p>같은 온도라면 입자들의 에너지 분포는 같습니다. 언덕 높이만 다를 때를 비교합니다.</p>
+    <p data-at="1">빈칸 10번, 작을수록.</p>
+    <p data-at="2">빈칸 11번, 빠르다. 반응마다 빠르기가 다른 가장 큰 까닭이 Ea입니다. 촉매는 이 언덕을 낮추는 물질로, 다음 시간에 다룹니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 2 -->
+<section class="slide soft" id="s-check2" data-title="발열 반응과 Ea" data-part="② 활성화 에너지">
+  <p class="kicker">② 활성화 에너지 · 확인</p>
+  <h2>“발열 반응은 활성화 에너지가 필요 없다.” 옳을까?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 옳다. 에너지를 내놓으니 언덕이 없다</div>
+    <div class="opt right" data-step="1">② 옳지 않다. 발열 반응도 처음에 언덕(Ea)을 넘어야 한다</div>
+    <div class="opt wrong" data-step="1">③ 옳지 않다. 발열 반응은 Ea가 ΔH와 같다</div>
+  </div>
+  <div class="card mt" data-step="2"><p class="big" style="margin:0">활성화 에너지(Ea)와 반응 엔탈피(ΔH)는 서로 <b class="blank" data-n="12" data-step="2">다른</b> 양이다. Ea는 언제나 양수, ΔH는 + 또는 −</p></div>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘발열 반응은 활성화 에너지가 필요 없다’는 흔한 오개념입니다. 성냥을 긋는 마찰열이 처음 언덕을 넘을 에너지를 줍니다. 한번 타기 시작하면 내놓은 열이 옆 분자들의 언덕을 넘겨 주어 계속 탑니다. 첫 추리의 답은 ㉡입니다.</p>
+    <p data-at="2">빈칸 12번, 다른. 앞 도표에서 Ea 150, ΔH −50처럼 값이 서로 관계없습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>충분한 에너지와 알맞은 방향, 그리고 언덕 높이</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">반응하려면 입자가 충돌해야 하지만, 모든 충돌이 반응으로 이어지지는 않는다.</li>
+    <li data-k="2" data-step="2">충분한 에너지와 알맞은 방향을 갖춘 충돌만 반응을 일으키며, 이를 유효 충돌이라 한다.</li>
+    <li data-k="3" data-step="3">반응이 일어나기 위해 넘어야 하는 최소 에너지가 활성화 에너지(Ea)이다.</li>
+    <li data-k="4" data-step="4">Ea가 작을수록 유효 충돌의 비율이 커져 반응이 빠르다.</li>
+    <li data-k="5" data-step="5">Ea는 ΔH와 다른 양이며, 발열 반응도 활성화 에너지가 필요하다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">충돌 이론.</p>
+    <p data-at="2">유효 충돌, 첫 번째 오개념.</p>
+    <p data-at="3">정의.</p>
+    <p data-at="4">속도와의 관계.</p>
+    <p data-at="5">두 번째 오개념, 첫 추리의 답.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 정반응의 Ea = 80 kJ, ΔH = −30 kJ인 반응에서 역반응의 활성화 에너지는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 50 kJ</div>
+        <div class="opt wrong" data-step="1">㉡ 80 kJ</div>
+        <div class="opt right" data-step="1">㉢ 110 kJ</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 유효 충돌이 되기 위한 조건으로 옳은 것은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 충분한 에너지와 알맞은 방향</div>
+        <div class="opt wrong" data-step="2">㉡ 크기가 큰 분자끼리의 충돌</div>
+        <div class="opt wrong" data-step="2">㉢ 발열 반응일 것</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢. 80 − (−30) = 110 kJ. 도표를 그려 생성물에서 꼭대기까지 재게 하면 실수가 줄어듭니다. ㉠은 부호를 잘못 처리한 답입니다.</p>
+    <p data-at="2">2번은 ㉠. 분자의 크기나 ΔH의 부호는 조건이 아닙니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 반응을 빠르게 만드는 방법 찾기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>‘유효 충돌 수 = 충돌 수 × 에너지가 충분한 비율 × 방향이 맞는 비율’이라고 할 때, 반응을 빠르게 하려면 어느 것을 어떻게 늘릴 수 있을지 모둠별로 방법을 두 가지 이상 생각하고, 일상의 예를 하나씩 들어 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 반응 속도에 영향을 주는 요인</h3><p>농도를 높이면, 온도를 올리면, 촉매를 넣으면 유효 충돌은 어떻게 달라질까요? 오늘의 언덕 그림으로 설명합니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>충돌 수는 농도·표면적으로(산소 속에서 더 잘 타는 불, 가루로 만든 설탕), 에너지가 충분한 비율은 온도로(음식을 냉장고에), 언덕 높이는 촉매로(효소) 바꿀 수 있다는 답을 이끌어 냅니다. 다음 시간의 예고가 됩니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

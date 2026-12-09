@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 반응 속도 (물질과 에너지 Ⅳ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 40px; font-weight: 900; text-align: center; margin: 22px 0 10px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 30px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 26px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 20px; text-align: center; }
+  .calc th { background: var(--soft); }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="반응물의 농도가 시간에 따라 줄어드는 곡선과 처음과 나중의 기울기를 나타낸 접선">
+      <line x1="520" y1="60" x2="520" y2="440" stroke="#868e96" stroke-width="4"/><line x1="520" y1="440" x2="1120" y2="440" stroke="#868e96" stroke-width="4"/>
+      <polyline fill="none" stroke="#74c0fc" stroke-width="7" points="520,80 560,150 600,205 640,250 680,285 720,312 760,334 800,352 840,366 880,378 920,388 960,396 1000,403 1040,408 1080,412 1120,415"/>
+      <line x1="540" y1="60" x2="640" y2="300" stroke="#ff8787" stroke-width="5" stroke-dasharray="14 10"/>
+      <line x1="860" y1="352" x2="1060" y2="400" stroke="#ffd43b" stroke-width="5" stroke-dasharray="14 10"/>
+      <g font-size="26" font-weight="800" fill="#ced4da"><text x="470" y="80">[A]</text><text x="1130" y="470">시간</text></g>
+      <text x="660" y="250" font-size="26" font-weight="900" fill="#ff8787">처음: 빠르다</text>
+      <text x="900" y="330" font-size="26" font-weight="900" fill="#ffd43b">나중: 느리다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅳ 반응 속도 · 01</p>
+    <h1>반응 속도</h1>
+    <p class="sub" data-step="1">얼마나 빨리 줄어드는지는 농도가 정하고, 그 관계는 실험이 정한다</p>
+  </div>
+  <aside class="script">
+    <p>지난 단원에서 반응이 ‘일어나는가’를 판단했다면, 이번 단원은 ‘얼마나 빨리 일어나는가’입니다. 다이아몬드는 흑연으로 바뀌는 것이 자발적이지만 아주 느렸습니다.</p>
+    <p data-at="1">부제의 두 가지, 농도와 실험이 오늘의 핵심입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="몸속의 약" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>몸속 약의 양이 반으로 줄어드는 데 4시간</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>어떤 진통제를 먹은 뒤, 혈액 속 약의 농도가 4시간 만에 처음의 절반으로 줄었습니다.</p>
+      <p class="mt">남은 약이 <b>다시 절반으로</b> 줄어드는 데에는 시간이 얼마나 걸릴까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 4시간보다 짧다</div>
+        <div class="opt">㉡ 4시간이다</div>
+        <div class="opt">㉢ 4시간보다 길다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>약 봉투에 ‘4시간마다 복용’ 같은 말이 적혀 있는 까닭과 이어집니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">‘남은 양이 적으니 더 빨리 없어진다’(㉠), ‘농도가 낮아져 느려진다’(㉢) 같은 까닭을 칠판에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>반응 속도</b><span>단위 시간당 농도 변화량</span></div>
+    <div class="card"><b>속도식</b><span>v = k[A]ᵐ[B]ⁿ</span></div>
+    <div class="card"><b>반응 차수</b><span>속도식의 지수 m, n</span></div>
+    <div class="card"><b>반감기</b><span>농도가 절반이 되는 데 걸리는 시간</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 반응 속도 정의 -->
+<section class="slide" id="s-def" data-title="반응 속도의 정의" data-part="① 반응 속도와 속도식">
+  <p class="kicker">① 반응 속도와 속도식 · 정의</p>
+  <h2>반응 속도 = 단위 시간당 농도 변화량</h2>
+  <p class="big center" data-step="1">단위 시간 동안 반응물의 <b class="blank" data-n="1" data-step="1">농도</b> 감소량 또는 생성물의 농도 증가량</p>
+  <p class="fx" data-step="1">v = − Δ[반응물] ÷ Δt = Δ[생성물] ÷ Δt</p>
+  <p class="center" data-step="1">단위: M/s = mol/(L·s) &nbsp;·&nbsp; 반응물은 줄어드므로 − 부호를 붙여 속도를 양수로 만든다</p>
+  <div class="card mt2" data-step="2"><p class="big" style="margin:0">A → B에서 [A]가 20초 동안 0.50 M에서 0.30 M으로 줄었다면<br>평균 반응 속도 = (0.50 − 0.30) ÷ 20 = <b class="blank" data-n="2" data-step="2">0.010</b> M/s</p></div>
+  <aside class="script">
+    <p>자동차의 속력이 단위 시간당 이동 거리인 것처럼, 반응 속도는 단위 시간당 농도 변화입니다.</p>
+    <p data-at="1">빈칸 1번, 농도. [ ]는 몰 농도(M)라는 뜻입니다. 기체가 생기면 부피, 앙금이 생기면 질량 변화로도 잴 수 있습니다.</p>
+    <p data-at="2">빈칸 2번, 0.010 M/s. 줄어든 농도 0.20 M을 걸린 시간 20초로 나눕니다.</p>
+  </aside>
+</section>
+
+<!-- 5 농도-시간 곡선 -->
+<section class="slide soft" id="s-curve" data-title="평균 속도와 순간 속도" data-part="① 반응 속도와 속도식">
+  <p class="kicker">① 반응 속도와 속도식 · 농도–시간 그래프</p>
+  <h2>반응이 진행될수록 속도는 느려진다</h2>
+  <div class="cols">
+    <div class="art">
+      <svg viewBox="0 0 700 330" aria-label="반응물 농도가 시간에 따라 곡선으로 줄어들고, 처음의 접선은 가파르고 나중의 접선은 완만하다">
+        <line x1="80" y1="20" x2="80" y2="290" stroke="#343a40" stroke-width="3"/><line x1="80" y1="290" x2="670" y2="290" stroke="#343a40" stroke-width="3"/>
+        <polyline fill="none" stroke="#1971c2" stroke-width="5" points="80,50 120,103 160,144 200,177 240,202 280,221 320,236 360,248 400,258 440,265 480,270 520,275 560,278 600,281 640,283"/>
+        <line x1="90" y1="81" x2="250" y2="226" stroke="#e03131" stroke-width="4" stroke-dasharray="10 7"/><circle cx="160" cy="144" r="8" fill="#e03131"/>
+        <line x1="300" y1="237" x2="520" y2="282" stroke="#e67700" stroke-width="4" stroke-dasharray="10 7"/><circle cx="400" cy="258" r="8" fill="#e67700"/>
+        <g font-size="22" font-weight="800"><text x="20" y="36" fill="#343a40">[A]</text><text x="620" y="320" fill="#343a40">시간</text>
+          <text x="180" y="120" fill="#c92a2a">가파르다 → 빠르다</text><text x="410" y="225" fill="#d9480f">완만하다 → 느리다</text></g>
+      </svg>
+    </div>
+    <div>
+      <p class="big" data-step="1">어느 한 순간의 반응 속도(순간 속도)<br>= 그 점에서 그은 <b class="blank" data-n="3" data-step="1">접선</b>의 기울기</p>
+      <p class="mt" data-step="2">반응물의 농도가 줄어들수록 접선이 완만해진다 → 반응 속도는 반응물의 농도와 관계가 있다</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>앞에서 구한 값은 20초 동안의 평균 속도입니다. 곡선 위 두 점을 이은 직선의 기울기입니다.</p>
+    <p data-at="1">빈칸 3번, 접선. 수학의 미분계수와 같은 생각입니다.</p>
+    <p data-at="2">그렇다면 농도와 속도는 정확히 어떤 관계일까요? 그것을 나타낸 식이 속도식입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 속도식 -->
+<section class="slide" id="s-law" data-title="속도식" data-part="① 반응 속도와 속도식">
+  <p class="kicker">① 반응 속도와 속도식 · 속도식</p>
+  <h2>속도와 농도의 관계를 식으로 나타낸다</h2>
+  <p class="eq fx">aA + bB → 생성물 &nbsp;&nbsp; v = k[A]<sup>m</sup>[B]<sup>n</sup></p>
+  <div class="cols mt">
+    <div class="card" data-step="1"><h3>k</h3><p class="big" style="margin:0"><b class="blank" data-n="4" data-step="1">속도 상수</b> — 온도가 같으면 일정하고, 농도와 관계없다</p></div>
+    <div class="card" data-step="2"><h3>m, n (반응 차수)</h3><p class="big" style="margin:0">반응식의 계수 a, b가 아니라 <b class="blank" data-n="5" data-step="2">실험</b>으로 정한다</p><p class="small">전체 반응 차수 = m + n</p></div>
+  </div>
+  <aside class="script">
+    <p>A, B에 붙은 a, b는 반응식의 계수이고, 지수 m, n은 따로 정합니다.</p>
+    <p data-at="1">빈칸 4번, 속도 상수. 온도나 촉매가 바뀌면 k가 바뀝니다. 다음 시간과 그다음 시간에 다룹니다.</p>
+    <p data-at="2">빈칸 5번, 실험. 반응이 실제로는 여러 단계를 거쳐 일어나기 때문에 계수만 보고는 차수를 알 수 없습니다. 바로 확인합니다.</p>
+  </aside>
+</section>
+
+<!-- 7 초기 속도 실험 -->
+<section class="slide soft" id="s-rate" data-title="초기 속도로 차수 구하기" data-part="① 반응 속도와 속도식">
+  <p class="kicker">① 반응 속도와 속도식 · 초기 속도 실험</p>
+  <h2>A + B → C 의 속도식을 실험 자료로 구하기</h2>
+  <table class="calc">
+    <tr><th>실험</th><th>[A] (M)</th><th>[B] (M)</th><th>초기 속도 (M/s)</th></tr>
+    <tr><td>1</td><td>0.10</td><td>0.10</td><td>2.0 × 10⁻³</td></tr>
+    <tr><td>2</td><td><b>0.20</b></td><td>0.10</td><td>4.0 × 10⁻³</td></tr>
+    <tr><td>3</td><td>0.10</td><td><b>0.20</b></td><td>8.0 × 10⁻³</td></tr>
+  </table>
+  <div class="cols mt">
+    <div class="card" data-step="1"><p style="margin:0">실험 1 → 2: [A] 2배, 속도 2배<br>→ A에 대해 <b class="blank" data-n="6" data-step="1">1</b>차</p></div>
+    <div class="card" data-step="2"><p style="margin:0">실험 1 → 3: [B] 2배, 속도 4배<br>→ B에 대해 <b class="blank" data-n="7" data-step="2">2</b>차</p></div>
+  </div>
+  <p class="big center mt" data-step="3">속도식 <b class="blank" data-n="8" data-step="3">v = k[A][B]²</b> &nbsp;(전체 3차, k = 2.0 M⁻²·s⁻¹)</p>
+  <aside class="script">
+    <p>반응을 막 시작했을 때의 속도(초기 속도)를 잽니다. 한 번에 한 물질의 농도만 바꾸는 것이 요령입니다.</p>
+    <p data-at="1">빈칸 6번. 2배 → 2배는 2의 1제곱, 1차입니다.</p>
+    <p data-at="2">빈칸 7번. 2배 → 4배는 2의 2제곱, 2차입니다. 8배면 3차, 그대로면 0차입니다.</p>
+    <p data-at="3">빈칸 8번. 반응식의 계수는 둘 다 1이었는데 B는 2차입니다. k는 실험 1 값을 넣어 2.0 × 10⁻³ ÷ (0.10 × 0.10²)로 구합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 확인 -->
+<section class="slide" id="s-check1" data-title="차수는 계수와 같을까?" data-part="① 반응 속도와 속도식">
+  <p class="kicker">① 반응 속도와 속도식 · 확인</p>
+  <h2>2NO(g) + 2H₂(g) → N₂(g) + 2H₂O(g)의 속도식은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① v = k[NO]²[H₂]² (계수를 그대로 지수로)</div>
+    <div class="opt right" data-step="1">② 실험으로 정해야 한다 (실제로는 v = k[NO]²[H₂])</div>
+    <div class="opt wrong" data-step="1">③ v = k[NO][H₂] (지수는 언제나 1)</div>
+  </div>
+  <p class="why mt" data-step="2">실험해 보면 [H₂]를 2배로 했을 때 속도가 4배가 아니라 2배가 됩니다. 반응식의 계수만으로는 차수를 정할 수 없습니다.</p>
+  <aside class="script">
+    <p>30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘속도식의 차수는 반응식 계수와 같다’는 흔한 오개념입니다.</p>
+    <p data-at="2">NO는 우연히 계수와 차수가 같지만 H₂는 다릅니다. 이 반응은 여러 단계로 일어나기 때문입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 반감기 -->
+<section class="slide soft" id="s-half" data-title="1차 반응의 반감기" data-part="② 1차 반응과 반감기">
+  <p class="kicker">② 1차 반응과 반감기 · 반감기</p>
+  <h2>절반이 되는 데 걸리는 시간은 늘 같다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 320" aria-label="1차 반응에서 농도가 100에서 50, 25, 12.5로 같은 시간 간격마다 절반씩 줄어든다">
+      <g transform="translate(330 0)">
+      <line x1="80" y1="20" x2="80" y2="290" stroke="#343a40" stroke-width="3"/><line x1="80" y1="290" x2="680" y2="290" stroke="#343a40" stroke-width="3"/>
+      <polyline fill="none" stroke="#1971c2" stroke-width="5" points="80,50 110,81 140,108 170,132 200,152 230,170 260,186 290,199 320,211 350,221 380,230 410,238 440,245 470,250 500,256 530,260 560,264 590,267 620,270 650,273"/>
+      <g stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"><line x1="80" y1="170" x2="230" y2="170"/><line x1="230" y1="170" x2="230" y2="290"/><line x1="80" y1="230" x2="380" y2="230"/><line x1="380" y1="230" x2="380" y2="290"/><line x1="80" y1="260" x2="530" y2="260"/><line x1="530" y1="260" x2="530" y2="290"/></g>
+      <g font-size="22" font-weight="800" fill="#343a40" text-anchor="end"><text x="70" y="58">100</text><text x="70" y="178">50</text><text x="70" y="236">25</text><text x="70" y="266">12.5</text></g>
+      <g font-size="22" font-weight="800" fill="#e03131" text-anchor="middle"><text x="155" y="312">t½</text><text x="305" y="312">t½</text><text x="455" y="312">t½</text></g>
+      <text x="640" y="250" font-size="22" font-weight="800" fill="#343a40">시간</text>
+      </g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">반응물의 농도가 처음의 절반이 되는 데 걸리는 시간 → <b class="blank" data-n="9" data-step="1">반감기</b> (t½)</p>
+  <p class="big center" data-step="2">1차 반응의 반감기는 처음 농도와 관계없이 <b class="blank" data-n="10" data-step="2">일정</b>하다</p>
+  <aside class="script">
+    <p>1차 반응, 곧 v = k[A]인 반응의 농도 변화입니다. 100에서 50, 50에서 25, 25에서 12.5로 줄어드는 시간 간격을 비교하게 합니다.</p>
+    <p data-at="1">빈칸 9번, 반감기.</p>
+    <p data-at="2">빈칸 10번, 일정. 농도가 반이면 속도도 반이라, 남은 양의 절반을 없애는 데 같은 시간이 걸립니다. 첫 추리의 답은 ㉡ 4시간입니다. 몸에서 약이 줄어드는 과정이 1차 반응이기 때문입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 반감기 계산 -->
+<section class="slide" id="s-calc" data-title="반감기 계산" data-part="② 1차 반응과 반감기">
+  <p class="kicker">② 1차 반응과 반감기 · 계산</p>
+  <h2>반감기가 n번 지나면 처음의 (½)ⁿ</h2>
+  <table class="calc">
+    <tr><th>지난 반감기 수</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+    <tr><td>남은 양 (처음 100 g)</td><td>100 g</td><td>50 g</td><td>25 g</td><td>12.5 g</td></tr>
+    <tr data-step="1"><td>처음에 대한 비</td><td>1</td><td>1/2</td><td>1/4</td><td><b class="blank" data-n="11" data-step="1">1/8</b></td></tr>
+  </table>
+  <p class="fx" style="margin-top:34px" data-step="2">1차 반응: t½ = 0.693 ÷ k</p>
+  <p class="big center" data-step="2">k = 0.0693 /분이면 t½ = 0.693 ÷ 0.0693 = <b class="blank" data-n="12" data-step="2">10</b> 분</p>
+  <aside class="script">
+    <p>반감기 수만 세면 남은 양을 바로 구할 수 있습니다.</p>
+    <p data-at="1">빈칸 11번, 1/8. 3번 반으로 나눕니다.</p>
+    <p data-at="2">빈칸 12번, 10분. 0.693은 ln 2입니다. k가 클수록(빠른 반응일수록) 반감기가 짧습니다. 식에 처음 농도가 없다는 것이 ‘일정하다’의 근거입니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인·활용 -->
+<section class="slide soft" id="s-check2" data-title="반감기가 지나면?" data-part="② 1차 반응과 반감기">
+  <p class="kicker">② 1차 반응과 반감기 · 확인과 활용</p>
+  <h2>반감기가 2번 지나면 반응물은?</h2>
+  <div class="opts" style="max-width:1100px">
+    <div class="opt wrong" data-step="1">① 모두 사라진다 (절반 + 절반)</div>
+    <div class="opt right" data-step="1">② 처음의 1/4이 남는다</div>
+    <div class="opt wrong" data-step="1">③ 처음의 1/2이 남는다</div>
+  </div>
+  <div class="cols mt2" data-step="2">
+    <div class="card"><h3>방사성 동위 원소</h3><p>탄소-14의 반감기는 약 5730년 → 유물에 남은 탄소-14의 비율로 나이를 잰다 (연대 측정)</p></div>
+    <div class="card"><h3>약물</h3><p>약의 반감기에 맞춰 먹는 간격을 정한다 → 혈액 속 농도를 알맞게 유지</p></div>
+  </div>
+  <aside class="script">
+    <p>30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘반감기가 지나면 반응물이 모두 사라진다’, ‘두 번 지나면 0’이라는 흔한 오개념입니다. 절반은 ‘처음 양’이 아니라 ‘남은 양’의 절반입니다.</p>
+    <p data-at="2">방사성 붕괴도 1차 반응처럼 반감기가 일정합니다. 유물에 탄소-14가 처음의 1/4 남았다면 반감기 2번, 약 11460년이 지난 것입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>속도는 농도가 정하고, 그 관계는 실험이 정한다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">반응 속도는 단위 시간당 반응물의 농도 감소량 또는 생성물의 농도 증가량이다.</li>
+    <li data-k="2" data-step="2">속도식 v = k[A]ᵐ[B]ⁿ의 차수 m, n은 반응식의 계수가 아니라 실험으로 정한다.</li>
+    <li data-k="3" data-step="3">농도를 2배로 했을 때 속도가 2배면 1차, 4배면 2차이다.</li>
+    <li data-k="4" data-step="4">1차 반응의 반감기는 처음 농도와 관계없이 일정하다(t½ = 0.693 ÷ k).</li>
+    <li data-k="5" data-step="5">반감기 2번이면 1/4, 3번이면 1/8이 남는다(방사성 연대 측정, 약 복용 간격).</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">정의.</p>
+    <p data-at="2">속도식과 첫 번째 오개념.</p>
+    <p data-at="3">차수 판단.</p>
+    <p data-at="4">반감기, 첫 추리의 답.</p>
+    <p data-at="5">두 번째 오개념과 활용.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. A → 2B 반응에서 [A]를 2배로 하였더니 초기 속도가 4배가 되었다. A에 대한 반응 차수는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 1차</div>
+        <div class="opt right" data-step="1">㉡ 2차</div>
+        <div class="opt wrong" data-step="1">㉢ 4차</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 반감기가 5분인 1차 반응에서 반응물의 처음 농도가 0.80 M일 때, 15분 뒤 농도는?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 0.10 M</div>
+        <div class="opt wrong" data-step="2">㉡ 0.27 M</div>
+        <div class="opt wrong" data-step="2">㉢ 0 M</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 2배 → 4배는 2²입니다. ㉠은 계수 1을, ㉢은 속도 배수를 그대로 쓴 답입니다.</p>
+    <p data-at="2">2번은 ㉠. 15분은 반감기 3번이므로 0.80 × 1/8 = 0.10 M입니다. ㉡은 3으로 나눈 답, ㉢은 ‘모두 사라진다’는 오개념입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 약 먹는 간격 정하기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>반감기가 4시간인 진통제를 한 번 먹으면 혈액 속 농도가 100에서 시작합니다. 농도가 25 아래로 떨어지기 전에 다시 먹어야 한다면 몇 시간 간격이 알맞을지, 반감기 계단 그래프를 그려 정하고 그 까닭을 설명해 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 유효 충돌과 활성화 에너지</h3><p>분자들은 1초에 수십억 번 부딪치는데 왜 반응은 그렇게 빠르지 않을까요? 반응이 일어나는 충돌의 조건을 알아봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>100 → 50(4시간) → 25(8시간)이므로 8시간 안에 다시 먹어야 합니다. 실제 복용 간격에는 개인차와 안전 여유가 들어간다는 것도 덧붙입니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
