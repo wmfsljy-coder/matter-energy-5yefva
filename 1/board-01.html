@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 기체 (물질과 에너지 Ⅰ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .big-eq { font-size: 64px; font-weight: 900; text-align: center; letter-spacing: 2px; margin: 10px 0 18px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="주사기 안에서 기체 분자들이 흩어져 움직이는 모습">
+      <rect x="560" y="200" width="620" height="140" rx="14" fill="none" stroke="#a5d8ff" stroke-width="5"/><rect x="530" y="255" width="30" height="30" fill="#a5d8ff"/><circle cx="826" cy="238" r="12" fill="#74b6ff"/><circle cx="683" cy="256" r="12" fill="#74b6ff"/><circle cx="727" cy="235" r="12" fill="#74b6ff"/><circle cx="918" cy="315" r="12" fill="#74b6ff"/><circle cx="768" cy="269" r="12" fill="#74b6ff"/><circle cx="618" cy="233" r="12" fill="#74b6ff"/><circle cx="911" cy="239" r="12" fill="#74b6ff"/><circle cx="593" cy="311" r="12" fill="#74b6ff"/><circle cx="792" cy="314" r="12" fill="#74b6ff"/><circle cx="650" cy="295" r="12" fill="#74b6ff"/><circle cx="961" cy="265" r="12" fill="#74b6ff"/><circle cx="953" cy="315" r="12" fill="#74b6ff"/><circle cx="830" cy="307" r="12" fill="#74b6ff"/><circle cx="880" cy="268" r="12" fill="#74b6ff"/><rect x="1000" y="206" width="20" height="128" fill="#ced4da"/><rect x="1020" y="262" width="220" height="16" fill="#adb5bd"/><rect x="1240" y="225" width="20" height="90" fill="#ced4da"/>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 분자 크기와 개수는 실제 비율이 아닙니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅰ 물질의 세 가지 상태 · 01</p>
+    <h1>기체</h1>
+    <p class="sub" data-step="1">압력, 온도, 양이 바뀌면 기체의 부피는 어떻게 될까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 기체의 부피를 바꾸는 세 가지(압력, 온도, 양)를 차례로 보고 하나의 식으로 묶습니다. 마지막에 섞인 기체의 압력까지 다룹니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제 질문을 칠판에 적어 두고 끝에 다시 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="부푸는 과자 봉지" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>이럴 때 기체의 부피는 어떻게 될까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td>㉠ 높은 산에 들고 간 과자 봉지</td><td class="v">↑ / ↓</td></tr>
+        <tr><td>㉡ 찌그러진 탁구공을 뜨거운 물에 넣으면</td><td class="v">↑ / ↓</td></tr>
+        <tr><td>㉢ 20 ℃ → 40 ℃로 데운 풍선</td><td class="v">몇 배?</td></tr>
+      </table>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>세 경우에서 바뀐 것이 압력인지, 온도인지 먼저 적고 부피가 커질지(↑) 작아질지(↓), ㉢은 몇 배가 될지 예상해 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>각자 고르게 하고 손을 들어 확인만 합니다.</p>
+    <p>㉢에서 ‘온도가 2배니까 부피도 2배’라는 답이 나오면 칠판에 적어 둡니다. 오늘 고칩니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>보일 법칙</b><span>온도 일정: 압력과 부피</span></div>
+    <div class="card"><b>샤를 법칙</b><span>압력 일정: 온도와 부피</span></div>
+    <div class="card"><b>이상 기체 방정식</b><span>PV = nRT</span></div>
+    <div class="card"><b>부분 압력</b><span>섞인 기체 하나하나의 압력</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 보일 -->
+<section class="slide" id="s-boyle" data-title="보일 법칙" data-part="① 압력·온도와 부피">
+  <p class="kicker">① 압력과 부피 · 온도 일정</p>
+  <h2>누르면 부피가 줄어든다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="주사기를 눌러 압력을 1 atm에서 2 atm으로 올리면 부피가 4 L에서 2 L로 줄고, 압력-부피 그래프는 반비례 곡선">
+    <g><rect x="80" y="30" width="400" height="80" rx="8" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><rect x="60" y="60" width="20" height="20" fill="#5f6b80"/><circle cx="212" cy="53" r="9" fill="#1462d8"/><circle cx="331" cy="49" r="9" fill="#1462d8"/><circle cx="289" cy="63" r="9" fill="#1462d8"/><circle cx="116" cy="70" r="9" fill="#1462d8"/><circle cx="249" cy="86" r="9" fill="#1462d8"/><circle cx="140" cy="56" r="9" fill="#1462d8"/><circle cx="322" cy="92" r="9" fill="#1462d8"/><circle cx="448" cy="47" r="9" fill="#1462d8"/><circle cx="406" cy="59" r="9" fill="#1462d8"/><circle cx="207" cy="86" r="9" fill="#1462d8"/><rect x="470" y="34" width="14" height="72" fill="#868e96"/><rect x="484" y="64" width="90" height="12" fill="#adb5bd"/><rect x="574" y="44" width="14" height="52" fill="#868e96"/><text x="610" y="80" font-size="26" font-weight="900" fill="#161b28">1 atm · 4 L</text></g><g data-step="1"><rect x="80" y="170" width="400" height="80" rx="8" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><rect x="60" y="200" width="20" height="20" fill="#5f6b80"/><circle cx="124" cy="214" r="9" fill="#1462d8"/><circle cx="199" cy="204" r="9" fill="#1462d8"/><circle cx="105" cy="195" r="9" fill="#1462d8"/><circle cx="168" cy="200" r="9" fill="#1462d8"/><circle cx="224" cy="220" r="9" fill="#1462d8"/><circle cx="180" cy="229" r="9" fill="#1462d8"/><circle cx="254" cy="191" r="9" fill="#1462d8"/><circle cx="153" cy="229" r="9" fill="#1462d8"/><circle cx="249" cy="220" r="9" fill="#1462d8"/><circle cx="99" cy="229" r="9" fill="#1462d8"/><rect x="270" y="174" width="14" height="72" fill="#868e96"/><rect x="284" y="204" width="290" height="12" fill="#adb5bd"/><rect x="574" y="184" width="14" height="52" fill="#868e96"/><text x="610" y="220" font-size="26" font-weight="900" fill="#161b28">2 atm · 2 L</text></g><line x1="820" y1="250" x2="1360" y2="250" stroke="#161b28" stroke-width="3"/><line x1="820" y1="250" x2="820" y2="20" stroke="#161b28" stroke-width="3"/><text x="1340" y="298" font-size="22" font-weight="800" text-anchor="end" fill="#5f6b80">압력 P (atm)</text><text x="830" y="28" font-size="22" font-weight="800" fill="#5f6b80">부피 V (L)</text><text x="935" y="276" font-size="20" text-anchor="middle" fill="#5f6b80">1</text><text x="1050" y="276" font-size="20" text-anchor="middle" fill="#5f6b80">2</text><text x="1280" y="276" font-size="20" text-anchor="middle" fill="#5f6b80">4</text><text x="810" y="231" font-size="20" text-anchor="end" fill="#5f6b80">1</text><text x="810" y="205" font-size="20" text-anchor="end" fill="#5f6b80">2</text><text x="810" y="153" font-size="20" text-anchor="end" fill="#5f6b80">4</text><polyline points="878,42 883,61 889,77 895,90 900,101 906,111 912,120 918,128 924,134 929,141 935,146 941,151 946,155 952,160 958,163 964,167 970,170 975,173 981,176 987,178 993,181 998,183 1004,185 1010,187 1016,189 1021,191 1027,192 1033,194 1039,195 1044,197 1050,198 1056,199 1062,200 1067,202 1073,203 1079,204 1084,205 1090,206 1096,207 1102,208 1108,208 1113,209 1119,210 1125,211 1130,211 1136,212 1142,213 1148,214 1153,214 1159,215 1165,215 1171,216 1176,216 1182,217 1188,217 1194,218 1199,218 1205,219 1211,219 1217,220 1222,220 1228,221 1234,221 1240,222 1245,222 1251,222 1257,223 1263,223 1268,223 1274,224 1280,224 1286,224 1291,225 1297,225 1303,225 1309,226 1314,226 1320,226 1326,226 1332,227 1337,227" fill="none" stroke="#d9302c" stroke-width="5" data-step="2"/><circle cx="935" cy="146" r="8" fill="#d9302c" data-step="2"/><circle cx="1050" cy="198" r="8" fill="#d9302c" data-step="2"/><circle cx="1280" cy="224" r="8" fill="#d9302c" data-step="2"/>
+  </svg>
+  <p data-step="1">일정한 온도에서 기체의 부피는 압력에 <b class="blank" data-n="1" data-step="1">반비례</b>한다 → <b class="blank" data-n="2" data-step="2">보일</b> 법칙 <span class="c-mute">(PV = 일정)</span></p>
+  <aside class="script">
+    <p>끝을 막은 주사기를 눌러 압력을 두 배로 올립니다.</p>
+    <p data-at="1">빈칸 1번, 반비례. 압력 2배에 부피는 1/2배입니다.</p>
+    <p data-at="2">빈칸 2번, 보일. 그래프는 직선이 아니라 곡선이에요. P와 V를 곱하면 늘 4로 같습니다. 첫 추리 ㉠은 바깥 압력이 낮아져 부피가 커진 경우입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 보일 분자 -->
+<section class="slide soft" id="s-boyle2" data-title="왜 압력이 커질까" data-part="① 압력·온도와 부피">
+  <p class="kicker">① 분자로 본 보일 법칙</p>
+  <h2>같은 분자가 좁은 곳에서 더 자주 부딪힌다</h2>
+  <div class="cols">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>압력 P</b></td><td><b>부피 V</b></td><td class="v">P × V</td></tr>
+        <tr><td>1 atm</td><td>4 L</td><td class="v">4</td></tr>
+        <tr><td>2 atm</td><td>2 L</td><td class="v">4</td></tr>
+        <tr><td>4 atm</td><td>1 L</td><td class="v">4</td></tr>
+      </table>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>분자 운동으로 보면</h3>
+      <p>부피가 줄면 단위 부피 속 분자 수가 늘어 용기 벽에 <b class="blank" data-n="3" data-step="1">충돌</b>하는 횟수가 많아진다 → 압력이 커진다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>표에서 P × V가 모두 4라는 것을 확인합니다. 계산 문제는 P₁V₁ = P₂V₂로 풉니다.</p>
+    <p data-at="1">빈칸 3번, 충돌. 기체의 압력은 분자들이 벽에 부딪히는 힘에서 생깁니다.</p>
+  </aside>
+</section>
+
+<!-- 6 샤를 -->
+<section class="slide" id="s-charles" data-title="샤를 법칙" data-part="① 압력·온도와 부피">
+  <p class="kicker">① 온도와 부피 · 압력 일정</p>
+  <h2>데우면 부피가 커진다</h2>
+  <svg viewBox="0 0 1400 310" width="1400" height="310" aria-label="압력이 일정할 때 온도-부피 그래프는 직선이고, 연장하면 영하 273도에서 부피가 0이 된다">
+    <line x1="200" y1="270" x2="1240" y2="270" stroke="#161b28" stroke-width="3"/><line x1="700" y1="290" x2="700" y2="20" stroke="#161b28" stroke-width="3"/><text x="1240" y="300" font-size="22" font-weight="800" text-anchor="end" fill="#5f6b80">온도 t (℃)</text><text x="710" y="30" font-size="22" font-weight="800" fill="#5f6b80">부피 V</text><text x="860" y="296" font-size="20" text-anchor="middle" fill="#5f6b80">100</text><text x="1020" y="296" font-size="20" text-anchor="middle" fill="#5f6b80">200</text><line x1="700" y1="161" x2="1180" y2="41" stroke="#1462d8" stroke-width="6"/><g data-step="1"><line x1="263" y1="270" x2="700" y2="161" stroke="#1462d8" stroke-width="4" stroke-dasharray="12 10"/><circle cx="263" cy="270" r="10" fill="#d9302c"/><text x="263" y="238" font-size="24" font-weight="900" text-anchor="middle" fill="#d9302c">−273 ℃ (0 K)</text></g><text x="940" y="79" font-size="22" font-weight="800" fill="#1462d8" text-anchor="end">측정한 범위</text>
+  </svg>
+  <p data-step="2">일정한 압력에서 기체의 부피는 <b class="blank" data-n="4" data-step="2">절대 온도</b>에 비례한다 → <b class="blank" data-n="5" data-step="3">샤를</b> 법칙 <span class="c-mute">(V/T = 일정)</span></p>
+  <aside class="script">
+    <p>온도를 올리면 부피가 일정하게 늘어 그래프가 직선입니다. 첫 추리 ㉡의 탁구공이 펴지는 까닭이에요.</p>
+    <p data-at="1">직선을 거꾸로 이으면 −273 ℃에서 부피가 0이 됩니다. 이 온도를 0으로 삼은 것이 절대 온도, 단위 K입니다.</p>
+    <p data-at="2">빈칸 4번, 절대 온도. 섭씨온도가 아니라 절대 온도에 비례합니다.</p>
+    <p data-at="3">빈칸 5번, 샤를.</p>
+  </aside>
+</section>
+
+<!-- 7 오개념 -->
+<section class="slide soft" id="s-kelvin" data-title="섭씨 2배는 부피 2배?" data-part="① 압력·온도와 부피">
+  <p class="kicker">① 흔한 실수</p>
+  <h2>20 ℃ → 40 ℃, 부피는 2배가 될까?</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>절대 온도로 바꾸기</h3>
+      <p data-step="1">T(K) = t(℃) + <b class="blank" data-n="6" data-step="1">273</b></p>
+      <p class="mt" data-step="2">20 ℃ = 293 K, 40 ℃ = 313 K</p>
+    </div>
+    <div class="card yel" data-step="3">
+      <h3>부피 변화</h3>
+      <p>313 ÷ 293 ≈ 1.07 → 부피는 약 1.07배</p>
+      <p class="mt c-mute">섭씨온도의 숫자가 2배여도 절대 온도는 2배가 아니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 ㉢을 확인합니다.</p>
+    <p data-at="1">빈칸 6번, 273.</p>
+    <p data-at="2">섭씨로는 두 배지만 절대 온도로는 293에서 313입니다.</p>
+    <p data-at="3">부피는 7 % 정도만 늘어요. 기체 계산에서는 온도를 반드시 K로 바꿉니다.</p>
+  </aside>
+</section>
+
+<!-- 8 아보가드로 -->
+<section class="slide" id="s-avo" data-title="아보가드로 법칙" data-part="② 이상 기체 방정식">
+  <p class="kicker">② 기체의 양과 부피</p>
+  <h2>같은 부피에는 같은 수의 분자가 있다</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="같은 온도와 압력에서 같은 부피의 헬륨, 질소, 이산화 탄소 상자에 분자가 6개씩 들어 있는 그림">
+    <rect x="150" y="30" width="300" height="200" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><circle cx="210" cy="80" r="13" fill="#f59f00"/><circle cx="310" cy="70" r="13" fill="#f59f00"/><circle cx="390" cy="110" r="13" fill="#f59f00"/><circle cx="230" cy="170" r="13" fill="#f59f00"/><circle cx="320" cy="150" r="13" fill="#f59f00"/><circle cx="385" cy="190" r="13" fill="#f59f00"/><text x="300" y="270" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">He</text><rect x="550" y="30" width="300" height="200" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><circle cx="600" cy="80" r="13" fill="#4263eb"/><circle cx="620" cy="80" r="13" fill="#4263eb"/><circle cx="700" cy="70" r="13" fill="#4263eb"/><circle cx="720" cy="70" r="13" fill="#4263eb"/><circle cx="780" cy="110" r="13" fill="#4263eb"/><circle cx="800" cy="110" r="13" fill="#4263eb"/><circle cx="620" cy="170" r="13" fill="#4263eb"/><circle cx="640" cy="170" r="13" fill="#4263eb"/><circle cx="710" cy="150" r="13" fill="#4263eb"/><circle cx="730" cy="150" r="13" fill="#4263eb"/><circle cx="775" cy="190" r="13" fill="#4263eb"/><circle cx="795" cy="190" r="13" fill="#4263eb"/><text x="700" y="270" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">N₂</text><rect x="950" y="30" width="300" height="200" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><circle cx="988" cy="80" r="12" fill="#e03131"/><circle cx="1010" cy="80" r="14" fill="#343a40"/><circle cx="1032" cy="80" r="12" fill="#e03131"/><circle cx="1088" cy="70" r="12" fill="#e03131"/><circle cx="1110" cy="70" r="14" fill="#343a40"/><circle cx="1132" cy="70" r="12" fill="#e03131"/><circle cx="1168" cy="110" r="12" fill="#e03131"/><circle cx="1190" cy="110" r="14" fill="#343a40"/><circle cx="1212" cy="110" r="12" fill="#e03131"/><circle cx="1008" cy="170" r="12" fill="#e03131"/><circle cx="1030" cy="170" r="14" fill="#343a40"/><circle cx="1052" cy="170" r="12" fill="#e03131"/><circle cx="1098" cy="150" r="12" fill="#e03131"/><circle cx="1120" cy="150" r="14" fill="#343a40"/><circle cx="1142" cy="150" r="12" fill="#e03131"/><circle cx="1163" cy="190" r="12" fill="#e03131"/><circle cx="1185" cy="190" r="14" fill="#343a40"/><circle cx="1207" cy="190" r="12" fill="#e03131"/><text x="1100" y="270" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">CO₂</text><text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 실제로는 셀 수 없이 많은 분자가 들어 있습니다</text>
+  </svg>
+  <p data-step="1">같은 온도·압력에서 같은 부피 속 기체의 <b class="blank" data-n="7" data-step="1">분자 수</b>는 종류와 관계없이 같다 → 아보가드로 법칙</p>
+  <p data-step="2">0 ℃, 1 atm에서 기체 1 mol의 부피 = <b class="blank" data-n="8" data-step="2">22.4</b> L</p>
+  <aside class="script">
+    <p>분자가 무겁든 가볍든, 원자 몇 개로 되어 있든 상관없습니다.</p>
+    <p data-at="1">빈칸 7번, 분자 수. 기체 분자 사이의 거리가 분자 크기보다 훨씬 커서 분자의 종류가 부피에 거의 영향을 주지 않기 때문입니다.</p>
+    <p data-at="2">빈칸 8번, 22.4. 기체의 양이 2배면 부피도 2배입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 이상 기체 방정식 -->
+<section class="slide soft" id="s-ideal" data-title="이상 기체 방정식" data-part="② 이상 기체 방정식">
+  <p class="kicker">② 세 법칙을 하나로</p>
+  <h2>PV = nRT</h2>
+  <div class="cols">
+    <div class="card">
+      <p>보일 V ∝ 1/P · 샤를 V ∝ T · 아보가드로 V ∝ n</p>
+      <p class="big-eq" data-step="1">PV = <b class="blank" data-n="9" data-step="1">nRT</b></p>
+      <p data-step="2">기체 상수 R = <b class="blank" data-n="10" data-step="2">0.082</b> atm·L/(mol·K)</p>
+    </div>
+    <div class="card yel" data-step="3">
+      <h3>예) 27 ℃, 1 atm에서 기체 2 mol의 부피</h3>
+      <p>V = nRT / P = 2 × 0.082 × 300 ÷ 1 = 49.2 L</p>
+      <p class="mt c-mute">온도는 27 + 273 = 300 K로 바꿔 넣는다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>세 비례 관계를 합치면 V는 nT/P에 비례하고, 비례 상수를 R로 둡니다.</p>
+    <p data-at="1">빈칸 9번, nRT.</p>
+    <p data-at="2">빈칸 10번, 0.082. 단위를 맞추려면 압력은 atm, 부피는 L, 온도는 K로 넣습니다. 0 ℃ 1 atm 1 mol을 넣으면 22.4 L가 나오는지 확인시켜도 좋습니다.</p>
+    <p data-at="3">계산 과정을 칠판에 직접 써 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 10 실제 기체 -->
+<section class="slide" id="s-real" data-title="이상 기체와 실제 기체" data-part="② 이상 기체 방정식">
+  <p class="kicker">② 이상 기체와 실제 기체</p>
+  <h2>실제 기체는 언제 이 식을 잘 따를까</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>이상 기체의 가정</h3>
+      <p>분자 자체의 부피와 분자 사이의 인력을 무시한다.</p>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>실제 기체</h3>
+      <p><b class="blank" data-n="11" data-step="1">높은</b> 온도, <b class="blank" data-n="12" data-step="2">낮은</b> 압력에서 이상 기체에 가깝게 행동한다.</p>
+      <p class="mt c-mute" data-step="2">분자가 빠르고 서로 멀리 떨어져 있어 인력과 분자 부피의 영향이 작기 때문</p>
+    </div>
+  </div>
+  <div class="card blue mt2" data-step="3"><p style="margin:0">활용 예: 자동차 에어백에 필요한 기체의 양, 기상 관측 기구가 높이 올라가며 부푸는 정도를 이상 기체 방정식으로 어림한다.</p></div>
+  <aside class="script">
+    <p>이상 기체는 계산을 위해 단순하게 생각한 기체입니다.</p>
+    <p data-at="1">빈칸 11번, 높은. 분자가 빨라 서로 끌어당기는 효과가 작아집니다.</p>
+    <p data-at="2">빈칸 12번, 낮은. 분자 사이가 멀어 분자 자체의 부피가 무시할 만해집니다.</p>
+    <p data-at="3">‘근사적으로’ 쓴다는 점을 강조합니다. 활용 사례 조사는 마지막 활동으로 연결합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 부분 압력 -->
+<section class="slide soft" id="s-partial" data-title="부분 압력과 몰 분율" data-part="③ 혼합 기체">
+  <p class="kicker">③ 섞인 기체의 압력</p>
+  <h2>각 기체의 압력을 더하면 전체 압력</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="질소 0.8 atm과 산소 0.2 atm 막대를 쌓으면 섞었을 때 전체 1 atm">
+    <line x1="180" y1="260" x2="1060" y2="260" stroke="#161b28" stroke-width="3"/><rect x="220" y="84" width="150" height="176" fill="#4263eb" stroke="#fff" stroke-width="3"/><text x="295" y="181" font-size="24" font-weight="900" text-anchor="middle" fill="#fff">N₂ 0.8</text><text x="295" y="292" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">N₂만 있을 때</text><rect x="480" y="216" width="150" height="44" fill="#e03131" stroke="#fff" stroke-width="3"/><text x="555" y="247" font-size="24" font-weight="900" text-anchor="middle" fill="#fff">O₂ 0.2</text><text x="555" y="292" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">O₂만 있을 때</text><text x="745" y="160" font-size="48" font-weight="900" text-anchor="middle" fill="#5f6b80">=</text><rect x="820" y="84" width="150" height="176" fill="#4263eb" stroke="#fff" stroke-width="3"/><text x="895" y="181" font-size="24" font-weight="900" text-anchor="middle" fill="#fff">N₂ 0.8</text><rect x="820" y="40" width="150" height="44" fill="#e03131" stroke="#fff" stroke-width="3"/><text x="895" y="71" font-size="24" font-weight="900" text-anchor="middle" fill="#fff">O₂ 0.2</text><text x="895" y="292" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">섞었을 때 1 atm</text><text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">같은 용기 · 같은 온도 · 단위 atm</text>
+  </svg>
+  <p data-step="1">부분 압력의 합 = 전체 압력 (돌턴 법칙) · 부분 압력 = 전체 압력 × <b class="blank" data-n="13" data-step="1">몰 분율</b></p>
+  <p class="c-mute" data-step="2">예) N₂ 0.8 mol + O₂ 0.2 mol, 전체 1 atm → O₂의 몰 분율 0.2/1.0 = 0.2 → O₂ 부분 압력 0.2 atm</p>
+  <aside class="script">
+    <p>같은 용기에서 각 기체는 다른 기체가 없는 것처럼 제 몫의 압력을 냅니다.</p>
+    <p data-at="1">빈칸 13번, 몰 분율. 전체 몰수 가운데 그 기체가 차지하는 비율입니다.</p>
+    <p data-at="2">공기 조성과 거의 같은 예입니다. 압력은 분자 수에 비례하니 몰 분율만큼 나눠 가집니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 무거운 기체" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>같은 온도·압력에서 1 L 속 분자 수를 비교하면?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 무거운 CO₂ 분자가 He보다 더 적게 들어 있다</div>
+      <div class="opt right" data-step="1">㉡ CO₂와 He의 분자 수는 같다</div>
+      <div class="opt wrong" data-step="1">㉢ 크기가 작은 He 분자가 더 많이 들어 있다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. 아보가드로 법칙. 질량은 CO₂ 쪽이 크지만 분자 수는 같습니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">보일: 온도 일정, V ∝ 1/P · 샤를: 압력 일정, V ∝ T(절대 온도, K = ℃ + 273).</li>
+    <li data-k="2" data-step="1">아보가드로: 같은 온도·압력·부피에 같은 수의 분자. 0 ℃, 1 atm에서 1 mol = 22.4 L.</li>
+    <li data-k="3" data-step="2">PV = nRT (R = 0.082 atm·L/(mol·K)), 실제 기체는 높은 온도·낮은 압력에서 이상 기체에 가깝다.</li>
+    <li data-k="4" data-step="3">부분 압력 = 전체 압력 × 몰 분율, 부분 압력의 합 = 전체 압력.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">첫 추리 답: ㉠ 커진다, ㉡ 커진다, ㉢ 약 1.07배.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 온도 일정, 2 atm에서 3 L인 기체를 1 atm으로 하면?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">1.5 L</div>
+        <div class="opt wrong" data-step="1">3 L</div>
+        <div class="opt right" data-step="1">6 L</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 압력 일정, 27 ℃에서 3 L인 기체를 327 ℃로 하면?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">약 36 L</div>
+        <div class="opt right" data-step="2">6 L</div>
+        <div class="opt wrong" data-step="2">3.3 L</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: 2 × 3 = 1 × V, V = 6 L.</p>
+    <p data-at="2">2번: 300 K → 600 K로 2배이니 6 L. 섭씨로 계산하면 327/27 ≈ 12배라 약 36 L로 틀립니다.</p>
+  </aside>
+</section>
+
+<!-- 15 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>조사 활동 (모둠)</h3><p>이상 기체 방정식을 근사적으로 쓰는 사례(에어백, 기상 관측 기구, 잠수용 공기통 등)와 생활 속 혼합 기체 하나를 골라, 어떤 값을 넣어 무엇을 계산하는지 정리해 발표해 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 액체</h3><p>기체 분자는 서로 멀리 떨어져 있었습니다. 그렇다면 액체 분자들은 무엇이 붙잡고 있을까요? 분자 사이의 힘을 알아봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>조사 결과는 다음 시간 시작 5분 동안 두 모둠만 발표하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 반응 엔탈피와 열화학 반응식 (물질과 에너지 Ⅲ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 40px; font-weight: 900; text-align: center; margin: 26px 0 10px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 28px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 22px; text-align: center; }
+  .calc th { background: var(--soft); }
+  .eq { font-size: 34px; font-weight: 800; text-align: center; margin: 10px 0; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="높은 엔탈피의 반응물에서 낮은 엔탈피의 생성물로 내려가며 열을 내놓는 그림">
+      <defs><marker id="cv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ff8787"/></marker></defs>
+      <line x1="560" y1="120" x2="760" y2="120" stroke="#ced4da" stroke-width="8"/>
+      <line x1="840" y1="400" x2="1040" y2="400" stroke="#ced4da" stroke-width="8"/>
+      <path d="M800 130 L800 385" stroke="#ff8787" stroke-width="6" marker-end="url(#cv-ar)"/>
+      <g font-size="26" font-weight="800" fill="#ced4da" text-anchor="middle"><text x="660" y="100">반응물</text><text x="940" y="450">생성물</text></g>
+      <text x="830" y="270" font-size="30" font-weight="900" fill="#ff8787">ΔH &lt; 0</text>
+      <g stroke="#ffa94d" stroke-width="5" fill="none" stroke-linecap="round"><path d="M1080 250 q20 -20 0 -40 q-20 -20 0 -40"/><path d="M1130 250 q20 -20 0 -40 q-20 -20 0 -40"/></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅲ 화학 변화의 자발성 · 01</p>
+    <h1>반응 엔탈피와 열화학 반응식</h1>
+    <p class="sub" data-step="1">열이 나가면 물질의 에너지는 줄어든다</p>
+  </div>
+  <aside class="script">
+    <p>오늘부터 화학 반응에서 드나드는 에너지를 다룹니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제가 오늘 가장 많이 틀리는 부호 문제의 답입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="손난로의 에너지" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>손난로가 뜨거워질 때, 손난로 속 물질의 에너지는?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>흔들어 쓰는 손난로 속에서는 철가루가 산소와 반응하며 열을 냅니다.</p>
+      <p class="mt">반응이 끝났을 때, 손난로 속 <b>물질이 가진 에너지</b>는 처음보다 어떻게 되었을까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 늘었다</div>
+        <div class="opt">㉡ 줄었다</div>
+        <div class="opt">㉢ 그대로다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손난로를 실제로 보여 주면 좋습니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">‘뜨거워졌으니 에너지가 늘었다’는 ㉠의 까닭을 칠판에 적어 둡니다. 오늘 이 생각을 바로잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>엔탈피 H</b><span>일정한 압력에서 물질이 가진 에너지</span></div>
+    <div class="card"><b>반응 엔탈피 ΔH</b><span>반응 전후 엔탈피의 변화량</span></div>
+    <div class="card"><b>발열 · 흡열</b><span>열을 내놓는 반응, 흡수하는 반응</span></div>
+    <div class="card"><b>열화학 반응식</b><span>상태와 ΔH를 함께 쓴 반응식</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 엔탈피 -->
+<section class="slide" id="s-def" data-title="엔탈피와 반응 엔탈피" data-part="① 반응 엔탈피">
+  <p class="kicker">① 반응 엔탈피 · 정의</p>
+  <h2>물질이 가진 에너지, 그리고 그 변화량</h2>
+  <p class="big center" data-step="1">일정한 압력에서 물질이 가진 에너지 → <b class="blank" data-n="1" data-step="1">엔탈피</b> (H)</p>
+  <p class="fx" data-step="2">반응 엔탈피 ΔH = <b class="blank" data-n="2" data-step="2">H(생성물) − H(반응물)</b></p>
+  <div class="card mt2" data-step="3"><p class="big" style="margin:0">엔탈피 자체의 값은 잴 수 없고, 반응에서 드나드는 열로 <b>변화량 ΔH</b>만 구한다. 단위는 kJ 또는 kJ/mol.</p></div>
+  <aside class="script">
+    <p>엔탈피는 ‘물질 속에 저장된 에너지’ 정도로 이해시킵니다. 일정한 압력에서 드나드는 열과 같아 화학에서 편리하게 씁니다.</p>
+    <p data-at="1">빈칸 1번, 엔탈피.</p>
+    <p data-at="2">빈칸 2번, 나중 빼기 처음, 생성물 빼기 반응물입니다. 순서를 거꾸로 쓰는 실수가 많습니다.</p>
+    <p data-at="3">우리가 다루는 것은 언제나 변화량입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 발열·흡열 -->
+<section class="slide soft" id="s-sign" data-title="발열과 흡열의 부호" data-part="① 반응 엔탈피">
+  <p class="kicker">① 반응 엔탈피 · 엔탈피 그림</p>
+  <h2>열이 나가면 ΔH는 음수, 들어오면 양수</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 270" aria-label="발열 반응은 생성물이 반응물보다 낮고, 흡열 반응은 생성물이 반응물보다 높다">
+      <defs><marker id="sg-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker>
+        <marker id="sg-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1971c2"/></marker></defs>
+      <g font-size="22" font-weight="800" fill="#343a40">
+        <line x1="120" y1="30" x2="120" y2="250" stroke="#343a40" stroke-width="3"/><text x="70" y="40">H</text>
+        <line x1="160" y1="70" x2="330" y2="70" stroke="#343a40" stroke-width="6"/><text x="245" y="58" text-anchor="middle">반응물</text>
+        <line x1="400" y1="210" x2="570" y2="210" stroke="#343a40" stroke-width="6"/><text x="485" y="244" text-anchor="middle">생성물</text>
+        <path d="M365 78 L365 200" stroke="#e03131" stroke-width="5" marker-end="url(#sg-r)"/>
+        <text x="345" y="30" font-size="28" font-weight="900" fill="#e03131" text-anchor="middle">발열 반응</text>
+      </g>
+      <g font-size="22" font-weight="800" fill="#343a40" data-step="2">
+        <line x1="800" y1="30" x2="800" y2="250" stroke="#343a40" stroke-width="3"/><text x="750" y="40">H</text>
+        <line x1="840" y1="210" x2="1010" y2="210" stroke="#343a40" stroke-width="6"/><text x="925" y="244" text-anchor="middle">반응물</text>
+        <line x1="1080" y1="70" x2="1250" y2="70" stroke="#343a40" stroke-width="6"/><text x="1165" y="58" text-anchor="middle">생성물</text>
+        <path d="M1045 200 L1045 80" stroke="#1971c2" stroke-width="5" marker-end="url(#sg-b)"/>
+        <text x="1025" y="30" font-size="28" font-weight="900" fill="#1971c2" text-anchor="middle">흡열 반응</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+    <div class="card" data-step="1"><p class="big" style="margin:0">발열: 열 방출, 주위 온도 ↑ → <b class="blank" data-n="3" data-step="1">ΔH &lt; 0</b></p><p class="small">예: 연소, 중화 반응, 손난로</p></div>
+    <div class="card" data-step="2"><p class="big" style="margin:0">흡열: 열 흡수, 주위 온도 ↓ → <b class="blank" data-n="4" data-step="2">ΔH &gt; 0</b></p><p class="small">예: 광합성, 탄산 칼슘의 열분해</p></div>
+  </div>
+  <aside class="script">
+    <p>세로축이 엔탈피입니다. 반응물과 생성물의 높이를 비교하게 합니다.</p>
+    <p data-at="1">빈칸 3번. 생성물이 더 낮으니 생성물 빼기 반응물은 음수입니다. 줄어든 만큼이 열로 주위에 나가 주위가 따뜻해집니다.</p>
+    <p data-at="2">빈칸 4번. 흡열은 반대입니다. 주위에서 열을 빼앗아 주위가 차가워집니다. 냉찜질 팩이 그 예입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 확인 -->
+<section class="slide" id="s-check1" data-title="손난로의 ΔH" data-part="① 반응 엔탈피">
+  <p class="kicker">① 반응 엔탈피 · 확인</p>
+  <h2>손난로 속 반응의 ΔH 부호는?</h2>
+  <div class="opts" style="max-width:1100px">
+    <div class="opt wrong" data-step="1">① ΔH &gt; 0 (열이 생기므로 +)</div>
+    <div class="opt right" data-step="1">② ΔH &lt; 0 (물질의 엔탈피가 줄었으므로 −)</div>
+    <div class="opt wrong" data-step="1">③ ΔH = 0 (에너지는 보존되므로)</div>
+  </div>
+  <p class="why mt" data-step="2">물질의 엔탈피가 줄어든 만큼이 열로 나가 손이 따뜻해집니다. 첫 추리의 답은 ㉡입니다.</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘발열 반응의 ΔH는 양수’라는 흔한 오개념입니다. ΔH는 주위가 아니라 물질(계)의 입장에서 쓴 값입니다.</p>
+    <p data-at="2">③은 에너지가 물질과 주위를 합쳐 보존된다는 것과 혼동한 답입니다. 물질의 엔탈피는 줄고 주위의 에너지는 늘어 합은 보존됩니다.</p>
+  </aside>
+</section>
+
+<!-- 7 열량계 -->
+<section class="slide soft" id="s-cal" data-title="열량계로 열 재기" data-part="① 반응 엔탈피">
+  <p class="kicker">① 반응 엔탈피 · 측정하기</p>
+  <h2>반응에서 드나든 열은 어떻게 잴까?</h2>
+  <div class="cols">
+    <div class="art">
+      <svg viewBox="0 0 520 350" aria-label="스타이로폼 컵 두 개를 겹치고 뚜껑에 온도계와 젓개를 꽂은 간이 열량계 단면">
+        <path d="M110 80 L140 300 L380 300 L410 80 Z" fill="#f8f9fa" stroke="#495057" stroke-width="5"/>
+        <path d="M130 95 L156 285 L364 285 L390 95 Z" fill="#fff" stroke="#adb5bd" stroke-width="3"/>
+        <path d="M148 140 L162 280 L358 280 L372 140 Z" fill="#a5d8ff"/>
+        <rect x="100" y="62" width="320" height="22" rx="6" fill="#ced4da" stroke="#495057" stroke-width="3"/>
+        <rect x="230" y="10" width="14" height="250" rx="7" fill="#fff" stroke="#495057" stroke-width="3"/><circle cx="237" cy="262" r="12" fill="#e03131"/><rect x="233" y="120" width="8" height="140" fill="#e03131"/>
+        <line x1="320" y1="20" x2="300" y2="250" stroke="#868e96" stroke-width="6"/>
+        <g font-size="20" font-weight="800" fill="#343a40"><text x="252" y="40">온도계</text><text x="330" y="40">젓개</text><text x="190" y="338">스타이로폼 컵 (열 출입 차단)</text><text x="222" y="200" fill="#1864ab" text-anchor="end">물 +</text><text x="222" y="226" fill="#1864ab" text-anchor="end">반응 물질</text></g>
+      </svg>
+    </div>
+    <div>
+      <p data-step="1">외부와 열 출입을 막고 온도 변화로 열을 재는 장치 → <b class="blank" data-n="5" data-step="1">열량계</b></p>
+      <p class="big mt" data-step="2">열량 q = 비열(c) × 질량(m) × 온도 변화(Δt)</p>
+      <p class="mt" data-step="3">물 100 g의 온도가 5.0 ℃ 올랐다면 (c = 4.2 J/(g·℃))</p>
+      <p class="big" data-step="3">q = 4.2 × 100 × 5.0 = 2100 J = <b class="blank" data-n="6" data-step="3">2.1</b> kJ 방출 (발열)</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>간이 열량계입니다. 컵을 두 겹으로 겹치고 뚜껑을 덮어 열이 새는 것을 줄입니다.</p>
+    <p data-at="1">빈칸 5번, 열량계.</p>
+    <p data-at="2">물의 온도 변화로 물이 얻거나 잃은 열을 구합니다.</p>
+    <p data-at="3">빈칸 6번, 2.1 kJ. 물의 온도가 올랐으니 반응이 열을 내놓은 것이고, 반응의 ΔH는 음수입니다. 용액을 물로 보고 계산합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 열화학 반응식 -->
+<section class="slide" id="s-eq" data-title="열화학 반응식" data-part="② 열화학 반응식">
+  <p class="kicker">② 열화학 반응식 · 쓰는 법</p>
+  <h2>반응식에 상태와 ΔH를 함께 쓴다</h2>
+  <p class="eq">CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l) &nbsp;&nbsp; ΔH = −890 kJ</p>
+  <p class="big center mt" data-step="1">물질의 상태와 ΔH를 함께 쓴 반응식 → <b class="blank" data-n="7" data-step="1">열화학 반응식</b></p>
+  <p class="big center" data-step="2">물질의 <b class="blank" data-n="8" data-step="2">상태</b>를 반드시 쓴다: (s) 고체 · (l) 액체 · (g) 기체 · (aq) 수용액</p>
+  <p class="center mt" data-step="3">ΔH는 반응식의 계수만큼(메테인 1 mol, 산소 2 mol …) 반응했을 때의 값이다</p>
+  <aside class="script">
+    <p>도시가스의 주성분인 메테인의 연소입니다. 메테인 1 mol이 타면 890 kJ의 열이 나옵니다.</p>
+    <p data-at="1">빈칸 7번, 열화학 반응식.</p>
+    <p data-at="2">빈칸 8번, 상태. 상태가 바뀌면 엔탈피도 달라지므로 꼭 씁니다. 잠시 뒤에 확인합니다.</p>
+    <p data-at="3">계수가 몰수를 뜻하므로 ½ 같은 분수 계수도 쓸 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 계수·역반응 -->
+<section class="slide soft" id="s-rule" data-title="계수와 역반응" data-part="② 열화학 반응식">
+  <p class="kicker">② 열화학 반응식 · 두 가지 규칙</p>
+  <h2>반응식을 바꾸면 ΔH도 따라 바뀐다</h2>
+  <table class="calc">
+    <tr><th>반응식</th><th>ΔH</th></tr>
+    <tr><td>H₂(g) + ½O₂(g) → H₂O(l)</td><td>−286 kJ</td></tr>
+    <tr data-step="1"><td>계수 2배: 2H₂(g) + O₂(g) → 2H₂O(l)</td><td><b class="blank" data-n="9" data-step="1">−572</b> kJ</td></tr>
+    <tr data-step="2"><td>역반응: H₂O(l) → H₂(g) + ½O₂(g)</td><td><b class="blank" data-n="10" data-step="2">+286</b> kJ</td></tr>
+  </table>
+  <p class="big center" style="margin-top:36px" data-step="2">계수를 n배 하면 ΔH도 n배, 역반응은 크기는 같고 부호만 반대</p>
+  <aside class="script">
+    <p>수소가 타서 물이 되는 반응입니다.</p>
+    <p data-at="1">빈칸 9번, −572 kJ. 반응하는 양이 두 배면 나오는 열도 두 배입니다.</p>
+    <p data-at="2">빈칸 10번, +286 kJ. 물을 분해하려면 수소가 탈 때 나온 만큼의 열을 다시 넣어야 합니다. 다음 시간 헤스 법칙에서 이 두 규칙을 계속 씁니다.</p>
+  </aside>
+</section>
+
+<!-- 10 상태별 ΔH -->
+<section class="slide" id="s-state" data-title="상태에 따라 다른 ΔH" data-part="② 열화학 반응식">
+  <p class="kicker">② 열화학 반응식 · 상태 비교</p>
+  <h2>물이 기체로 생길 때와 액체로 생길 때</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 270" aria-label="수소와 산소의 엔탈피가 가장 높고, 수증기는 242 kJ, 물은 286 kJ 아래에 있으며 둘의 차는 44 kJ">
+      <defs><marker id="st-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+      <g font-size="24" font-weight="800" fill="#343a40">
+        <line x1="380" y1="40" x2="1020" y2="40" stroke="#343a40" stroke-width="6"/><text x="1040" y="48">H₂(g) + ½O₂(g)</text>
+        <line x1="380" y1="185" x2="720" y2="185" stroke="#1971c2" stroke-width="6"/><text x="300" y="193" text-anchor="end" fill="#1864ab">H₂O(g)</text>
+        <line x1="380" y1="212" x2="1020" y2="212" stroke="#495057" stroke-width="6"/><text x="1040" y="220">H₂O(l)</text>
+        <path d="M480 48 L480 175" stroke="#e03131" stroke-width="5" marker-end="url(#st-r)"/><text x="500" y="125" fill="#c92a2a">−242 kJ</text>
+        <path d="M900 48 L900 202" stroke="#e03131" stroke-width="5" marker-end="url(#st-r)"/><text x="920" y="125" fill="#c92a2a">−286 kJ</text>
+      </g>
+      <text x="40" y="265" font-size="17" fill="#868e96">⚠ 높이는 대략적인 비율입니다</text>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">두 값의 차 = H₂O(l) → H₂O(g)에 필요한 열 = <b class="blank" data-n="11" data-step="1">44</b> kJ</p>
+  <p class="center" data-step="2">같은 반응이라도 생성물의 상태가 다르면 ΔH가 다르다 → 열화학 반응식에 상태를 꼭 쓰는 까닭</p>
+  <aside class="script">
+    <p>같은 수소의 연소인데 물이 수증기로 생기면 242 kJ, 액체 물로 생기면 286 kJ이 나옵니다.</p>
+    <p data-at="1">빈칸 11번, 44 kJ. 수증기가 물로 응결하며 열을 더 내놓기 때문입니다. 물이 증발할 때 44 kJ을 흡수한다는 뜻이기도 합니다.</p>
+    <p data-at="2">상태를 쓰지 않으면 어느 값인지 알 수 없습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 표준 생성 엔탈피 -->
+<section class="slide soft" id="s-std" data-title="표준 생성 엔탈피" data-part="② 열화학 반응식">
+  <p class="kicker">② 열화학 반응식 · 표준 생성 엔탈피</p>
+  <h2>원소로부터 화합물 1 mol을 만들 때의 ΔH</h2>
+  <div class="card"><p class="big" style="margin:0">25 ℃, 1 기압에서 가장 안정한 성분 원소로부터 화합물 1 mol이 생성될 때의 반응 엔탈피 → <b class="blank" data-n="12" data-step="1">표준 생성 엔탈피</b> (ΔH<sub>f</sub>°)</p></div>
+  <table class="calc mt2" data-step="2">
+    <tr><th>물질</th><th>ΔH<sub>f</sub>° (kJ/mol)</th></tr>
+    <tr><td>H₂O(l)</td><td>−286</td></tr>
+    <tr><td>H₂O(g)</td><td>−242</td></tr>
+    <tr><td>O₂(g), H₂(g) (원소)</td><td>0</td></tr>
+  </table>
+  <aside class="script">
+    <p>앞에서 본 H₂(g) + ½O₂(g) → H₂O(l)이 바로 물의 생성 반응입니다.</p>
+    <p data-at="1">빈칸 12번, 표준 생성 엔탈피. 물 1 mol을 만드는 반응이라 산소 계수가 ½입니다.</p>
+    <p data-at="2">가장 안정한 원소는 자기 자신을 만드는 셈이라 0입니다. 이 표를 쓰면 여러 반응의 ΔH를 계산할 수 있고, 다음 시간에 이어집니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>열이 나가면 물질의 에너지는 줄어든다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">일정한 압력에서 물질이 가진 에너지가 엔탈피(H)이고, ΔH = H(생성물) − H(반응물)이다.</li>
+    <li data-k="2" data-step="2">발열 반응은 ΔH &lt; 0, 흡열 반응은 ΔH &gt; 0이다.</li>
+    <li data-k="3" data-step="3">열화학 반응식은 상태와 ΔH를 함께 쓰며, 계수 2배면 ΔH 2배, 역반응은 부호가 바뀐다.</li>
+    <li data-k="4" data-step="4">같은 반응이라도 물질의 상태에 따라 ΔH가 다르다(H₂O(g)와 H₂O(l)).</li>
+    <li data-k="5" data-step="5">열량계로 반응에서 출입하는 열을 측정할 수 있다(q = cmΔt).</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">정의.</p>
+    <p data-at="2">부호, 첫 추리의 답.</p>
+    <p data-at="3">두 규칙.</p>
+    <p data-at="4">상태.</p>
+    <p data-at="5">측정.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 2CO(g) + O₂(g) → 2CO₂(g), ΔH = −566 kJ일 때 CO₂(g) → CO(g) + ½O₂(g)의 ΔH는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ −283 kJ</div>
+        <div class="opt right" data-step="1">㉡ +283 kJ</div>
+        <div class="opt wrong" data-step="1">㉢ +566 kJ</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 메테인 1 mol이 연소할 때 890 kJ의 열이 나온다. 메테인 0.50 mol이 연소할 때 나오는 열은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 445 kJ</div>
+        <div class="opt wrong" data-step="2">㉡ 890 kJ</div>
+        <div class="opt wrong" data-step="2">㉢ 1780 kJ</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 역반응이라 부호가 바뀌고, 계수가 절반이라 크기도 절반입니다. ㉢은 계수를 반으로 줄이지 않은 답입니다.</p>
+    <p data-at="2">2번은 ㉠. 반응한 양에 비례해 0.50 × 890 = 445 kJ입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 손난로와 냉찜질 팩 설계하기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>철가루의 산화(발열)와 질산 암모늄의 용해(흡열)를 이용해 손난로와 냉찜질 팩을 설계해 봅시다. 각각 ΔH의 부호, 주위 온도의 변화, 오래 또는 세게 작동시키려면 무엇을 바꿀지 엔탈피 그림과 함께 설명합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 헤스 법칙</h3><p>탄소가 일산화 탄소로 타는 반응처럼 직접 재기 어려운 ΔH는 어떻게 구할까요? 반응 경로가 달라도 ΔH는 같다는 법칙을 배웁니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>질산 암모늄의 용해는 화학 반응이 아니라 용해 과정이지만 같은 방법으로 ΔH를 씁니다. 손난로는 ΔH &lt; 0, 냉찜질 팩은 ΔH &gt; 0이라는 것을 엔탈피 그림으로 나타내게 하고, 물질의 양을 늘리면 드나드는 열이 늘어난다는 것까지 연결합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

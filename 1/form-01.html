@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 기체 (물질과 에너지 Ⅰ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 물질과 에너지 Ⅰ 01 기체. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "물질과 에너지", unit: "Ⅰ 물질의 세 가지 상태", part: "01 기체",
+  std: ["12물에01-01", "12물에01-02"], board: "board-01.html", sheet: "sheet-01.html", time: "10분",
+  items: [
+    { lv: "기본", type: "mc", ref: 4,
+      q: "온도가 일정할 때 기체의 압력을 2배로 높이면 부피는 어떻게 될까요?",
+      opts: ["2배가 된다", "1/2배가 된다", "4배가 된다", "변하지 않는다"],
+      a: 1, why: "보일 법칙: 온도가 일정하면 부피는 압력에 반비례합니다." },
+    { lv: "기본", type: "short", ref: 7, unit: "K",
+      q: "27 ℃를 절대 온도로 나타내면 몇 K일까요?",
+      a: ["300"], why: "T(K) = t(℃) + 273이므로 27 + 273 = 300 K입니다." },
+    { lv: "기본", type: "mc", ref: 8,
+      q: "0 ℃, 1 atm에서 기체 1 mol의 부피는?",
+      opts: ["11.2 L", "22.4 L", "24.5 L", "44.8 L"],
+      a: 1, why: "0 ℃, 1 atm에서 기체 1 mol은 종류와 관계없이 22.4 L입니다." },
+    { lv: "발전", type: "short", ref: 6, unit: "L",
+      q: "압력이 일정할 때 27 ℃에서 2 L인 기체를 327 ℃로 가열하면 부피는 몇 L가 될까요?",
+      a: ["4"], why: "300 K → 600 K로 절대 온도가 2배이므로 부피도 2배인 4 L입니다." },
+    { lv: "발전", type: "mc", ref: 9,
+      q: "0 ℃(273 K), 1 atm에서 기체 0.5 mol의 부피를 이상 기체 방정식으로 구하면? (R = 0.082 atm·L/(mol·K))",
+      opts: ["약 5.6 L", "약 11.2 L", "약 22.4 L", "약 44.8 L"],
+      a: 1, why: "V = nRT/P = 0.5 × 0.082 × 273 ÷ 1 ≈ 11.2 L입니다." },
+    { lv: "발전", type: "mc", ref: 11,
+      q: "헬륨(He) 1 mol과 네온(Ne) 3 mol을 섞은 기체의 전체 압력이 2 atm일 때, 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. He의 몰 분율은 0.25이다.<br>ㄴ. Ne의 부분 압력은 1.5 atm이다.<br>ㄷ. He의 부분 압력은 1 atm이다.",
+      opts: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 2, why: "몰 분율 He 1/4, Ne 3/4이므로 부분 압력은 He 0.5 atm, Ne 1.5 atm입니다." },
+    { lv: "심화", type: "essay", ref: 7,
+      q: "압력이 일정할 때 “풍선을 20 ℃에서 40 ℃로 데우면 온도가 2배이므로 부피도 2배가 된다.”는 주장을 평가하고, 실제 부피 변화를 계산 과정과 함께 쓰세요.",
+      model: "옳지 않다. 샤를 법칙에서 부피는 섭씨온도가 아니라 절대 온도에 비례한다. 20 ℃ = 293 K, 40 ℃ = 313 K이므로 부피는 313 ÷ 293 ≈ 1.07배가 된다.",
+      rubric: ["주장이 옳지 않다고 판단했다", "부피는 절대 온도에 비례한다(샤를 법칙)고 근거를 썼다", "293 K, 313 K로 바꿔 약 1.07배를 구했다"],
+      why: "기체 계산에서는 온도를 반드시 절대 온도(K)로 바꿉니다." }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>
