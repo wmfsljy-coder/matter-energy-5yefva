@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 액체 (물질과 에너지 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="비커 속 액체 분자들이 서로 끌어당기며 모여 있고 몇 개는 위로 날아가는 모습">
+      <path d="M600 110 L600 440 Q600 460 620 460 L980 460 Q1000 460 1000 440 L1000 110" fill="none" stroke="#a5d8ff" stroke-width="6"/><rect x="606" y="270" width="388" height="184" fill="#1c3a5e" opacity=".55"/><g><line x1="784" y1="373" x2="780" y2="420" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="784" y1="373" x2="738" y2="373" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="944" y1="360" x2="916" y2="394" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="944" y1="360" x2="891" y2="351" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="944" y1="360" x2="927" y2="301" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="944" y1="360" x2="967" y2="319" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="693" y1="367" x2="661" y2="408" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="693" y1="367" x2="640" y2="360" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="693" y1="367" x2="737" y2="327" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="693" y1="367" x2="738" y2="373" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="844" y1="406" x2="842" y2="349" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="844" y1="406" x2="882" y2="434" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="661" y1="408" x2="640" y2="360" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="866" y1="301" x2="810" y2="303" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="866" y1="301" x2="891" y2="351" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="866" y1="301" x2="842" y2="349" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="866" y1="301" x2="927" y2="301" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="964" y1="430" x2="916" y2="394" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="684" y1="297" x2="737" y2="327" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="684" y1="297" x2="636" y2="314" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="810" y1="303" x2="842" y2="349" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="640" y1="360" x2="636" y2="314" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="916" y1="394" x2="891" y2="351" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="916" y1="394" x2="882" y2="434" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="737" y1="327" x2="738" y2="373" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="891" y1="351" x2="842" y2="349" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="891" y1="351" x2="927" y2="301" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="733" y1="419" x2="780" y2="420" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="733" y1="419" x2="738" y2="373" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/><line x1="927" y1="301" x2="967" y2="319" stroke="#ffd43b" stroke-width="2" stroke-dasharray="6 6"/></g><circle cx="784" cy="373" r="14" fill="#74b6ff"/><circle cx="944" cy="360" r="14" fill="#74b6ff"/><circle cx="693" cy="367" r="14" fill="#74b6ff"/><circle cx="844" cy="406" r="14" fill="#74b6ff"/><circle cx="661" cy="408" r="14" fill="#74b6ff"/><circle cx="866" cy="301" r="14" fill="#74b6ff"/><circle cx="964" cy="430" r="14" fill="#74b6ff"/><circle cx="684" cy="297" r="14" fill="#74b6ff"/><circle cx="810" cy="303" r="14" fill="#74b6ff"/><circle cx="640" cy="360" r="14" fill="#74b6ff"/><circle cx="916" cy="394" r="14" fill="#74b6ff"/><circle cx="737" cy="327" r="14" fill="#74b6ff"/><circle cx="891" cy="351" r="14" fill="#74b6ff"/><circle cx="733" cy="419" r="14" fill="#74b6ff"/><circle cx="842" cy="349" r="14" fill="#74b6ff"/><circle cx="780" cy="420" r="14" fill="#74b6ff"/><circle cx="927" cy="301" r="14" fill="#74b6ff"/><circle cx="636" cy="314" r="14" fill="#74b6ff"/><circle cx="882" cy="434" r="14" fill="#74b6ff"/><circle cx="738" cy="373" r="14" fill="#74b6ff"/><circle cx="967" cy="319" r="14" fill="#74b6ff"/><circle cx="700" cy="200" r="14" fill="#74b6ff" opacity=".8"/><circle cx="860" cy="150" r="14" fill="#74b6ff" opacity=".8"/><circle cx="930" cy="230" r="14" fill="#74b6ff" opacity=".8"/><circle cx="780" cy="80" r="14" fill="#74b6ff" opacity=".8"/><circle cx="1060" cy="60" r="14" fill="#74b6ff" opacity=".8"/>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 분자 크기와 개수는 실제 비율이 아닙니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅰ 물질의 세 가지 상태 · 02</p>
+    <h1>액체</h1>
+    <p class="sub" data-step="1">무엇이 액체 분자들을 붙잡고 있을까, 왜 액체마다 끓는점이 다를까</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간 기체 분자는 서로 멀리 떨어져 거의 끌어당기지 않았습니다. 오늘은 분자들을 붙잡아 액체로 만드는 힘과, 그 힘이 끓는점을 정하는 방식을 봅니다. 빈칸은 1~13번입니다.</p>
+    <p data-at="1">부제 질문을 칠판에 적어 두고 끝에 다시 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="물과 황화 수소" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>더 가벼운 물이 왜 훨씬 높은 온도에서 끓을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>물질</b></td><td><b>분자 모양</b></td><td><b>분자량</b></td><td class="v">끓는점</td></tr>
+        <tr><td>물 H₂O</td><td>굽은형</td><td>18</td><td class="v">100 ℃</td></tr>
+        <tr><td>황화 수소 H₂S</td><td>굽은형</td><td>34</td><td class="v">약 −60 ℃</td></tr>
+      </table>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>㉠ 물이 끓을 때 끊어지는 것은? <b>O–H 결합 / 물 분자 사이의 힘</b></p>
+      <p class="mt">㉡ 물의 끓는점이 높은 까닭을 한 줄로 예상해 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>산소와 황은 같은 16족이고 분자 모양도 같은데 끓는점이 160 ℃나 차이 납니다.</p>
+    <p>㉠에서 ‘O–H 결합이 끊어진다’는 답이 나오면 칠판에 적어 둡니다. 오늘 고칩니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>분산력</b><span>모든 분자 사이의 힘</span></div>
+    <div class="card"><b>쌍극자·쌍극자 힘</b><span>극성 분자 사이의 힘</span></div>
+    <div class="card"><b>수소 결합</b><span>F, O, N과 H가 만드는 강한 끌림</span></div>
+    <div class="card"><b>증기 압력</b><span>끓는점을 정하는 압력</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 분자 간 상호작용 -->
+<section class="slide" id="s-inter" data-title="액체가 존재하는 까닭" data-part="① 분자 간 힘">
+  <p class="kicker">① 액체가 존재하는 까닭</p>
+  <h2>분자들이 서로 끌어당기기 때문에 모여 있다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="기체 상자에서는 분자가 흩어져 있고, 액체 상자에서는 분자들이 점선으로 표시된 힘으로 서로 끌어당기며 아래에 모여 있다">
+    <rect x="140" y="20" width="440" height="220" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><circle cx="200" cy="70" r="15" fill="#1462d8"/><circle cx="330" cy="120" r="15" fill="#1462d8"/><circle cx="480" cy="60" r="15" fill="#1462d8"/><circle cx="250" cy="190" r="15" fill="#1462d8"/><circle cx="420" cy="200" r="15" fill="#1462d8"/><circle cx="530" cy="150" r="15" fill="#1462d8"/><text x="360" y="280" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">기체: 분자 사이가 멀다</text><rect x="820" y="20" width="440" height="220" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><rect x="826" y="105" width="428" height="129" fill="#d0ebff"/><g data-step="1"><line x1="1130" y1="203" x2="1174" y2="199" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1130" y1="203" x2="1089" y2="200" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1033" y1="191" x2="1007" y2="148" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1033" y1="191" x2="998" y2="199" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1033" y1="191" x2="1058" y2="165" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1007" y1="148" x2="998" y2="199" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1007" y1="148" x2="965" y2="145" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1007" y1="148" x2="1058" y2="165" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1155" y1="147" x2="1174" y2="199" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1155" y1="147" x2="1201" y2="170" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="965" y1="145" x2="913" y2="148" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="855" y1="162" x2="899" y2="183" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1230" y1="133" x2="1201" y2="170" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="936" y1="217" x2="899" y2="183" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1174" y1="199" x2="1201" y2="170" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1174" y1="199" x2="1221" y2="207" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1058" y1="165" x2="1089" y2="200" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="899" y1="183" x2="913" y2="148" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="1201" y1="170" x2="1221" y2="207" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/></g><circle cx="1130" cy="203" r="15" fill="#1462d8"/><circle cx="1033" cy="191" r="15" fill="#1462d8"/><circle cx="1007" cy="148" r="15" fill="#1462d8"/><circle cx="998" cy="199" r="15" fill="#1462d8"/><circle cx="1155" cy="147" r="15" fill="#1462d8"/><circle cx="965" cy="145" r="15" fill="#1462d8"/><circle cx="855" cy="162" r="15" fill="#1462d8"/><circle cx="1230" cy="133" r="15" fill="#1462d8"/><circle cx="936" cy="217" r="15" fill="#1462d8"/><circle cx="1174" cy="199" r="15" fill="#1462d8"/><circle cx="1058" cy="165" r="15" fill="#1462d8"/><circle cx="899" cy="183" r="15" fill="#1462d8"/><circle cx="1089" cy="200" r="15" fill="#1462d8"/><circle cx="1201" cy="170" r="15" fill="#1462d8"/><circle cx="1221" cy="207" r="15" fill="#1462d8"/><circle cx="913" cy="148" r="15" fill="#1462d8"/><text x="1040" y="280" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">액체: 서로 끌어당기며 모여 있다</text><text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">점선 = 분자 사이에 끌어당기는 힘</text>
+  </svg>
+  <p data-step="1">분자들 사이에 서로 끌어당기는 힘 = <b class="blank" data-n="1" data-step="1">분자 간 상호작용</b> → 이 힘 덕분에 물질이 액체로 존재할 수 있다.</p>
+  <aside class="script">
+    <p>기체에서는 분자 사이가 멀어 끄는 힘이 거의 작용하지 않습니다.</p>
+    <p data-at="1">빈칸 1번, 분자 간 상호작용. 분자 간 힘이라고도 합니다. 이 힘이 없다면 모든 물질은 기체일 거예요.</p>
+  </aside>
+</section>
+
+<!-- 5 끓음 오개념 -->
+<section class="slide soft" id="s-boil" data-title="끓을 때 끊어지는 것" data-part="① 분자 간 힘">
+  <p class="kicker">① 흔한 실수 · 끓으면 분자가 쪼개질까</p>
+  <h2>끓을 때 끊어지는 것은 분자 사이의 힘이다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="액체 물을 가열해 끓이면 분자 사이의 점선 힘은 사라지지만 수증기 속 물 분자는 H2O 모양을 그대로 유지한다">
+    <rect x="80" y="30" width="420" height="210" rx="14" fill="#d0ebff" stroke="#5f6b80" stroke-width="4"/><g><line x1="150" y1="90" x2="250" y2="80" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="150" y1="90" x2="170" y2="180" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="250" y1="80" x2="350" y2="100" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="250" y1="80" x2="280" y2="175" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="350" y1="100" x2="440" y2="80" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="350" y1="100" x2="280" y2="175" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="350" y1="100" x2="390" y2="190" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="440" y1="80" x2="390" y2="190" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="170" y1="180" x2="280" y2="175" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/><line x1="280" y1="175" x2="390" y2="190" stroke="#f59f00" stroke-width="3" stroke-dasharray="6 6"/></g><circle cx="175" cy="93" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="141" cy="113" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="150" cy="90" r="15" fill="#e03131"/><circle cx="259" cy="103" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="225" cy="83" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="250" cy="80" r="15" fill="#e03131"/><circle cx="373" cy="91" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="353" cy="125" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="350" cy="100" r="15" fill="#e03131"/><circle cx="437" cy="105" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="417" cy="71" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="440" cy="80" r="15" fill="#e03131"/><circle cx="161" cy="157" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="195" cy="177" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="170" cy="180" r="15" fill="#e03131"/><circle cx="255" cy="172" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="289" cy="152" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="280" cy="175" r="15" fill="#e03131"/><circle cx="373" cy="171" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="412" cy="178" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="390" cy="190" r="15" fill="#e03131"/><text x="290" y="282" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">액체 물</text><g data-step="1"><line x1="530" y1="135" x2="700" y2="135" stroke="#d9302c" stroke-width="6"/><path d="M700 120 L725 135 L700 150 Z" fill="#d9302c"/><text x="625" y="118" font-size="24" font-weight="900" text-anchor="middle" fill="#d9302c">가열 · 끓음</text><circle cx="825" cy="73" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="791" cy="93" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="800" cy="70" r="15" fill="#e03131"/><circle cx="969" cy="163" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="935" cy="143" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="960" cy="140" r="15" fill="#e03131"/><circle cx="1123" cy="51" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1103" cy="85" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1100" cy="60" r="15" fill="#e03131"/><circle cx="857" cy="235" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="837" cy="201" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="860" cy="210" r="15" fill="#e03131"/><circle cx="1201" cy="157" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1235" cy="177" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1210" cy="180" r="15" fill="#e03131"/><circle cx="1275" cy="77" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1309" cy="57" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1300" cy="80" r="15" fill="#e03131"/><circle cx="1043" cy="211" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1082" cy="218" r="9" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1060" cy="230" r="15" fill="#e03131"/><text x="1050" y="282" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">수증기: H₂O 분자 모양 그대로</text></g>
+  </svg>
+  <p data-step="2">물이 끓을 때 분자 사이의 힘은 끊어지지만, 분자 안의 O–H <b class="blank" data-n="2" data-step="2">공유 결합</b>은 끊어지지 않는다.</p>
+  <aside class="script">
+    <p>첫 추리 ㉠을 확인합니다.</p>
+    <p data-at="1">수증기 속에도 H₂O 분자가 그대로 있습니다. 수소 기체와 산소 기체로 쪼개지는 게 아니에요.</p>
+    <p data-at="2">빈칸 2번, 공유 결합. 그래서 끓는점은 분자 간 힘의 크기로 비교합니다.</p>
+  </aside>
+</section>
+
+<!-- 6 분산력 -->
+<section class="slide" id="s-disp" data-title="분산력" data-part="① 분자 간 힘">
+  <p class="kicker">① 모든 분자 사이의 힘</p>
+  <h2>무극성 분자도 순간적으로 쌍극자가 된다</h2>
+  <svg viewBox="0 0 1400 230" width="1400" height="230" aria-label="무극성 분자의 전자가 순간적으로 한쪽으로 쏠려 순간 쌍극자가 되고, 이웃 분자에도 쌍극자가 유발되어 서로 끌어당긴다">
+    <ellipse cx="130" cy="110" rx="70" ry="48" fill="#d0ebff" stroke="#74b6ff" stroke-width="3"/><circle cx="130" cy="110" r="7" fill="#161b28"/><ellipse cx="310" cy="110" rx="70" ry="48" fill="#d0ebff" stroke="#74b6ff" stroke-width="3"/><circle cx="310" cy="110" r="7" fill="#161b28"/><text x="220" y="210" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">무극성 분자: 전자가 고르게</text><g data-step="1"><ellipse cx="590" cy="110" rx="70" ry="48" fill="#d0ebff" stroke="#74b6ff" stroke-width="3"/><ellipse cx="560" cy="110" rx="38" ry="38" fill="#4dabf7" opacity=".75"/><text x="532" y="58" font-size="26" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="648" y="58" font-size="26" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><circle cx="590" cy="110" r="7" fill="#161b28"/><ellipse cx="770" cy="110" rx="70" ry="48" fill="#d0ebff" stroke="#74b6ff" stroke-width="3"/><circle cx="770" cy="110" r="7" fill="#161b28"/><text x="680" y="210" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">순간적으로 전자가 쏠림(순간 쌍극자)</text></g><g data-step="1"><ellipse cx="1050" cy="110" rx="70" ry="48" fill="#d0ebff" stroke="#74b6ff" stroke-width="3"/><ellipse cx="1020" cy="110" rx="38" ry="38" fill="#4dabf7" opacity=".75"/><text x="992" y="58" font-size="26" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="1108" y="58" font-size="26" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><circle cx="1050" cy="110" r="7" fill="#161b28"/><ellipse cx="1230" cy="110" rx="70" ry="48" fill="#d0ebff" stroke="#74b6ff" stroke-width="3"/><ellipse cx="1200" cy="110" rx="38" ry="38" fill="#4dabf7" opacity=".75"/><text x="1172" y="58" font-size="26" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="1288" y="58" font-size="26" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><circle cx="1230" cy="110" r="7" fill="#161b28"/><line x1="1110" y1="110" x2="1168" y2="110" stroke="#f59f00" stroke-width="5" stroke-dasharray="7 6"/><text x="1140" y="210" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">이웃 분자도 쏠림(유발 쌍극자) → 끌림</text></g><text x="440" y="118" font-size="40" text-anchor="middle" fill="#5f6b80">→</text><text x="905" y="118" font-size="40" text-anchor="middle" fill="#5f6b80">→</text>
+  </svg>
+  <div class="cols">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>할로젠 분자</b></td><td><b>분자량</b></td><td class="v">끓는점</td></tr>
+        <tr><td>F₂</td><td>38</td><td class="v">−188 ℃</td></tr>
+        <tr><td>Cl₂</td><td>71</td><td class="v">−34 ℃</td></tr>
+        <tr><td>Br₂</td><td>160</td><td class="v">59 ℃</td></tr>
+        <tr><td>I₂</td><td>254</td><td class="v">184 ℃</td></tr>
+      </table>
+    </div>
+    <div class="card yel" data-step="1">
+      <p>순간 쌍극자와 유발 쌍극자 사이의 힘 = <b class="blank" data-n="3" data-step="1">분산력</b> (모든 분자에 작용)</p>
+      <p class="mt" data-step="2">분자량(몰질량)이 <b class="blank" data-n="4" data-step="2">클수록</b> 분산력이 커져 끓는점이 높아진다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>전자는 늘 움직이므로 어느 순간 한쪽으로 쏠릴 수 있습니다. 그 쏠림이 이웃 분자의 전자도 밀어내 쏠리게 해요.</p>
+    <p data-at="1">빈칸 3번, 분산력. 극성이든 무극성이든 모든 분자에 있습니다.</p>
+    <p data-at="2">빈칸 4번, 클수록. 분자가 크면 전자가 많고 잘 쏠립니다. 할로젠은 무극성 분자라 분산력만 있는데, 아래로 갈수록 끓는점이 쭉 올라가요.</p>
+  </aside>
+</section>
+
+<!-- 7 쌍극자·쌍극자 힘 -->
+<section class="slide soft" id="s-dipole" data-title="쌍극자·쌍극자 힘" data-part="① 분자 간 힘">
+  <p class="kicker">① 극성 분자 사이의 힘</p>
+  <h2>극성 분자는 δ+와 δ−가 서로 끌어당긴다</h2>
+  <svg viewBox="0 0 1400 220" width="1400" height="220" aria-label="염화 수소 분자들이 한 분자의 δ+ 수소와 이웃 분자의 δ− 염소가 마주 보도록 늘어서 끌어당긴다">
+    <circle cx="260" cy="70" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="298" cy="70" r="24" fill="#2f9e44"/><text x="260" y="48" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="298" y="38" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="260" y="76" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="298" y="77" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><line x1="324" y1="70" x2="395" y2="70" stroke="#f59f00" stroke-width="4" stroke-dasharray="6 6"/><circle cx="410" cy="70" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="448" cy="70" r="24" fill="#2f9e44"/><text x="410" y="48" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="448" y="38" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="410" y="76" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="448" y="77" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><line x1="474" y1="70" x2="545" y2="70" stroke="#f59f00" stroke-width="4" stroke-dasharray="6 6"/><circle cx="560" cy="70" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="598" cy="70" r="24" fill="#2f9e44"/><text x="560" y="48" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="598" y="38" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="560" y="76" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="598" y="77" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><line x1="624" y1="70" x2="695" y2="70" stroke="#f59f00" stroke-width="4" stroke-dasharray="6 6"/><circle cx="710" cy="70" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="748" cy="70" r="24" fill="#2f9e44"/><text x="710" y="48" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="748" y="38" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="710" y="76" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="748" y="77" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><line x1="774" y1="70" x2="845" y2="70" stroke="#f59f00" stroke-width="4" stroke-dasharray="6 6"/><circle cx="860" cy="70" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="898" cy="70" r="24" fill="#2f9e44"/><text x="860" y="48" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="898" y="38" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="860" y="76" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="898" y="77" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><circle cx="320" cy="170" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="358" cy="170" r="24" fill="#2f9e44"/><text x="320" y="148" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="358" y="138" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="320" y="176" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="358" y="177" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><line x1="384" y1="170" x2="455" y2="170" stroke="#f59f00" stroke-width="4" stroke-dasharray="6 6"/><circle cx="470" cy="170" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="508" cy="170" r="24" fill="#2f9e44"/><text x="470" y="148" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="508" y="138" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="470" y="176" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="508" y="177" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><line x1="534" y1="170" x2="605" y2="170" stroke="#f59f00" stroke-width="4" stroke-dasharray="6 6"/><circle cx="620" cy="170" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="658" cy="170" r="24" fill="#2f9e44"/><text x="620" y="148" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="658" y="138" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="620" y="176" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="658" y="177" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><line x1="684" y1="170" x2="755" y2="170" stroke="#f59f00" stroke-width="4" stroke-dasharray="6 6"/><circle cx="770" cy="170" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="808" cy="170" r="24" fill="#2f9e44"/><text x="770" y="148" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="808" y="138" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="770" y="176" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="808" y="177" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><line x1="834" y1="170" x2="905" y2="170" stroke="#f59f00" stroke-width="4" stroke-dasharray="6 6"/><circle cx="920" cy="170" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="958" cy="170" r="24" fill="#2f9e44"/><text x="920" y="148" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">δ+</text><text x="958" y="138" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">δ−</text><text x="920" y="176" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="958" y="177" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">Cl</text><text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">점선 = δ+ 와 δ− 사이의 끌림</text>
+  </svg>
+  <div class="cols">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>물질</b></td><td><b>분자량</b></td><td><b>극성</b></td><td class="v">끓는점</td></tr>
+        <tr><td>F₂</td><td>38</td><td>무극성</td><td class="v">−188 ℃</td></tr>
+        <tr><td>HCl</td><td>36.5</td><td>극성</td><td class="v">−85 ℃</td></tr>
+      </table>
+    </div>
+    <div class="card yel" data-step="1">
+      <p><b class="blank" data-n="5" data-step="1">극성</b> 분자 사이에는 분산력에 더해 쌍극자·쌍극자 힘이 작용한다.</p>
+      <p class="mt" data-step="2">분자량이 비슷하면 극성 분자의 끓는점이 무극성 분자보다 <b class="blank" data-n="6" data-step="2">높다</b>.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>지난 단원(화학 결합)에서 배운 쌍극자 모멘트를 떠올립니다. 극성 분자는 늘 δ+ 쪽과 δ− 쪽이 있어요.</p>
+    <p data-at="1">빈칸 5번, 극성.</p>
+    <p data-at="2">빈칸 6번, 높다. F₂와 HCl은 분자량이 거의 같은데 끓는점은 100 ℃ 넘게 차이 납니다.</p>
+  </aside>
+</section>
+
+<!-- 8 수소 결합 -->
+<section class="slide" id="s-hbond" data-title="수소 결합" data-part="② 수소 결합">
+  <p class="kicker">② 특히 강한 분자 간 힘</p>
+  <h2>F, O, N에 붙은 H는 이웃 분자를 강하게 끈다</h2>
+  <svg viewBox="0 0 1400 270" width="1400" height="270" aria-label="HF 분자들이 H와 이웃 분자의 F 사이 점선으로 사슬처럼 이어지고, 물 두 분자도 H와 이웃 O 사이 점선으로 이어진다">
+    <line x1="120" y1="150" x2="160" y2="136" stroke="#161b28" stroke-width="4"/><circle cx="120" cy="150" r="26" fill="#94d82d"/><text x="120" y="158" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><circle cx="160" cy="136" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><text x="160" y="142" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><line x1="172" y1="132" x2="265" y2="99" stroke="#d9302c" stroke-width="5" stroke-dasharray="4 6" data-step="2"/><line x1="290" y1="90" x2="330" y2="104" stroke="#161b28" stroke-width="4"/><circle cx="290" cy="90" r="26" fill="#94d82d"/><text x="290" y="98" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><circle cx="330" cy="104" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><text x="330" y="110" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><line x1="342" y1="108" x2="435" y2="141" stroke="#d9302c" stroke-width="5" stroke-dasharray="4 6" data-step="2"/><line x1="460" y1="150" x2="500" y2="136" stroke="#161b28" stroke-width="4"/><circle cx="460" cy="150" r="26" fill="#94d82d"/><text x="460" y="158" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><circle cx="500" cy="136" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><text x="500" y="142" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><line x1="512" y1="132" x2="605" y2="99" stroke="#d9302c" stroke-width="5" stroke-dasharray="4 6" data-step="2"/><line x1="630" y1="90" x2="670" y2="104" stroke="#161b28" stroke-width="4"/><circle cx="630" cy="90" r="26" fill="#94d82d"/><text x="630" y="98" font-size="22" font-weight="900" text-anchor="middle" fill="#161b28">F</text><circle cx="670" cy="104" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><text x="670" y="110" font-size="15" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="380" y="250" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">플루오린화 수소(HF)</text><circle cx="972" cy="112" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="972" cy="168" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="950" cy="140" r="21" fill="#e03131"/><circle cx="1120" cy="209" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1139" cy="157" r="13" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="1150" cy="190" r="21" fill="#e03131"/><line x1="985" y1="169" x2="1128" y2="187" stroke="#d9302c" stroke-width="5" stroke-dasharray="4 6" data-step="2"/><text x="1050" y="250" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">물(H₂O)</text><text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">실선 = 분자 안 공유 결합 · 빨간 점선 = 수소 결합</text>
+  </svg>
+  <p data-step="1"><b class="blank" data-n="7" data-step="1">F, O, N</b>에 결합한 H와 이웃 분자의 F, O, N 사이에 작용하는 강한 힘 = <b class="blank" data-n="8" data-step="2">수소 결합</b></p>
+  <p class="c-mute" data-step="2">예) H₂O, HF, NH₃ · F, O, N은 전기 음성도가 매우 커서 H가 강한 δ+를 띤다.</p>
+  <aside class="script">
+    <p>전기 음성도가 가장 큰 세 원소가 F, O, N입니다.</p>
+    <p data-at="1">빈칸 7번, F, O, N. 이 원소들이 H의 전자를 세게 끌어가서 H가 거의 맨 양성자처럼 드러납니다.</p>
+    <p data-at="2">빈칸 8번, 수소 결합. 빨간 점선이 수소 결합, 실선은 분자 안 공유 결합입니다. 이름에 ‘결합’이 붙었지만 분자 사이의 힘이에요.</p>
+  </aside>
+</section>
+
+<!-- 9 수소 화합물 끓는점 -->
+<section class="slide soft" id="s-hyd" data-title="수소 화합물의 끓는점" data-part="② 수소 결합">
+  <p class="kicker">② 그래프로 확인하기</p>
+  <h2>14~17족 수소 화합물의 끓는점</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="14족 수소 화합물은 주기가 커질수록 끓는점이 높아지지만, 2주기의 H2O, HF, NH3는 같은 족 3주기 화합물보다 끓는점이 훨씬 높다">
+    <line x1="240" y1="300" x2="1080" y2="300" stroke="#161b28" stroke-width="3"/><line x1="240" y1="300" x2="240" y2="20" stroke="#161b28" stroke-width="3"/><line x1="240" y1="272" x2="1080" y2="272" stroke="#e9ecef" stroke-width="2"/><text x="228" y="279" font-size="19" text-anchor="end" fill="#5f6b80">-150</text><line x1="240" y1="226" x2="1080" y2="226" stroke="#e9ecef" stroke-width="2"/><text x="228" y="233" font-size="19" text-anchor="end" fill="#5f6b80">-100</text><line x1="240" y1="180" x2="1080" y2="180" stroke="#e9ecef" stroke-width="2"/><text x="228" y="187" font-size="19" text-anchor="end" fill="#5f6b80">-50</text><line x1="240" y1="134" x2="1080" y2="134" stroke="#e9ecef" stroke-width="2"/><text x="228" y="141" font-size="19" text-anchor="end" fill="#5f6b80">0</text><line x1="240" y1="88" x2="1080" y2="88" stroke="#e9ecef" stroke-width="2"/><text x="228" y="95" font-size="19" text-anchor="end" fill="#5f6b80">50</text><line x1="240" y1="42" x2="1080" y2="42" stroke="#e9ecef" stroke-width="2"/><text x="228" y="49" font-size="19" text-anchor="end" fill="#5f6b80">100</text><text x="430" y="328" font-size="20" text-anchor="middle" fill="#5f6b80">2주기</text><text x="645" y="328" font-size="20" text-anchor="middle" fill="#5f6b80">3주기</text><text x="860" y="328" font-size="20" text-anchor="middle" fill="#5f6b80">4주기</text><text x="1075" y="328" font-size="20" text-anchor="middle" fill="#5f6b80">5주기</text><text x="250" y="22" font-size="21" font-weight="800" fill="#5f6b80">끓는점(℃)</text><polyline points="430,283 645,237 860,215 1075,182" fill="none" stroke="#868e96" stroke-width="4" stroke-dasharray="10 7"/><circle cx="430" cy="283" r="7" fill="#868e96"/><circle cx="645" cy="237" r="7" fill="#868e96"/><circle cx="860" cy="215" r="7" fill="#868e96"/><circle cx="1075" cy="182" r="7" fill="#868e96"/><line x1="1120" y1="40" x2="1170" y2="40" stroke="#868e96" stroke-width="5" stroke-dasharray="10 7"/><text x="1182" y="48" font-size="21" font-weight="800" fill="#868e96">14족 (CH₄…)</text><polyline points="430,165 645,215 860,191 1075,150" fill="none" stroke="#2f9e44" stroke-width="4"/><circle cx="430" cy="165" r="7" fill="#2f9e44"/><circle cx="645" cy="215" r="7" fill="#2f9e44"/><circle cx="860" cy="191" r="7" fill="#2f9e44"/><circle cx="1075" cy="150" r="7" fill="#2f9e44"/><line x1="1120" y1="74" x2="1170" y2="74" stroke="#2f9e44" stroke-width="5"/><text x="1182" y="82" font-size="21" font-weight="800" fill="#2f9e44">15족 (NH₃…)</text><polyline points="430,42 645,190 860,172 1075,136" fill="none" stroke="#d9302c" stroke-width="4"/><circle cx="430" cy="42" r="7" fill="#d9302c"/><circle cx="645" cy="190" r="7" fill="#d9302c"/><circle cx="860" cy="172" r="7" fill="#d9302c"/><circle cx="1075" cy="136" r="7" fill="#d9302c"/><line x1="1120" y1="108" x2="1170" y2="108" stroke="#d9302c" stroke-width="5"/><text x="1182" y="116" font-size="21" font-weight="800" fill="#d9302c">16족 (H₂O…)</text><polyline points="430,116 645,213 860,196 1075,167" fill="none" stroke="#1462d8" stroke-width="4"/><circle cx="430" cy="116" r="7" fill="#1462d8"/><circle cx="645" cy="213" r="7" fill="#1462d8"/><circle cx="860" cy="196" r="7" fill="#1462d8"/><circle cx="1075" cy="167" r="7" fill="#1462d8"/><line x1="1120" y1="142" x2="1170" y2="142" stroke="#1462d8" stroke-width="5"/><text x="1182" y="150" font-size="21" font-weight="800" fill="#1462d8">17족 (HF…)</text><text x="416" y="48" font-size="20" font-weight="900" text-anchor="end" fill="#161b28">H₂O 100</text><text x="416" y="122" font-size="20" font-weight="900" text-anchor="end" fill="#161b28">HF 20</text><text x="416" y="173" font-size="20" font-weight="900" text-anchor="end" fill="#161b28">NH₃ −33</text><text x="416" y="289" font-size="20" font-weight="900" text-anchor="end" fill="#161b28">CH₄ −161</text><line x1="645" y1="190" x2="685" y2="254" stroke="#d9302c" stroke-width="2"/><text x="689" y="272" font-size="20" font-weight="900" fill="#d9302c">H₂S −60</text><g data-step="2"><circle cx="430" cy="42" r="17" fill="none" stroke="#f59f00" stroke-width="4"/><circle cx="430" cy="116" r="17" fill="none" stroke="#f59f00" stroke-width="4"/><circle cx="430" cy="165" r="17" fill="none" stroke="#f59f00" stroke-width="4"/></g>
+  </svg>
+  <p data-step="1">14족(무극성): 분자량이 클수록 끓는점이 <b class="blank" data-n="9" data-step="1">높아진다</b> (분산력 증가)</p>
+  <p class="c-mute" data-step="2">15~17족의 2주기 NH₃, H₂O, HF는 수소 결합 때문에 3주기 화합물보다 끓는점이 크게 튄다.</p>
+  <aside class="script">
+    <p>회색 점선 14족부터 봅니다. CH₄에서 SnH₄로 갈수록 올라갑니다.</p>
+    <p data-at="1">빈칸 9번, 높아진다. 분산력만 작용할 때의 기본 경향입니다.</p>
+    <p data-at="2">그런데 나머지 세 족은 2주기에서 거꾸로 확 튑니다. 경향대로라면 물은 −80 ℃ 근처에서 끓어야 해요. 첫 추리 ㉡의 답이 수소 결합입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 물의 수소 결합 그물 -->
+<section class="slide" id="s-net" data-title="물의 수소 결합" data-part="② 수소 결합">
+  <p class="kicker">② 물 분자의 그물</p>
+  <h2>물 분자 하나는 이웃과 수소 결합을 여러 개 만든다</h2>
+  <div class="cols">
+    <div class="card">
+      <svg viewBox="0 0 700 340" width="100%" aria-label="물 분자들이 H와 이웃 분자의 O 사이 점선으로 그물처럼 연결되고, 가운데 분자는 수소 결합 4개를 만든다">
+        <g data-step="1"><line x1="108" y1="55" x2="193" y2="55" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="70" y1="93" x2="70" y2="143" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="108" y1="160" x2="193" y2="160" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="70" y1="198" x2="70" y2="248" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="108" y1="265" x2="193" y2="265" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="248" y1="55" x2="333" y2="55" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="210" y1="93" x2="210" y2="143" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="248" y1="160" x2="333" y2="160" stroke="#d9302c" stroke-width="5" stroke-dasharray="4 6"/><line x1="210" y1="198" x2="210" y2="248" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="248" y1="265" x2="333" y2="265" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="388" y1="55" x2="473" y2="55" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="350" y1="93" x2="350" y2="143" stroke="#d9302c" stroke-width="5" stroke-dasharray="4 6"/><line x1="388" y1="160" x2="473" y2="160" stroke="#d9302c" stroke-width="5" stroke-dasharray="4 6"/><line x1="350" y1="198" x2="350" y2="248" stroke="#d9302c" stroke-width="5" stroke-dasharray="4 6"/><line x1="388" y1="265" x2="473" y2="265" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="528" y1="55" x2="613" y2="55" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="490" y1="93" x2="490" y2="143" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="528" y1="160" x2="613" y2="160" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="490" y1="198" x2="490" y2="248" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="528" y1="265" x2="613" y2="265" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="630" y1="93" x2="630" y2="143" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/><line x1="630" y1="198" x2="630" y2="248" stroke="#ff8787" stroke-width="3" stroke-dasharray="4 6"/></g><line x1="70" y1="55" x2="98" y2="55" stroke="#161b28" stroke-width="4"/><circle cx="98" cy="55" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="70" y1="55" x2="70" y2="83" stroke="#161b28" stroke-width="4"/><circle cx="70" cy="83" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="70" cy="55" r="17" fill="#e03131"/><line x1="70" y1="160" x2="98" y2="160" stroke="#161b28" stroke-width="4"/><circle cx="98" cy="160" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="70" y1="160" x2="70" y2="188" stroke="#161b28" stroke-width="4"/><circle cx="70" cy="188" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="70" cy="160" r="17" fill="#e03131"/><line x1="70" y1="265" x2="98" y2="265" stroke="#161b28" stroke-width="4"/><circle cx="98" cy="265" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="70" y1="265" x2="70" y2="293" stroke="#161b28" stroke-width="4"/><circle cx="70" cy="293" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="70" cy="265" r="17" fill="#e03131"/><line x1="210" y1="55" x2="238" y2="55" stroke="#161b28" stroke-width="4"/><circle cx="238" cy="55" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="210" y1="55" x2="210" y2="83" stroke="#161b28" stroke-width="4"/><circle cx="210" cy="83" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="210" cy="55" r="17" fill="#e03131"/><line x1="210" y1="160" x2="238" y2="160" stroke="#161b28" stroke-width="4"/><circle cx="238" cy="160" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="210" y1="160" x2="210" y2="188" stroke="#161b28" stroke-width="4"/><circle cx="210" cy="188" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="210" cy="160" r="17" fill="#e03131"/><line x1="210" y1="265" x2="238" y2="265" stroke="#161b28" stroke-width="4"/><circle cx="238" cy="265" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="210" y1="265" x2="210" y2="293" stroke="#161b28" stroke-width="4"/><circle cx="210" cy="293" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="210" cy="265" r="17" fill="#e03131"/><line x1="350" y1="55" x2="378" y2="55" stroke="#161b28" stroke-width="4"/><circle cx="378" cy="55" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="350" y1="55" x2="350" y2="83" stroke="#161b28" stroke-width="4"/><circle cx="350" cy="83" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="350" cy="55" r="17" fill="#e03131"/><line x1="350" y1="160" x2="378" y2="160" stroke="#161b28" stroke-width="4"/><circle cx="378" cy="160" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="350" y1="160" x2="350" y2="188" stroke="#161b28" stroke-width="4"/><circle cx="350" cy="188" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="350" cy="160" r="17" fill="#e03131" stroke="#f59f00" stroke-width="6"/><line x1="350" y1="265" x2="378" y2="265" stroke="#161b28" stroke-width="4"/><circle cx="378" cy="265" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="350" y1="265" x2="350" y2="293" stroke="#161b28" stroke-width="4"/><circle cx="350" cy="293" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="350" cy="265" r="17" fill="#e03131"/><line x1="490" y1="55" x2="518" y2="55" stroke="#161b28" stroke-width="4"/><circle cx="518" cy="55" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="490" y1="55" x2="490" y2="83" stroke="#161b28" stroke-width="4"/><circle cx="490" cy="83" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="490" cy="55" r="17" fill="#e03131"/><line x1="490" y1="160" x2="518" y2="160" stroke="#161b28" stroke-width="4"/><circle cx="518" cy="160" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="490" y1="160" x2="490" y2="188" stroke="#161b28" stroke-width="4"/><circle cx="490" cy="188" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="490" cy="160" r="17" fill="#e03131"/><line x1="490" y1="265" x2="518" y2="265" stroke="#161b28" stroke-width="4"/><circle cx="518" cy="265" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="490" y1="265" x2="490" y2="293" stroke="#161b28" stroke-width="4"/><circle cx="490" cy="293" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="490" cy="265" r="17" fill="#e03131"/><line x1="630" y1="55" x2="658" y2="55" stroke="#161b28" stroke-width="4"/><circle cx="658" cy="55" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="630" y1="55" x2="630" y2="83" stroke="#161b28" stroke-width="4"/><circle cx="630" cy="83" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="630" cy="55" r="17" fill="#e03131"/><line x1="630" y1="160" x2="658" y2="160" stroke="#161b28" stroke-width="4"/><circle cx="658" cy="160" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="630" y1="160" x2="630" y2="188" stroke="#161b28" stroke-width="4"/><circle cx="630" cy="188" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="630" cy="160" r="17" fill="#e03131"/><line x1="630" y1="265" x2="658" y2="265" stroke="#161b28" stroke-width="4"/><circle cx="658" cy="265" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><line x1="630" y1="265" x2="630" y2="293" stroke="#161b28" stroke-width="4"/><circle cx="630" cy="293" r="10" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/><circle cx="630" cy="265" r="17" fill="#e03131"/><text x="690" y="335" font-size="17" fill="#8a94a6" text-anchor="end">평면으로 단순화한 모형 · 노란 테두리 분자의 수소 결합 4개</text>
+      </svg>
+    </div>
+    <div class="card yel">
+      <h3>물의 끓는점이 특히 높은 까닭</h3>
+      <p>H 2개와 O의 비공유 전자쌍 2개로 한 분자가 최대 4개의 수소 결합을 만든다.</p>
+      <p class="mt" data-step="1">수소 결합은 공유 결합이 아니라 <b class="blank" data-n="10" data-step="1">분자 사이</b>에 작용하는 힘이다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>그물을 끊고 분자 하나를 떼어 내려면 에너지가 많이 들어요. 그래서 물은 분자량에 비해 끓는점이 높습니다.</p>
+    <p data-at="1">빈칸 10번, 분자 사이. 수소 결합은 공유 결합의 한 종류가 아닙니다. 그림에서 실선과 점선을 구분시킵니다.</p>
+  </aside>
+</section>
+
+<!-- 11 세기 비교 -->
+<section class="slide soft" id="s-bars" data-title="힘의 세기 비교" data-part="② 수소 결합">
+  <p class="kicker">② 세기 비교</p>
+  <h2>분자 간 힘은 공유 결합보다 훨씬 약하다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="분산력, 쌍극자·쌍극자 힘, 수소 결합 순으로 막대가 길어지고, 분자 안 공유 결합 막대는 이들보다 훨씬 길다">
+    <g><text x="330" y="62" font-size="24" font-weight="900" text-anchor="end" fill="#161b28">분산력</text><rect x="350" y="30" width="250" height="44" rx="6" fill="#74b6ff" opacity=".3"/><rect x="350" y="30" width="70" height="44" rx="6" fill="#74b6ff"/><text x="614" y="60" font-size="20" fill="#5f6b80">분자가 클수록 커짐</text></g><g><text x="330" y="124" font-size="24" font-weight="900" text-anchor="end" fill="#161b28">쌍극자·쌍극자 힘</text><rect x="350" y="92" width="150" height="44" rx="6" fill="#4dabf7"/></g><g><text x="330" y="186" font-size="24" font-weight="900" text-anchor="end" fill="#161b28">수소 결합</text><rect x="350" y="154" width="290" height="44" rx="6" fill="#1462d8"/></g><g data-step="1"><text x="330" y="248" font-size="24" font-weight="900" text-anchor="end" fill="#161b28">공유 결합 (분자 안)</text><rect x="350" y="216" width="1000" height="44" rx="6" fill="#343a40"/><path d="M800 212 l-14 26 l22 0 l-14 26" fill="none" stroke="#fff" stroke-width="7"/><text x="1340" y="246" font-size="20" font-weight="800" text-anchor="end" fill="#fff">훨씬 강함</text></g><text x="1395" y="285" font-size="18" fill="#8a94a6" text-anchor="end">대략적인 세기 비교 · 실제 크기는 물질마다 다름</text>
+  </svg>
+  <p>분자 크기가 비슷할 때: 수소 결합 &gt; 쌍극자·쌍극자 힘 &gt; 분산력</p>
+  <p class="c-mute" data-step="1">그래서 액체를 끓이면 약한 분자 간 힘만 끊어지고 분자 안의 공유 결합은 남는다.</p>
+  <aside class="script">
+    <p>새 빈칸은 없습니다. 지금까지 나온 세 힘을 한 줄로 세웁니다. 분산력은 분자가 크면 꽤 커질 수 있다는 점(옅은 막대)도 짚습니다.</p>
+    <p data-at="1">공유 결합 막대를 보여 주며 5번 장면의 오개념을 다시 고칩니다.</p>
+  </aside>
+</section>
+
+<!-- 12 증기 압력 -->
+<section class="slide" id="s-vp" data-title="증기 압력" data-part="③ 증기 압력과 끓는점">
+  <p class="kicker">③ 증기 압력</p>
+  <h2>닫힌 용기 속 액체 위의 증기가 누르는 압력</h2>
+  <svg viewBox="0 0 1400 310" width="1400" height="310" aria-label="같은 20도의 닫힌 용기에서 다이에틸 에터 위에는 증기 분자가 많고 물 위에는 적다">
+    <rect x="180" y="20" width="400" height="220" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><rect x="186" y="160" width="388" height="74" fill="#d0ebff"/><circle cx="453" cy="182" r="11" fill="#1462d8"/><circle cx="216" cy="221" r="11" fill="#1462d8"/><circle cx="341" cy="210" r="11" fill="#1462d8"/><circle cx="528" cy="220" r="11" fill="#1462d8"/><circle cx="406" cy="187" r="11" fill="#1462d8"/><circle cx="240" cy="179" r="11" fill="#1462d8"/><circle cx="541" cy="179" r="11" fill="#1462d8"/><circle cx="311" cy="186" r="11" fill="#1462d8"/><circle cx="434" cy="219" r="11" fill="#1462d8"/><circle cx="530" cy="83" r="11" fill="#1462d8" opacity=".75"/><circle cx="210" cy="72" r="11" fill="#1462d8" opacity=".75"/><circle cx="426" cy="110" r="11" fill="#1462d8" opacity=".75"/><circle cx="298" cy="55" r="11" fill="#1462d8" opacity=".75"/><circle cx="354" cy="84" r="11" fill="#1462d8" opacity=".75"/><circle cx="489" cy="98" r="11" fill="#1462d8" opacity=".75"/><circle cx="410" cy="49" r="11" fill="#1462d8" opacity=".75"/><circle cx="258" cy="86" r="11" fill="#1462d8" opacity=".75"/><circle cx="215" cy="119" r="11" fill="#1462d8" opacity=".75"/><circle cx="463" cy="40" r="11" fill="#1462d8" opacity=".75"/><circle cx="318" cy="130" r="11" fill="#1462d8" opacity=".75"/><circle cx="344" cy="42" r="11" fill="#1462d8" opacity=".75"/><text x="380" y="272" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">다이에틸 에터 <tspan font-size="19" fill="#5f6b80">(분자 간 힘 작음)</tspan></text><text x="380" y="15" font-size="21" font-weight="900" text-anchor="middle" fill="#d9302c" data-step="2">증기 압력 큼</text><rect x="820" y="20" width="400" height="220" rx="14" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/><rect x="826" y="160" width="388" height="74" fill="#d0ebff"/><circle cx="1020" cy="220" r="11" fill="#1462d8"/><circle cx="1131" cy="182" r="11" fill="#1462d8"/><circle cx="877" cy="205" r="11" fill="#1462d8"/><circle cx="916" cy="184" r="11" fill="#1462d8"/><circle cx="1000" cy="181" r="11" fill="#1462d8"/><circle cx="1143" cy="216" r="11" fill="#1462d8"/><circle cx="1045" cy="185" r="11" fill="#1462d8"/><circle cx="1178" cy="180" r="11" fill="#1462d8"/><circle cx="967" cy="195" r="11" fill="#1462d8"/><circle cx="927" cy="127" r="11" fill="#1462d8" opacity=".75"/><circle cx="1107" cy="97" r="11" fill="#1462d8" opacity=".75"/><circle cx="1180" cy="101" r="11" fill="#1462d8" opacity=".75"/><text x="1020" y="272" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">물 <tspan font-size="19" fill="#5f6b80">(수소 결합 · 분자 간 힘 큼)</tspan></text><text x="1020" y="15" font-size="21" font-weight="900" text-anchor="middle" fill="#1462d8" data-step="2">증기 압력 작음</text><g data-step="1"><path d="M135 175 v-70" stroke="#d9302c" stroke-width="5"/><path d="M125 108 l10 -18 l10 18 Z" fill="#d9302c"/><text x="120" y="80" font-size="20" font-weight="900" text-anchor="end" fill="#d9302c">증발</text><path d="M150 90 v70" stroke="#1462d8" stroke-width="5"/><path d="M140 158 l10 18 l10 -18 Z" fill="#1462d8"/><text x="120" y="200" font-size="20" font-weight="900" text-anchor="end" fill="#1462d8">응축</text></g><text x="1395" y="300" font-size="18" fill="#8a94a6" text-anchor="end">두 용기 모두 20 ℃ · 분자 수는 실제 비율이 아님</text>
+  </svg>
+  <p data-step="1">증발 속도 = 응축 속도(동적 평형)일 때 증기가 나타내는 압력 = <b class="blank" data-n="11" data-step="1">증기 압력</b></p>
+  <p data-step="2">같은 온도에서 분자 간 힘이 클수록 증기 압력은 <b class="blank" data-n="12" data-step="2">낮다</b>.</p>
+  <aside class="script">
+    <p>닫힌 용기에서 증발하는 분자 수와 다시 액체로 돌아오는 분자 수가 같아지면 증기의 양이 더 늘지 않습니다.</p>
+    <p data-at="1">빈칸 11번, 증기 압력. 온도가 높을수록 커집니다.</p>
+    <p data-at="2">빈칸 12번, 낮다. 서로 꽉 붙잡는 물은 잘 빠져나가지 못하고, 에터는 쉽게 빠져나가요. 에터 냄새가 금방 퍼지는 까닭입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 증기 압력 곡선 -->
+<section class="slide soft" id="s-vpc" data-title="증기 압력과 끓는점" data-part="③ 증기 압력과 끓는점">
+  <p class="kicker">③ 증기 압력 곡선</p>
+  <h2>증기 압력이 바깥 압력과 같아지면 끓는다</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="온도에 따른 증기 압력 곡선. 다이에틸 에터는 35도, 에탄올은 78도, 물은 100도에서 증기 압력이 760 mmHg에 이른다">
+    <line x1="240" y1="280" x2="1226" y2="280" stroke="#161b28" stroke-width="3"/><line x1="240" y1="280" x2="240" y2="10" stroke="#161b28" stroke-width="3"/><text x="240" y="306" font-size="19" text-anchor="middle" fill="#5f6b80">0</text><text x="416" y="306" font-size="19" text-anchor="middle" fill="#5f6b80">20</text><text x="592" y="306" font-size="19" text-anchor="middle" fill="#5f6b80">40</text><text x="768" y="306" font-size="19" text-anchor="middle" fill="#5f6b80">60</text><text x="944" y="306" font-size="19" text-anchor="middle" fill="#5f6b80">80</text><text x="228" y="223" font-size="19" text-anchor="end" fill="#5f6b80">200</text><text x="228" y="159" font-size="19" text-anchor="end" fill="#5f6b80">400</text><text x="228" y="95" font-size="19" text-anchor="end" fill="#5f6b80">600</text><text x="1226" y="306" font-size="20" font-weight="800" text-anchor="end" fill="#5f6b80">온도(℃)</text><text x="250" y="18" font-size="20" font-weight="800" fill="#5f6b80">증기 압력(mmHg)</text><line x1="240" y1="37" x2="1226" y2="37" stroke="#161b28" stroke-width="3" stroke-dasharray="12 8"/><text x="1234" y="44" font-size="20" font-weight="900" fill="#161b28">760 mmHg</text><text x="1234" y="68" font-size="18" fill="#5f6b80">(1기압 = 외부 압력)</text><polyline points="240,215 249,212 258,209 266,206 275,203 284,199 293,196 302,192 310,189 319,185 328,181 337,177 346,173 354,169 363,164 372,160 381,155 390,150 398,145 407,140 416,135 425,129 434,124 442,118 451,112 460,106 469,99 478,93 486,86 495,79 504,72 513,65 522,57 530,50 539,42 548,34 557,25 566,16" fill="none" stroke="#d9302c" stroke-width="5"/><text x="410" y="171" font-size="21" font-weight="900" fill="#d9302c">다이에틸 에터</text><g data-step="1"><line x1="544" y1="37" x2="544" y2="280" stroke="#d9302c" stroke-width="2" stroke-dasharray="5 5"/><circle cx="544" cy="37" r="9" fill="#d9302c"/><text x="544" y="23" font-size="20" font-weight="900" text-anchor="middle" fill="#d9302c">35 ℃</text></g><polyline points="240,274 249,274 258,274 266,273 275,273 284,273 293,272 302,272 310,271 319,271 328,270 337,269 346,269 354,268 363,267 372,267 381,266 390,265 398,264 407,263 416,262 425,261 434,260 442,259 451,258 460,257 469,256 478,255 486,253 495,252 504,250 513,249 522,247 530,246 539,244 548,242 557,240 566,238 574,236 583,234 592,232 601,229 610,227 618,225 627,222 636,219 645,216 654,213 662,210 671,207 680,204 689,200 698,197 706,193 715,189 724,185 733,181 742,177 750,172 759,167 768,163 777,158 786,153 794,147 803,142 812,136 821,130 830,124 838,117 847,111 856,104 865,97 874,90 882,82 891,74 900,66 909,58 918,49 926,40 935,31 944,22" fill="none" stroke="#2f9e44" stroke-width="5"/><text x="762" y="198" font-size="21" font-weight="900" fill="#2f9e44">에탄올</text><g data-step="1"><line x1="930" y1="37" x2="930" y2="280" stroke="#2f9e44" stroke-width="2" stroke-dasharray="5 5"/><circle cx="930" cy="37" r="9" fill="#2f9e44"/><text x="930" y="23" font-size="20" font-weight="900" text-anchor="middle" fill="#2f9e44">78 ℃</text></g><polyline points="240,278 249,278 258,278 266,278 275,277 284,277 293,277 302,277 310,277 319,276 328,276 337,276 346,276 354,275 363,275 372,275 381,275 390,274 398,274 407,274 416,273 425,273 434,272 442,272 451,272 460,271 469,271 478,270 486,269 495,269 504,268 513,268 522,267 530,266 539,265 548,265 557,264 566,263 574,262 583,261 592,260 601,259 610,258 618,257 627,256 636,255 645,254 654,252 662,251 671,250 680,248 689,247 698,245 706,243 715,242 724,240 733,238 742,236 750,234 759,232 768,230 777,227 786,225 794,223 803,220 812,217 821,215 830,212 838,209 847,206 856,203 865,199 874,196 882,193 891,189 900,185 909,181 918,177 926,173 935,169 944,164 953,160 962,155 970,150 979,145 988,140 997,134 1006,129 1014,123 1023,117 1032,111 1041,104 1050,98 1058,91 1067,84 1076,76 1085,69 1094,61 1102,53 1111,45 1120,37 1129,28 1138,19" fill="none" stroke="#1462d8" stroke-width="5"/><text x="974" y="181" font-size="21" font-weight="900" fill="#1462d8">물</text><g data-step="1"><line x1="1120" y1="37" x2="1120" y2="280" stroke="#1462d8" stroke-width="2" stroke-dasharray="5 5"/><circle cx="1120" cy="37" r="9" fill="#1462d8"/><text x="1120" y="23" font-size="20" font-weight="900" text-anchor="middle" fill="#1462d8">100 ℃</text></g>
+  </svg>
+  <p data-step="2">액체의 증기 압력이 <b class="blank" data-n="13" data-step="2">외부 압력</b>과 같아지는 온도 = 끓는점 → 분자 간 힘이 클수록 끓는점이 높다.</p>
+  <aside class="script">
+    <p>세 곡선 모두 온도가 오르면 증기 압력이 커집니다. 같은 온도에서는 에터가 가장 높고 물이 가장 낮아요.</p>
+    <p data-at="1">760 mmHg 점선과 만나는 온도가 1기압에서의 끓는점입니다. 35, 78, 100 ℃.</p>
+    <p data-at="2">빈칸 13번, 외부 압력. 높은 산에서는 외부 압력이 낮아 물이 100 ℃보다 낮은 온도에서 끓습니다. 압력솥은 반대예요.</p>
+  </aside>
+</section>
+
+<!-- 14 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">액체는 분자 간 상호작용으로 모여 있고, 끓을 때는 이 힘만 끊어진다(공유 결합은 그대로).</li>
+    <li data-k="2" data-step="1">분산력: 모든 분자, 분자량이 클수록 큼 · 쌍극자·쌍극자 힘: 극성 분자 사이.</li>
+    <li data-k="3" data-step="2">수소 결합: F, O, N에 결합한 H와 이웃 F, O, N 사이 → H₂O, HF, NH₃의 끓는점이 높다.</li>
+    <li data-k="4" data-step="3">분자 간 힘이 클수록 증기 압력은 낮고, 끓는점(증기 압력 = 외부 압력)은 높다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">첫 추리 답: ㉠ 물 분자 사이의 힘, ㉡ 물 분자 사이의 수소 결합 때문.</p>
+  </aside>
+</section>
+
+<!-- 15 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 끓는점이 가장 높은 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">CH₄</div>
+        <div class="opt wrong" data-step="1">SiH₄</div>
+        <div class="opt right" data-step="1">GeH₄</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 20 ℃에서 증기 압력이 가장 큰 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">물</div>
+        <div class="opt wrong" data-step="2">에탄올</div>
+        <div class="opt right" data-step="2">다이에틸 에터</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: 모두 무극성이라 분산력만 비교합니다. 분자량이 가장 큰 GeH₄.</p>
+    <p data-at="2">2번: 분자 간 힘이 가장 약한 다이에틸 에터. 끓는점도 가장 낮습니다.</p>
+  </aside>
+</section>
+
+<!-- 16 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>탐구 활동 (모둠)</h3><p>물, 에탄올, 아세톤을 같은 양씩 거름종이에 떨어뜨리고 마르는 시간을 비교해 보세요. 빨리 마르는 순서를 분자 간 힘으로 설명하고, 증기 압력과 끓는점 순서도 예상해 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 고체</h3><p>분자 간 힘이 더 강하게 붙잡으면 입자들이 제자리에 고정됩니다. 고체 속 입자들은 어떻게 배열되어 있을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>아세톤은 환기에 주의하고 불꽃 근처에서 하지 않습니다. 결과는 다음 시간 시작 5분 동안 확인합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

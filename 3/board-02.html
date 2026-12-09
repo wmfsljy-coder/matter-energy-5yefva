@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 헤스 법칙 (물질과 에너지 Ⅲ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 38px; font-weight: 900; text-align: center; margin: 22px 0 10px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 30px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 28px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 22px; text-align: center; }
+  .calc th { background: var(--soft); }
+  .calc tr.sum td { border-top: 6px double var(--ink); font-weight: 900; }
+  .calc s { color: #adb5bd; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="탄소에서 이산화 탄소로 바로 가는 길과 일산화 탄소를 거쳐 가는 길, 두 경로의 높이 차가 같은 그림">
+      <defs><marker id="cv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ff8787"/></marker>
+        <marker id="cv-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#74c0fc"/></marker></defs>
+      <line x1="560" y1="90" x2="1040" y2="90" stroke="#ced4da" stroke-width="8"/>
+      <line x1="860" y1="190" x2="1040" y2="190" stroke="#ced4da" stroke-width="6" stroke-dasharray="14 10"/>
+      <line x1="560" y1="420" x2="1040" y2="420" stroke="#ced4da" stroke-width="8"/>
+      <path d="M650 100 L650 405" stroke="#ff8787" stroke-width="6" marker-end="url(#cv-ar)"/>
+      <path d="M950 100 L950 178" stroke="#74c0fc" stroke-width="6" marker-end="url(#cv-ab)"/>
+      <path d="M950 200 L950 405" stroke="#74c0fc" stroke-width="6" marker-end="url(#cv-ab)"/>
+      <g font-size="26" font-weight="800" fill="#ced4da"><text x="1060" y="98">C + O₂</text><text x="1060" y="198">CO + ½O₂</text><text x="1060" y="428">CO₂</text></g>
+      <text x="800" y="270" font-size="44" font-weight="900" fill="#ffd43b" text-anchor="middle">=</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅲ 화학 변화의 자발성 · 02</p>
+    <h1>헤스 법칙</h1>
+    <p class="sub" data-step="1">어느 길로 가든, 처음과 끝이 같으면 ΔH의 합은 같다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에는 열화학 반응식과 두 규칙(계수 n배, 역반응 부호 반대)을 배웠습니다. 오늘은 그 규칙으로 직접 잴 수 없는 ΔH를 구합니다.</p>
+    <p data-at="1">부제가 오늘의 법칙입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="두 길로 타는 숯" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>숯이 타서 이산화 탄소가 되는 두 가지 길</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p><b>길 ㉮</b> 탄소(숯)가 산소와 한 번에 반응해 CO₂가 된다.</p>
+      <p class="mt"><b>길 ㉯</b> 탄소가 먼저 CO가 되고, CO가 다시 타서 CO₂가 된다.</p>
+      <p class="mt">탄소 1 mol이 CO₂가 될 때까지 나오는 <b>열의 총량</b>은 어느 쪽이 더 많을까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 길 ㉮가 더 많다</div>
+        <div class="opt">㉡ 길 ㉯가 더 많다</div>
+        <div class="opt">㉢ 같다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>답은 말하지 않습니다.</p>
+    <p data-at="1">‘두 번 타니까 열이 더 많이 나온다’는 ㉡의 까닭을 칠판에 적어 둡니다. 오늘 이 생각을 바로잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>상태 함수</b><span>처음과 나중 상태로만 정해지는 양</span></div>
+    <div class="card"><b>반응 경로</b><span>반응물에서 생성물까지 거쳐 가는 길</span></div>
+    <div class="card"><b>헤스 법칙</b><span>경로와 관계없이 ΔH의 합은 같다</span></div>
+    <div class="card"><b>엔탈피 도표</b><span>물질의 엔탈피를 높이로 나타낸 그림</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 산 오르기 비유 -->
+<section class="slide" id="s-mt" data-title="산 오르기와 상태 함수" data-part="① 헤스 법칙">
+  <p class="kicker">① 헤스 법칙 · 비유</p>
+  <h2>어느 길로 올라도 높이 차는 같다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 300" aria-label="산 아래에서 꼭대기까지 곧은 길과 구불구불한 길이 있고, 두 길의 높이 차는 같다">
+      <path d="M180 270 L700 40 L1220 270 Z" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/>
+      <path d="M300 262 L700 48" stroke="#e03131" stroke-width="6" fill="none"/>
+      <path d="M300 262 C 520 250, 420 200, 560 190 S 520 130, 640 110 S 600 70, 700 48" stroke="#1971c2" stroke-width="6" fill="none" stroke-dasharray="16 10"/>
+      <circle cx="300" cy="262" r="12" fill="#343a40"/><circle cx="700" cy="48" r="12" fill="#343a40"/>
+      <line x1="1290" y1="48" x2="1290" y2="262" stroke="#343a40" stroke-width="4"/>
+      <line x1="1270" y1="48" x2="1310" y2="48" stroke="#343a40" stroke-width="4"/><line x1="1270" y1="262" x2="1310" y2="262" stroke="#343a40" stroke-width="4"/>
+      <line x1="700" y1="48" x2="1270" y2="48" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/><line x1="300" y1="262" x2="1270" y2="262" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/>
+      <g font-size="24" font-weight="800"><text x="250" y="296" fill="#343a40">출발</text><text x="730" y="40" fill="#343a40">꼭대기</text>
+        <text x="330" y="170" fill="#c92a2a">곧은 길</text><text x="600" y="215" fill="#1864ab">구불구불한 길</text>
+        <text x="1320" y="160" fill="#343a40">높이 차</text></g>
+    </svg>
+  </div>
+  <div class="cols">
+    <div class="card" data-step="1"><p class="big" style="margin:0">걸은 거리는 길마다 다르지만 <b>높이 차</b>는 출발점과 꼭대기로만 정해진다.</p></div>
+    <div class="card" data-step="2"><p class="big" style="margin:0">엔탈피도 처음과 나중 상태로만 정해지는 → <b class="blank" data-n="1" data-step="2">상태 함수</b></p></div>
+  </div>
+  <aside class="script">
+    <p>등산을 떠올리게 합니다. 곧은 길과 구불구불한 길 중 어느 쪽이 더 높이 올라가는지 묻습니다.</p>
+    <p data-at="1">걸은 거리(경로)는 다르지만 높이 차는 같습니다.</p>
+    <p data-at="2">빈칸 1번, 상태 함수. 반응 엔탈피는 엔탈피의 ‘높이 차’이므로 경로와 관계가 없습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 헤스 법칙 -->
+<section class="slide soft" id="s-law" data-title="헤스 법칙" data-part="① 헤스 법칙">
+  <p class="kicker">① 헤스 법칙 · 정의</p>
+  <h2>처음과 끝이 같으면 ΔH의 합은 같다</h2>
+  <div class="card"><p class="big" style="margin:0"><b class="blank" data-n="2" data-step="1">헤스 법칙</b> : 반응물과 생성물의 종류와 상태가 같으면, 반응 <b class="blank" data-n="3" data-step="2">경로</b>와 관계없이 반응 엔탈피의 합은 일정하다</p></div>
+  <p class="center mt" data-step="1">‘총열량 불변 법칙’이라고도 한다 (1840년, 헤스)</p>
+  <p class="fx mt2" data-step="3">A → C 의 ΔH = (A → B 의 ΔH) + (B → C 의 ΔH)</p>
+  <aside class="script">
+    <p>산 오르기 비유를 화학 반응으로 옮깁니다.</p>
+    <p data-at="1">빈칸 2번, 헤스 법칙. 총열량 불변 법칙이라는 이름도 함께 알려 줍니다.</p>
+    <p data-at="2">빈칸 3번, 경로. 한 번에 가든 여러 단계를 거치든 상관없습니다.</p>
+    <p data-at="3">중간 단계의 ΔH를 모두 더하면 한 번에 간 ΔH와 같습니다.</p>
+  </aside>
+</section>
+
+<!-- 6 엔탈피 도표 -->
+<section class="slide" id="s-diag" data-title="C → CO → CO₂ 엔탈피 도표" data-part="① 헤스 법칙">
+  <p class="kicker">① 헤스 법칙 · 엔탈피 도표</p>
+  <h2>두 경로의 엔탈피 도표</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 300" aria-label="C와 O₂가 맨 위, CO와 ½O₂가 110.5 kJ 아래, CO₂가 393.5 kJ 아래에 있다">
+      <defs><marker id="dg-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker>
+        <marker id="dg-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1971c2"/></marker></defs>
+      <g font-size="24" font-weight="800" fill="#343a40">
+        <line x1="120" y1="20" x2="120" y2="285" stroke="#343a40" stroke-width="3"/><text x="80" y="34">H</text>
+        <line x1="200" y1="40" x2="1000" y2="40" stroke="#343a40" stroke-width="6"/><text x="1020" y="48">C(s) + O₂(g)</text>
+        <line x1="640" y1="98" x2="1000" y2="98" stroke="#1971c2" stroke-width="6"/><text x="1020" y="106" fill="#1864ab">CO(g) + ½O₂(g)</text>
+        <line x1="200" y1="262" x2="1000" y2="262" stroke="#343a40" stroke-width="6"/><text x="1020" y="270">CO₂(g)</text>
+        <path d="M330 48 L330 250" stroke="#e03131" stroke-width="5" marker-end="url(#dg-r)"/><text x="350" y="160" fill="#c92a2a">ΔH₁ = −393.5 kJ</text>
+        <path d="M800 48 L800 88" stroke="#1971c2" stroke-width="5" marker-end="url(#dg-b)"/><text x="820" y="80" fill="#1864ab">ΔH₂ = ?</text>
+        <path d="M800 108 L800 250" stroke="#1971c2" stroke-width="5" marker-end="url(#dg-b)"/><text x="820" y="190" fill="#1864ab">ΔH₃ = −283.0 kJ</text>
+      </g>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">헤스 법칙: ΔH₁ = <b class="blank" data-n="4" data-step="1">ΔH₂ + ΔH₃</b></p>
+  <p class="big center" data-step="2">−393.5 = ΔH₂ + (−283.0) &nbsp;→&nbsp; ΔH₂ = −110.5 kJ</p>
+  <aside class="script">
+    <p>세로축이 엔탈피입니다. 왼쪽 빨간 화살표가 길 ㉮, 오른쪽 파란 화살표 두 개가 길 ㉯입니다.</p>
+    <p data-at="1">빈칸 4번. 출발 높이와 도착 높이가 같으니 빨간 화살표 길이는 파란 화살표 두 개의 합과 같습니다.</p>
+    <p data-at="2">탄소가 CO로 타는 반응의 ΔH가 나왔습니다. 잠시 뒤 반응식을 더하는 방법으로 같은 값을 다시 구합니다.</p>
+  </aside>
+</section>
+
+<!-- 7 확인 -->
+<section class="slide soft" id="s-check1" data-title="경로와 열의 총량" data-part="① 헤스 법칙">
+  <p class="kicker">① 헤스 법칙 · 확인</p>
+  <h2>길 ㉯로 탈 때 나오는 열의 총량은?</h2>
+  <div class="opts" style="max-width:1100px">
+    <div class="opt wrong" data-step="1">① 393.5 kJ보다 많다 (두 번 타므로)</div>
+    <div class="opt right" data-step="1">② 393.5 kJ와 같다 (110.5 + 283.0)</div>
+    <div class="opt wrong" data-step="1">③ 283.0 kJ이다 (마지막 단계만 센다)</div>
+  </div>
+  <p class="why mt" data-step="2">처음(C + O₂)과 끝(CO₂)이 같으므로 경로가 길어도 열의 총량은 같습니다. 첫 추리의 답은 ㉢입니다.</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘경로가 길면 열이 더 많이 나온다’는 흔한 오개념입니다. 단계가 늘어나도 각 단계의 열이 나누어 나올 뿐입니다.</p>
+    <p data-at="2">110.5 + 283.0 = 393.5로 정확히 같습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 반응식 다루는 규칙 -->
+<section class="slide" id="s-rule" data-title="반응식 다루는 규칙" data-part="② 반응식 더하기">
+  <p class="kicker">② 반응식 더하기 · 규칙</p>
+  <h2>반응식을 더하고 빼듯 ΔH도 더하고 뺀다</h2>
+  <div class="cols">
+    <div class="card" data-step="1"><h3>뒤집기</h3><p class="big" style="margin:0">반응식을 뒤집으면 ΔH의 크기는 같고 <b class="blank" data-n="5" data-step="1">부호</b>만 바꾼다</p></div>
+    <div class="card" data-step="2"><h3>곱하기</h3><p class="big" style="margin:0">계수에 2, ½ 등을 곱하면 ΔH도 <b class="blank" data-n="6" data-step="2">같은 수</b>를 곱한다</p></div>
+  </div>
+  <div class="card yel mt2" data-step="3"><h3>더하기</h3><p class="big" style="margin:0">반응식끼리 더하고, 양쪽에 똑같이 있는 물질은 지운다. ΔH도 그대로 더한다.</p></div>
+  <aside class="script">
+    <p>지난 시간에 배운 두 규칙에 ‘더하기’를 붙입니다.</p>
+    <p data-at="1">빈칸 5번, 부호.</p>
+    <p data-at="2">빈칸 6번, 같은 수. 반응하는 양이 바뀐 만큼 열도 바뀝니다.</p>
+    <p data-at="3">목표 반응식에 없는 물질(중간 물질)이 양쪽에서 지워지도록 반응식을 고르는 것이 요령입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 반응식 더하기 표 -->
+<section class="slide soft" id="s-add" data-title="반응식 더하기로 구하기" data-part="② 반응식 더하기">
+  <p class="kicker">② 반응식 더하기 · 적용</p>
+  <h2>C(s) + ½O₂(g) → CO(g)의 ΔH를 반응식으로 구하기</h2>
+  <table class="calc">
+    <tr><th>반응식</th><th>ΔH (kJ)</th></tr>
+    <tr><td>(가) C(s) + O₂(g) → <s>CO₂(g)</s></td><td>−393.5</td></tr>
+    <tr data-step="1"><td>(나)를 뒤집기: <s>CO₂(g)</s> → CO(g) + ½O₂(g)</td><td><b class="blank" data-n="7" data-step="1">+283.0</b></td></tr>
+    <tr class="sum" data-step="2"><td>더하기: C(s) + ½O₂(g) → CO(g)</td><td><b class="blank" data-n="8" data-step="2">−110.5</b></td></tr>
+  </table>
+  <p class="center mt" style="margin-top:28px">(나) CO(g) + ½O₂(g) → CO₂(g), ΔH = −283.0 kJ</p>
+  <p class="center" data-step="3">O₂ 1 mol − ½ mol = ½ mol이 남고, CO₂는 양쪽에서 지워진다. 도표로 구한 값과 같다.</p>
+  <aside class="script">
+    <p>탄소를 산소가 부족한 곳에서 태우면 CO와 CO₂가 섞여 나와서 이 반응의 열만 따로 잴 수 없습니다. 그래서 잴 수 있는 두 반응으로 구합니다.</p>
+    <p data-at="1">빈칸 7번, +283.0. CO가 오른쪽에 있어야 하므로 (나)를 뒤집고 부호를 바꿉니다.</p>
+    <p data-at="2">빈칸 8번, −110.5. 두 ΔH를 더합니다.</p>
+    <p data-at="3">산소도 양쪽에 있으니 남는 만큼만 씁니다. 엔탈피 도표와 같은 답이 나오는 것을 확인시킵니다.</p>
+  </aside>
+</section>
+
+<!-- 10 흑연과 다이아몬드 -->
+<section class="slide" id="s-dia" data-title="흑연 → 다이아몬드" data-part="② 반응식 더하기">
+  <p class="kicker">② 반응식 더하기 · 잴 수 없는 반응</p>
+  <h2>흑연이 다이아몬드로 바뀔 때의 ΔH는?</h2>
+  <table class="calc">
+    <tr><th>반응식</th><th>ΔH (kJ)</th></tr>
+    <tr><td>C(흑연) + O₂(g) → CO₂(g)</td><td>−393.5</td></tr>
+    <tr><td>C(다이아몬드) + O₂(g) → CO₂(g)</td><td>−395.4</td></tr>
+    <tr class="sum" data-step="1"><td>C(흑연) → C(다이아몬드)</td><td><b class="blank" data-n="9" data-step="1">+1.9</b></td></tr>
+  </table>
+  <p class="big center" style="margin-top:30px" data-step="2">ΔH &gt; 0 → 흑연이 다이아몬드로 바뀌는 반응은 <b class="blank" data-n="10" data-step="2">흡열</b> 반응</p>
+  <p class="center" data-step="1">위 반응식은 그대로, 아래 반응식은 뒤집어(+395.4) 더한다</p>
+  <aside class="script">
+    <p>흑연이 다이아몬드로 바뀌려면 매우 높은 온도와 압력이 필요하고 아주 느려서 열을 직접 잴 수 없습니다. 하지만 둘 다 태울 수는 있습니다.</p>
+    <p data-at="1">빈칸 9번, +1.9 kJ. −393.5 + 395.4입니다.</p>
+    <p data-at="2">빈칸 10번, 흡열. 다이아몬드가 흑연보다 엔탈피가 1.9 kJ/mol 높다는 뜻입니다.</p>
+  </aside>
+</section>
+
+<!-- 11 흡열에도 적용 -->
+<section class="slide soft" id="s-endo" data-title="흡열 반응에도 적용" data-part="② 반응식 더하기">
+  <p class="kicker">② 반응식 더하기 · 확인</p>
+  <h2>헤스 법칙은 발열 반응에만 성립할까?</h2>
+  <table class="calc">
+    <tr><th>반응식</th><th>ΔH (kJ)</th></tr>
+    <tr><td>N₂(g) + O₂(g) → <s>2NO(g)</s></td><td>+180</td></tr>
+    <tr><td><s>2NO(g)</s> + O₂(g) → 2NO₂(g)</td><td>−114</td></tr>
+    <tr class="sum" data-step="1"><td>N₂(g) + 2O₂(g) → 2NO₂(g)</td><td><b class="blank" data-n="11" data-step="1">+66</b></td></tr>
+  </table>
+  <p class="big center" style="margin-top:30px" data-step="2">엔탈피는 상태 함수이므로 헤스 법칙은 발열·흡열 반응 <b class="blank" data-n="12" data-step="2">모두</b>에 성립한다</p>
+  <aside class="script">
+    <p>자동차 엔진 속에서 질소가 산화되는 반응입니다. 흡열 단계와 발열 단계가 섞여 있습니다.</p>
+    <p data-at="1">빈칸 11번, +66 kJ. 전체 반응은 흡열입니다.</p>
+    <p data-at="2">빈칸 12번, 모두. ‘헤스 법칙은 발열 반응에만 적용된다’는 오개념을 바로잡습니다. 부호와 관계없이 높이 차로 생각하면 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>어느 길로 가든, 처음과 끝이 같으면 ΔH의 합은 같다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">엔탈피는 처음과 나중 상태로만 정해지는 상태 함수이다.</li>
+    <li data-k="2" data-step="2">헤스 법칙: 반응물과 생성물이 같으면 반응 경로와 관계없이 반응 엔탈피의 합은 같다.</li>
+    <li data-k="3" data-step="3">반응식을 뒤집으면 ΔH의 부호를 바꾸고, 계수를 곱하면 ΔH도 같은 수를 곱한다.</li>
+    <li data-k="4" data-step="4">잴 수 있는 반응식을 더하고 빼서 직접 재기 어려운 반응의 ΔH를 구한다.</li>
+    <li data-k="5" data-step="5">경로가 길어도 열의 총량은 같고, 발열·흡열 반응 모두에 성립한다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">상태 함수.</p>
+    <p data-at="2">법칙.</p>
+    <p data-at="3">규칙.</p>
+    <p data-at="4">쓰임.</p>
+    <p data-at="5">두 오개념, 첫 추리의 답.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. A → B의 ΔH = −50 kJ, B → C의 ΔH = +20 kJ일 때 A → C의 ΔH는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ −70 kJ</div>
+        <div class="opt right" data-step="1">㉡ −30 kJ</div>
+        <div class="opt wrong" data-step="1">㉢ +30 kJ</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. S(s) + O₂ → SO₂, ΔH = −297 kJ<br>2SO₂ + O₂ → 2SO₃, ΔH = −198 kJ<br>S(s) + 3/2O₂ → SO₃의 ΔH는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ −495 kJ</div>
+        <div class="opt wrong" data-step="2">㉡ −99 kJ</div>
+        <div class="opt right" data-step="2">㉢ −396 kJ</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. −50 + 20 = −30 kJ입니다. 부호를 함께 더해야 합니다.</p>
+    <p data-at="2">2번은 ㉢. 두 번째 반응식에 ½을 곱해 −99 kJ로 만든 뒤 더합니다: −297 + (−99) = −396 kJ. ㉠은 ½을 곱하지 않은 답입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 반응식 퍼즐 맞추기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>메테인(CH₄)의 생성 반응 C(흑연) + 2H₂(g) → CH₄(g)는 직접 일으킬 수 없습니다. 탄소, 수소, 메테인의 연소 반응식 세 개를 카드로 나누어 주면, 어떤 카드를 뒤집고 몇 배 해서 더해야 하는지 모둠별로 맞추고 엔탈피 도표로 나타내 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 화학 변화의 자발성</h3><p>얼음은 흡열인데도 저절로 녹습니다. 반응이 저절로 일어나는지는 ΔH만으로 정해질까요? 엔트로피와 함께 알아봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>연소 반응식 값: C(흑연) + O₂ → CO₂ −393.5 kJ, H₂ + ½O₂ → H₂O(l) −286 kJ, CH₄ + 2O₂ → CO₂ + 2H₂O(l) −890 kJ. 탄소 식 그대로, 수소 식 2배, 메테인 식 뒤집기로 더하면 −393.5 − 572 + 890 = −75.5 kJ입니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

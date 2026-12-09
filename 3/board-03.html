@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 화학 변화의 자발성 (물질과 에너지 Ⅲ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 40px; font-weight: 900; text-align: center; margin: 22px 0 10px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 30px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 26px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 18px; text-align: center; }
+  .calc th { background: var(--soft); }
+  .four { border-collapse: collapse; margin: 10px auto 0; font-size: 26px; }
+  .four td, .four th { border: 3px solid var(--line); padding: 14px 22px; text-align: center; background: #fff; }
+  .four th { background: var(--soft); }
+  .four td small { display: block; font-size: 20px; color: #868e96; font-weight: 600; margin-top: 4px; }
+  .four td.ok { background: #ebfbee; } .four td.no { background: #fff5f5; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="꼭지를 열면 한쪽 플라스크에 모여 있던 기체 분자가 두 플라스크로 저절로 퍼지는 그림">
+      <defs><marker id="cv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <g fill="none" stroke="#ced4da" stroke-width="6">
+        <circle cx="330" cy="260" r="110"/><circle cx="590" cy="260" r="110"/><line x1="440" y1="260" x2="480" y2="260"/>
+        <circle cx="1010" cy="260" r="110"/><circle cx="1270" cy="260" r="110"/><line x1="1120" y1="260" x2="1160" y2="260"/>
+      </g>
+      <g fill="#ff8787"><circle cx="300" cy="220" r="14"/><circle cx="360" cy="230" r="14"/><circle cx="310" cy="290" r="14"/><circle cx="370" cy="300" r="14"/><circle cx="330" cy="260" r="14"/><circle cx="270" cy="270" r="14"/></g>
+      <g fill="#ff8787"><circle cx="970" cy="220" r="14"/><circle cx="1050" cy="300" r="14"/><circle cx="990" cy="310" r="14"/><circle cx="1240" cy="210" r="14"/><circle cx="1300" cy="280" r="14"/><circle cx="1250" cy="320" r="14"/></g>
+      <path d="M740 260 L860 260" stroke="#ffd43b" stroke-width="8" marker-end="url(#cv-ar)"/>
+      <text x="800" y="230" font-size="28" font-weight="900" fill="#ffd43b" text-anchor="middle">저절로</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">물질과 에너지 · Ⅲ 화학 변화의 자발성 · 03</p>
+    <h1>화학 변화의 자발성</h1>
+    <p class="sub" data-step="1">저절로 일어나는지는 열(ΔH)과 흩어짐(ΔS)이 함께 정한다</p>
+  </div>
+  <aside class="script">
+    <p>단원의 마지막 시간입니다. 지금까지 반응의 ΔH를 구했다면, 오늘은 반응이 저절로 일어나는지를 판단합니다.</p>
+    <p data-at="1">부제의 두 가지를 오늘 하나의 식으로 묶습니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="저절로 녹는 얼음" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>저절로 일어나는 변화는 모두 열을 내놓을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>나무가 타는 것, 철이 녹스는 것은 저절로 일어나며 열을 내놓습니다.</p>
+      <p class="mt">그런데 교실에 둔 얼음도 저절로 녹습니다. 얼음이 녹을 때는 주위에서 열을 <b>흡수</b>합니다.</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 그렇다, 모두 발열이다</div>
+        <div class="opt">㉡ 아니다, 흡열인데도 저절로 일어나는 변화가 있다</div>
+        <div class="opt">㉢ 저절로 일어나는 것과 열은 관계없다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>답은 말하지 않습니다.</p>
+    <p data-at="1">‘에너지가 낮아지는 쪽으로만 간다’는 ㉠의 까닭을 칠판에 적어 둡니다. 오늘 이 생각을 넓힙니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>자발적 변화</b><span>외부 도움 없이 저절로 일어나는 변화</span></div>
+    <div class="card"><b>엔트로피 S</b><span>에너지가 흩어진 정도(무질서도)와 관련된 양</span></div>
+    <div class="card"><b>깁스 자유 에너지</b><span>자발성을 판단하는 G</span></div>
+    <div class="card"><b>ΔG = ΔH − TΔS</b><span>ΔG &lt; 0이면 자발적</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 자발적 변화 -->
+<section class="slide" id="s-spon" data-title="자발적 변화" data-part="① 엔트로피">
+  <p class="kicker">① 엔트로피 · 자발적 변화</p>
+  <h2>저절로 일어나는 쪽, 저절로 일어나지 않는 쪽</h2>
+  <p class="big center" data-step="1">외부의 도움 없이 저절로 일어나는 변화 → <b class="blank" data-n="1" data-step="1">자발적 변화</b></p>
+  <table class="calc mt" data-step="1">
+    <tr><th>자발적 (저절로)</th><th>비자발적 (역방향은 저절로 안 됨)</th></tr>
+    <tr><td>잉크 한 방울이 물에 퍼진다</td><td>퍼진 잉크가 한 방울로 모인다</td></tr>
+    <tr><td>철이 공기 중에서 녹슨다</td><td>녹이 저절로 철로 돌아간다</td></tr>
+    <tr><td>25 ℃에서 얼음이 녹는다</td><td>25 ℃에서 물이 언다</td></tr>
+  </table>
+  <div class="card yel mt2" data-step="2"><p class="big" style="margin:0">자발적이라고 빠른 것은 아니다. 자발성은 반응 <b class="blank" data-n="2" data-step="2">속도</b>와 관계없다 (예: 다이아몬드 → 흑연은 자발적이지만 매우 느리다)</p></div>
+  <aside class="script">
+    <p>‘저절로’는 한번 시작되면 외부에서 계속 손대지 않아도 진행된다는 뜻입니다.</p>
+    <p data-at="1">빈칸 1번, 자발적 변화. 자발적 변화의 역방향은 비자발적입니다.</p>
+    <p data-at="2">빈칸 2번, 속도. ‘자발적 반응은 빠르게 일어난다’는 오개념입니다. 지난 시간에 다이아몬드가 흑연보다 엔탈피가 높다는 것을 구했습니다. 다이아몬드는 흑연으로 바뀌는 쪽이 자발적이지만 수백만 년이 걸립니다. 빠르기는 다음 단원 반응 속도에서 다룹니다.</p>
+  </aside>
+</section>
+
+<!-- 5 엔트로피 -->
+<section class="slide soft" id="s-ent" data-title="기체 확산과 엔트로피" data-part="① 엔트로피">
+  <p class="kicker">① 엔트로피 · 기체 확산</p>
+  <h2>꼭지를 열면 기체는 왜 저절로 퍼질까?</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 270" aria-label="꼭지를 열기 전에는 기체가 왼쪽 플라스크에만 있고, 연 뒤에는 두 플라스크에 고르게 퍼져 있다">
+      <defs><marker id="en-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#343a40"/></marker></defs>
+      <g fill="none" stroke="#495057" stroke-width="5">
+        <circle cx="200" cy="130" r="95"/><circle cx="440" cy="130" r="95"/><line x1="295" y1="130" x2="345" y2="130"/>
+        <circle cx="900" cy="130" r="95"/><circle cx="1140" cy="130" r="95"/><line x1="995" y1="130" x2="1045" y2="130"/>
+      </g>
+      <rect x="310" y="112" width="20" height="36" fill="#e03131"/><rect x="1010" y="112" width="20" height="36" fill="#2f9e44" transform="rotate(90 1020 130)"/>
+      <g fill="#1971c2"><circle cx="170" cy="95" r="12"/><circle cx="225" cy="100" r="12"/><circle cx="160" cy="150" r="12"/><circle cx="215" cy="160" r="12"/><circle cx="190" cy="125" r="12"/><circle cx="245" cy="135" r="12"/><circle cx="200" cy="190" r="12"/><circle cx="140" cy="115" r="12"/></g>
+      <g fill="#1971c2"><circle cx="870" cy="95" r="12"/><circle cx="930" cy="160" r="12"/><circle cx="860" cy="170" r="12"/><circle cx="920" cy="90" r="12"/><circle cx="1110" cy="100" r="12"/><circle cx="1170" cy="150" r="12"/><circle cx="1120" cy="180" r="12"/><circle cx="1160" cy="80" r="12"/></g>
+      <path d="M590 130 L720 130" stroke="#343a40" stroke-width="6" marker-end="url(#en-ar)"/>
+      <g font-size="24" font-weight="800" fill="#343a40" text-anchor="middle"><text x="320" y="262">꼭지 닫힘</text><text x="1020" y="262">꼭지 연 뒤</text><text x="655" y="110">저절로</text></g>
+    </svg>
+  </div>
+  <div class="card" data-step="1"><p class="big" style="margin:0">입자와 에너지가 더 많은 방법으로 흩어질 수 있는 쪽으로 변한다. 이 흩어진 정도(무질서도)와 관련된 양 → <b class="blank" data-n="3" data-step="1">엔트로피</b> (S)</p></div>
+  <p class="center mt" data-step="2">퍼진 기체가 다시 한쪽으로 모일 수 있는 경우의 수는 매우 적다 → 저절로 모이지 않는다</p>
+  <aside class="script">
+    <p>두 플라스크를 이었을 때 기체가 퍼지는 동안 열의 출입은 거의 없습니다. 그런데도 저절로 일어납니다. 열 말고 다른 원인이 있다는 뜻입니다.</p>
+    <p data-at="1">빈칸 3번, 엔트로피. 입자가 에너지를 나누어 가질 수 있는 방법의 수와 관련된 양입니다. 학생 수준에서는 ‘흩어진 정도’로 이해시킵니다.</p>
+    <p data-at="2">카드 섞기 비유: 섞인 상태의 경우의 수가 압도적으로 많아서 저절로 정렬되지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 6 상태와 엔트로피 -->
+<section class="slide" id="s-state" data-title="상태에 따른 엔트로피" data-part="① 엔트로피">
+  <p class="kicker">① 엔트로피 · 크기 비교</p>
+  <h2>입자가 자유로울수록 엔트로피가 크다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 250" aria-label="고체는 입자가 규칙적으로 배열, 액체는 조금 흩어짐, 기체는 크게 흩어져 엔트로피가 고체, 액체, 기체 순으로 커진다">
+      <defs><marker id="st-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+      <g fill="none" stroke="#495057" stroke-width="4"><rect x="200" y="20" width="220" height="170"/><rect x="590" y="20" width="220" height="170"/><rect x="980" y="20" width="220" height="170"/></g>
+      <g fill="#748ffc">
+        <circle cx="250" cy="70" r="16"/><circle cx="290" cy="70" r="16"/><circle cx="330" cy="70" r="16"/><circle cx="370" cy="70" r="16"/>
+        <circle cx="250" cy="110" r="16"/><circle cx="290" cy="110" r="16"/><circle cx="330" cy="110" r="16"/><circle cx="370" cy="110" r="16"/>
+        <circle cx="250" cy="150" r="16"/><circle cx="290" cy="150" r="16"/><circle cx="330" cy="150" r="16"/><circle cx="370" cy="150" r="16"/>
+        <circle cx="630" cy="160" r="16"/><circle cx="668" cy="150" r="16"/><circle cx="706" cy="165" r="16"/><circle cx="750" cy="155" r="16"/><circle cx="640" cy="120" r="16"/><circle cx="690" cy="112" r="16"/><circle cx="735" cy="118" r="16"/><circle cx="780" cy="165" r="16"/><circle cx="660" cy="80" r="16"/><circle cx="715" cy="76" r="16"/>
+        <circle cx="1020" cy="50" r="16"/><circle cx="1150" cy="60" r="16"/><circle cx="1090" cy="110" r="16"/><circle cx="1030" cy="160" r="16"/><circle cx="1170" cy="160" r="16"/><circle cx="1100" cy="45" r="16"/>
+      </g>
+      <g font-size="26" font-weight="800" fill="#343a40" text-anchor="middle"><text x="310" y="226">고체</text><text x="700" y="226">액체</text><text x="1090" y="226">기체</text></g>
+      <path d="M440 232 L960 232" stroke="#e03131" stroke-width="5" marker-end="url(#st-ar)"/>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">같은 물질 1 mol의 엔트로피: <b class="blank" data-n="4" data-step="1">기체 &gt; 액체 &gt; 고체</b></p>
+  <p class="big center" data-step="2">기체 분자 수가 늘어나는 반응: CaCO₃(s) → CaO(s) + CO₂(g) &nbsp; <b class="blank" data-n="5" data-step="2">ΔS &gt; 0</b></p>
+  <p class="center" data-step="3">온도가 높을수록, 입자 수가 많을수록, 용해·확산될수록 엔트로피는 커진다</p>
+  <aside class="script">
+    <p>고체는 제자리에서 진동만, 액체는 자리를 바꾸며, 기체는 공간 전체를 날아다닙니다.</p>
+    <p data-at="1">빈칸 4번. 승화·증발·융해처럼 기체 쪽으로 가는 상태 변화는 엔트로피가 늘어납니다.</p>
+    <p data-at="2">빈칸 5번, ΔS &gt; 0. 고체만 있던 쪽에서 기체가 생겼습니다. ΔS의 부호는 기체의 몰수 변화로 가장 먼저 판단합니다.</p>
+    <p data-at="3">반대로 N₂ + 3H₂ → 2NH₃처럼 기체 분자 수가 줄면 ΔS &lt; 0입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 우주의 엔트로피 -->
+<section class="slide soft" id="s-univ" data-title="우주의 엔트로피" data-part="① 엔트로피">
+  <p class="kicker">① 엔트로피 · 계와 주위</p>
+  <h2>계의 엔트로피가 줄어도 자발적일 수 있다</h2>
+  <p class="fx">ΔS<sub>우주</sub> = ΔS<sub>계</sub> + ΔS<sub>주위</sub></p>
+  <p class="big center" data-step="1">자발적 변화에서 우주(계 + 주위)의 엔트로피는 항상 <b class="blank" data-n="6" data-step="1">증가</b>한다 (열역학 제2 법칙)</p>
+  <div class="cols mt" data-step="2">
+    <div class="card"><h3>발열 반응 (ΔH &lt; 0)</h3><p>주위로 열이 나가 주위 입자의 운동이 활발해진다 → ΔS<sub>주위</sub> &gt; 0</p></div>
+    <div class="card"><h3>예: −10 ℃에서 물이 언다</h3><p>ΔS<sub>계</sub> &lt; 0이지만 내놓은 열로 ΔS<sub>주위</sub>가 더 크게 늘어 ΔS<sub>우주</sub> &gt; 0</p></div>
+  </div>
+  <aside class="script">
+    <p>반응하는 물질이 계, 그 밖의 모든 것이 주위입니다.</p>
+    <p data-at="1">빈칸 6번, 증가. 계만 보지 말고 주위까지 함께 봐야 합니다.</p>
+    <p data-at="2">물이 얼면 계는 질서 있어지지만(ΔS 계 &lt; 0), 내놓은 열이 주위를 흩뜨립니다. 같은 열이라도 온도가 낮은 주위에 줄수록 주위의 엔트로피가 크게 늘어납니다. 그래서 온도가 중요해집니다. 그런데 주위의 엔트로피는 재기 어렵습니다. 계의 값만으로 판단하는 방법이 다음 장면입니다.</p>
+  </aside>
+</section>
+
+<!-- 8 깁스 자유 에너지 -->
+<section class="slide" id="s-gibbs" data-title="깁스 자유 에너지" data-part="② 자발성 판단">
+  <p class="kicker">② 자발성 판단 · 깁스 자유 에너지</p>
+  <h2>계의 ΔH와 ΔS로 한 번에 판단한다</h2>
+  <p class="fx" data-step="1">ΔG = <b class="blank" data-n="7" data-step="1">ΔH − TΔS</b></p>
+  <p class="center">G: 깁스 자유 에너지 &nbsp;·&nbsp; T: 절대 온도(K) &nbsp;·&nbsp; ΔS 단위 J/K를 kJ/K로 바꿔 계산</p>
+  <table class="calc mt2" data-step="2">
+    <tr><th>일정한 온도·압력에서</th><th>판단</th></tr>
+    <tr><td><b class="blank" data-n="8" data-step="2">ΔG &lt; 0</b></td><td>자발적</td></tr>
+    <tr><td>ΔG &gt; 0</td><td>비자발적 (역반응이 자발적)</td></tr>
+    <tr><td>ΔG = 0</td><td>평형 상태</td></tr>
+  </table>
+  <aside class="script">
+    <p>ΔH가 작을수록(발열), ΔS가 클수록 ΔG가 작아져 자발적이 됩니다. 두 경향을 한 식으로 묶은 것입니다.</p>
+    <p data-at="1">빈칸 7번. T가 ΔS 앞에 곱해져 있어 온도가 높을수록 ΔS의 영향이 커집니다.</p>
+    <p data-at="2">빈칸 8번, ΔG &lt; 0. ΔG &lt; 0은 우주의 엔트로피가 증가한다는 것과 같은 뜻입니다(ΔG = −TΔS 우주).</p>
+  </aside>
+</section>
+
+<!-- 9 얼음 -->
+<section class="slide soft" id="s-ice" data-title="얼음이 녹는 온도" data-part="② 자발성 판단">
+  <p class="kicker">② 자발성 판단 · 얼음이 녹는 까닭</p>
+  <h2>H₂O(s) → H₂O(l) &nbsp; ΔH = +6.01 kJ, ΔS = +22.0 J/K</h2>
+  <div class="cols">
+    <div>
+      <table class="calc" style="margin:0">
+        <tr><th>온도</th><th>TΔS (kJ)</th><th>ΔG (kJ)</th><th>판단</th></tr>
+        <tr><td>−10 ℃ (263 K)</td><td>5.79</td><td>+0.22</td><td>비자발</td></tr>
+        <tr data-step="1"><td>25 ℃ (298 K)</td><td>6.56</td><td><b class="blank" data-n="9" data-step="1">−0.55</b></td><td>자발</td></tr>
+      </table>
+      <p class="mt" data-step="2">ΔG = 0이 되는 온도 T = ΔH ÷ ΔS = 6010 ÷ 22.0 ≈ <b class="blank" data-n="10" data-step="2">273</b> K (0 ℃)</p>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 640 360" aria-label="ΔG는 온도가 올라갈수록 직선으로 줄어 273 K에서 0이 되고, 그보다 높으면 음수가 된다">
+        <rect x="70" y="40" width="368" height="130" fill="#fff5f5"/><rect x="438" y="170" width="172" height="130" fill="#ebfbee"/>
+        <line x1="70" y1="20" x2="70" y2="300" stroke="#343a40" stroke-width="3"/><line x1="70" y1="170" x2="620" y2="170" stroke="#343a40" stroke-width="3"/>
+        <line x1="70" y1="50" x2="610" y2="226" stroke="#e03131" stroke-width="5"/>
+        <circle cx="438" cy="170" r="9" fill="#343a40"/>
+        <g font-size="22" font-weight="800" fill="#343a40"><text x="20" y="32">ΔG</text><text x="585" y="200">T (K)</text><text x="410" y="200">273</text>
+          <text x="80" y="44" fill="#c92a2a">+6.01</text><text x="100" y="160" fill="#c92a2a">ΔG &gt; 0 비자발</text><text x="445" y="270" fill="#2b8a3e">ΔG &lt; 0</text><text x="445" y="296" fill="#2b8a3e">자발</text></g>
+      </svg>
+    </div>
+  </div>
+  <aside class="script">
+    <p>얼음이 녹는 것은 흡열(ΔH &gt; 0)이지만 엔트로피가 늘어납니다(ΔS &gt; 0). 둘이 맞서는 경우입니다.</p>
+    <p data-at="1">빈칸 9번, −0.55 kJ. 6.01 − 298 × 0.0220. 단위를 kJ로 맞추는 것을 강조합니다.</p>
+    <p data-at="2">빈칸 10번, 273 K. 그래프의 직선이 0을 지나는 온도가 바로 녹는점입니다. 녹는점에서 얼음과 물이 평형을 이룹니다.</p>
+  </aside>
+</section>
+
+<!-- 10 네 칸 표 -->
+<section class="slide" id="s-four" data-title="ΔH·ΔS 네 칸 표" data-part="② 자발성 판단">
+  <p class="kicker">② 자발성 판단 · 네 가지 경우</p>
+  <h2>ΔH와 ΔS의 부호로 보는 자발성</h2>
+  <table class="four">
+    <tr><th></th><th>ΔS &gt; 0</th><th>ΔS &lt; 0</th></tr>
+    <tr><th>ΔH &lt; 0</th><td class="ok">모든 온도에서 자발적<small>예: 연소, 과산화 수소 분해</small></td><td data-step="1"><b class="blank" data-n="11" data-step="1">낮은</b> 온도에서 자발적<small>예: 물의 응고, 암모니아 합성</small></td></tr>
+    <tr><th>ΔH &gt; 0</th><td data-step="2"><b class="blank" data-n="12" data-step="2">높은</b> 온도에서 자발적<small>예: 얼음 녹음, CaCO₃ 분해</small></td><td class="no">모든 온도에서 비자발적<small>예: 산소가 오존으로 바뀜</small></td></tr>
+  </table>
+  <p class="center mt2" data-step="3">부호가 서로 맞서면 온도가 승부를 가른다: 경계 온도 T = ΔH ÷ ΔS</p>
+  <aside class="script">
+    <p>ΔG = ΔH − TΔS에 부호를 넣어 보게 합니다. 대각선 두 칸은 부호가 같은 방향이라 온도와 관계없습니다.</p>
+    <p data-at="1">빈칸 11번, 낮은. ΔH가 음수라 유리하지만 −TΔS가 양수라 불리합니다. T가 작아야 ΔH가 이깁니다.</p>
+    <p data-at="2">빈칸 12번, 높은. 얼음이 녹는 경우입니다. T가 커야 −TΔS가 ΔH를 이깁니다.</p>
+    <p data-at="3">앞의 그래프 교차점이 바로 경계 온도입니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide soft" id="s-check1" data-title="발열 반응은 모두 자발적?" data-part="② 자발성 판단">
+  <p class="kicker">② 자발성 판단 · 확인</p>
+  <h2>“발열 반응은 모두 자발적이다.” 옳을까?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 옳다. ΔH &lt; 0이면 언제나 ΔG &lt; 0이다</div>
+    <div class="opt right" data-step="1">② 옳지 않다. ΔS &lt; 0이면 높은 온도에서 ΔG &gt; 0이 될 수 있다</div>
+    <div class="opt wrong" data-step="1">③ 옳지 않다. 발열 반응은 모두 비자발적이다</div>
+  </div>
+  <p class="why mt" data-step="2">물이 어는 것은 발열이지만 10 ℃에서는 저절로 일어나지 않습니다. 거꾸로 얼음이 녹는 것은 흡열인데도 25 ℃에서 저절로 일어납니다. 첫 추리의 답은 ㉡입니다.</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 ‘발열 반응은 모두 자발적이다’라는 흔한 오개념입니다. 네 칸 표의 오른쪽 위 칸을 가리킵니다.</p>
+    <p data-at="2">㉢도 틀립니다. ΔH는 자발성의 한 가지 요인이고, ΔS와 온도가 함께 정합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>저절로 일어나는지는 ΔH와 ΔS가 함께 정한다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">외부 도움 없이 저절로 일어나는 변화가 자발적 변화이며, 자발성은 반응 속도와 관계없다.</li>
+    <li data-k="2" data-step="2">엔트로피(S)는 흩어진 정도와 관련된 양으로, 기체 &gt; 액체 &gt; 고체 순으로 크다.</li>
+    <li data-k="3" data-step="3">자발적 변화에서 우주(계 + 주위)의 엔트로피는 증가한다.</li>
+    <li data-k="4" data-step="4">일정한 온도·압력에서 ΔG = ΔH − TΔS &lt; 0이면 자발적이다.</li>
+    <li data-k="5" data-step="5">ΔH &gt; 0이라도 ΔS &gt; 0이고 온도가 충분히 높으면 자발적이다(얼음은 0 ℃보다 높을 때 녹는다).</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">정의와 속도 오개념.</p>
+    <p data-at="2">엔트로피.</p>
+    <p data-at="3">우주.</p>
+    <p data-at="4">판단 식.</p>
+    <p data-at="5">첫 추리의 답.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. ΔH &lt; 0, ΔS &gt; 0인 반응의 자발성은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 낮은 온도에서만 자발적</div>
+        <div class="opt right" data-step="1">㉡ 모든 온도에서 자발적</div>
+        <div class="opt wrong" data-step="1">㉢ 높은 온도에서만 자발적</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. CaCO₃(s) → CaO(s) + CO₂(g)<br>ΔH = +178 kJ, ΔS = +160 J/K<br>자발적이 되기 시작하는 온도는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 약 298 K</div>
+        <div class="opt wrong" data-step="2">㉡ 약 1.1 K</div>
+        <div class="opt right" data-step="2">㉢ 약 1100 K</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. ΔH − TΔS에서 두 항이 모두 음수라 온도와 관계없이 ΔG &lt; 0입니다.</p>
+    <p data-at="2">2번은 ㉢. T = 178 ÷ 0.160 ≈ 1100 K. ㉡은 J와 kJ를 맞추지 않은 답입니다. 석회석을 가마에서 높은 온도로 굽는 까닭입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 냉찜질 팩은 왜 저절로 차가워질까?</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>냉찜질 팩 속 질산 암모늄은 물에 녹을 때 열을 흡수하는데도(ΔH &gt; 0) 저절로 녹습니다. ΔS의 부호를 예상하고, 네 칸 표의 어느 칸인지, 겨울철 아주 차가운 물에서도 잘 녹을지 ΔG = ΔH − TΔS로 설명해 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅳ 반응 속도 01</h3><p>다이아몬드 → 흑연은 자발적인데 왜 눈앞에서 일어나지 않을까요? 이제 ‘일어나는가’가 아니라 ‘얼마나 빨리 일어나는가’를 배웁니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>고체 이온이 물속으로 흩어지므로 ΔS &gt; 0입니다. ΔH &gt; 0, ΔS &gt; 0이라 높은 온도일수록 유리하고, 매우 낮은 온도에서는 잘 녹지 않을 수 있다는 것까지 이끌어 냅니다. 단원 Ⅲ을 마무리합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
